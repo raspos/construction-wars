@@ -115,7 +115,7 @@ export function atlas(features,onSelect,towns=[]){
       if(zoom<2.4&&name.endsWith('시'))name=name.slice(0,-1)
       const font=active?14:w<460?11:12
       const half=font*name.length*.5+3
-      const visible=x>half && x<w-half && y>10 && y<h-10 && (active ||
+      const visible=x>half && x<w-half && y>10 && y<h-10 && (active&&!group ||
         ((p.size*scale*scale>1450 || zoom>3.8) && !shown.some(m=>Math.abs(m[0]-x)<m[2]+half&&Math.abs(m[1]-y)<font+5)))
       p.label.style.display=visible?'':'none'
       if(!visible) continue
@@ -128,26 +128,38 @@ export function atlas(features,onSelect,towns=[]){
     el('scale').textContent=km<1?'500 m':km+' km';el('scale').style.width=km*scale+'px'
     el('plus').disabled=zoom>=20;el('minus').disabled=zoom<=1
   }
-  function update(data,scope,focus,leaders){
+  function update(data,scope,focus,leaders,paint){
     current=data;selected=scope.area;province=scope.province
-    group=scope.areas
+    group=paint?.areas||scope.areas
     outline=scope.group?.codes?outlines.filter(t=>t.key===scope.key):null
     if(!outline?.length)outline=null
     townLabel.textContent=outline?scope.label:''
     overlay.replaceChildren()
     stripes.replaceChildren()
     svg.classList.toggle('town-view',!!outline)
-    const fill=outline?districtFill({code:'zone',fill:color(leaders[0]?.name)},leaders):null
+    const fill=outline?(paint?.zone.fill??districtFill({code:'zone',fill:color(leaders[0]?.name)},leaders)):null
     if(outline)for(const item of outline){
       const shape=make('path',{d:item.path,'fill-rule':'evenodd',fill,'aria-label':scope.label},overlay)
       shape.addEventListener('click',()=>{if(!moved)el('leaders').click()})
-      shape.addEventListener('pointermove',hide)
+      if(paint){
+        const zone=paint.zone
+        shape.setAttribute('aria-label',scope.label+' '+zone.summary)
+        shape.addEventListener('pointerleave',hide)
+        shape.addEventListener('pointermove',e=>{
+          if(e.pointerType==='touch'||pointers.size)return
+          const b=svg.getBoundingClientRect()
+          hover({...zone,name:scope.label},e.clientX-b.left,e.clientY-b.top)
+        })
+      }else shape.addEventListener('pointermove',hide)
     }
     for(const p of pins){
       const stats=current.get(p.code),first=stats.leaders[0],area=p.area
-      p.fill=color(first?.name)
-      p.summary=first?(stats.leaders.length>1?'공동 1위 · ':'')+stats.leaders.map(g=>g.name).join(' · ')+'  '+fmt(first.units)+'가구  '+first.share.toFixed(1)+'%'+(first.estimated?' · 추정 포함':''):'순위 없음'
-      area.setAttribute('fill',districtFill(p,stats.leaders))
+      const themed=paint?.pins.get(p.code)
+      p.fill=themed?.fill??color(first?.name)
+      p.summary=themed?themed.summary:first?(stats.leaders.length>1?'공동 1위 · ':'')+stats.leaders.map(g=>g.name).join(' · ')+'  '+fmt(first.units)+'가구  '+first.share.toFixed(1)+'%'+(first.estimated?' · 추정 포함':''):'순위 없음'
+      if(themed)area.dataset.result=themed.result
+      else delete area.dataset.result
+      area.setAttribute('fill',themed?p.fill:districtFill(p,stats.leaders))
       area.setAttribute('aria-label',p.sido+' '+p.name+' '+p.summary)
       area.setAttribute('aria-pressed',String(activePin(p)&&!outline))
       area.setAttribute('class',outline?'muted':activePin(p)?'selected':(group||selected||province&&p.sido!==province)?'muted':'')

@@ -5,13 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#faf9f6">
   <title>건설삼국지 建設三國志 · 수도권 아파트 시공사 지도 | databrew</title>
-  <meta name="description" content="서울·경기·인천 아파트와 주상복합 9,634단지를 분석했습니다. 우리 동네에서 가장 많은 가구를 지은 건설사를 찾아보세요.">
+  <meta name="description" content="서울·경기·인천 아파트와 주상복합 9,634단지를 분석했습니다. 우리 동네 1위를 찾고 건설사별 세력 지도와 맞대결을 확인하세요.">
   <meta property="og:title" content="건설삼국지 · 우리 동네 아파트, 누가 지었을까?">
-  <meta property="og:description" content="수도권 아파트·주상복합 606만 가구를 시공사별로 살펴보는 데이터브루 지도">
+  <meta property="og:description" content="수도권 606만 가구, 우리 동네에서 누가 더 많이 지었을까? 건설사 세력 지도와 맞대결로 확인하세요.">
   <link rel="icon" href="mark.svg">
   <link rel="preload" href="./data/apartments.json" as="fetch" crossorigin>
   <link rel="preload" href="./data/districts.geojson" as="fetch" crossorigin>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="compare.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Noto+Serif+KR:wght@900&family=Outfit:wght@800&display=swap" media="print" onload="this.media='all'">
@@ -30,6 +31,9 @@
   <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 21V4h11v17m0-12h7v12H2m5-12h3m-3 4h3m-3 4h3"/></symbol>
   <symbol id="i-map" viewBox="0 0 24 24"><path d="m2 6 7-3 6 3 7-3v15l-7 3-6-3-7 3ZM9 3v15m6-12v15"/></symbol>
   <symbol id="i-reset" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></symbol>
+  <symbol id="i-bars" viewBox="0 0 24 24"><path d="M3 20h18M5 16V9h3v7m3 0V4h3v12m3 0v-5h3v5"/></symbol>
+  <symbol id="i-duel" viewBox="0 0 24 24"><path d="M4 4h4l12 12v4h-4L4 8zM14 6l2-2h4v4l-3 3m-7 5-4 4H3v-4l4-4"/></symbol>
+  <symbol id="i-swap" viewBox="0 0 24 24"><path d="M3 8h17l-4-4M21 16H4l4 4"/></symbol>
   <symbol id="i-list" viewBox="0 0 24 24"><path d="M4 6h16M4 12h12m-12 6h8" stroke-width="2.5"/></symbol>
 </svg>
 <header><div class="wrap mast">
@@ -50,6 +54,14 @@
       <div id="hits" role="listbox" aria-label="검색 결과" hidden></div>
     </div>
   </section>
+  <div id="explore" hidden>
+    <div id="modes" role="group" aria-label="지도 종류">
+      <button data-mode="rank" aria-pressed="true"><svg><use href="#i-bars"/></svg>지역별 순위</button>
+      <button data-mode="solo" aria-pressed="false"><svg><use href="#i-map"/></svg>건설사 세력 지도</button>
+      <button data-mode="duel" aria-pressed="false"><svg><use href="#i-duel"/></svg>건설사 맞대결</button>
+    </div>
+    <div id="rivals"></div>
+  </div>
   <section class="filters" aria-label="지역과 집계 기간">
     <div id="regions" role="group" aria-label="시도 선택"></div>
     <label class="include"><input id="mixed" type="checkbox" checked>주상복합 포함</label>
@@ -57,9 +69,10 @@
       <button aria-pressed="true">전체</button><button aria-pressed="false">최근 10년 준공</button>
     </div></div>
   </section>
+  <section id="match-options" hidden aria-label="추천 비교와 권역 선택"></section>
   <section id="sets" aria-label="권역과 신도시 선택" hidden></section>
   <div id="status" role="status">K-apt 단지 정보를 불러오고 있습니다.</div>
-  <div class="mobile-tabs" role="group" aria-label="보기 전환"><button aria-pressed="true"><svg><use href="#i-map"/></svg>지도</button><button aria-pressed="false"><svg><use href="#i-list"/></svg>순위</button></div>
+  <div class="mobile-tabs" role="group" aria-label="보기 전환"><button aria-pressed="true"><svg><use href="#i-map"/></svg>지도</button><button aria-pressed="false"><svg><use href="#i-list"/></svg><span id="results-tab">순위</span></button></div>
   <div id="canvas" hidden>
     <section id="atlas" class="panel" aria-label="수도권 지도">
       <div class="mapHead"><h2 id="mapTitle">시·군·구별 1위 건설사</h2>
