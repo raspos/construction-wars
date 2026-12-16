@@ -21,7 +21,7 @@ test('K-apt 2026-12-11 원자료의 11개 항목과 고유 단지코드를 보�
     assert.ok(Number.isSafeInteger(r.units) && r.units >= 0, r.code)
     assert.equal(new Date(r.date).toISOString().slice(0, 10), r.date)
     assert.ok(r.date <= AS_OF)
-    if (!r.parts) assert.equal(r.audit?.before ?? r.builder, normalize(r.raw), r.code)
+    if (!r.parts || r.audit) assert.equal(r.audit?.before ?? r.builder, normalize(r.raw), r.code)
   }
   // 독립적으로 추출한 원자료를 단지코드 순으로 정렬했다. 개인명이 포함된 1건만 가렸다.
   assert.equal(byCode.get('A40009001').raw, '대책위원회장 [개인명 비공개]')
@@ -74,7 +74,7 @@ test('헬리오시티는 공동시공 1건으로, 수서가람은 248가구씩 �
   assert.equal(unassigned.joint.units, 9510)
   assert.equal(unassigned.joint.rows.length, 1)
   assert.deepEqual(unassigned.ranked, [])
-  const split = rows.filter(r => r.parts)
+  const split = rows.filter(r => r.parts && !r.audit)
   assert.deepEqual(split.map(r => r.code), ['A13523003'])
   assert.equal(split[0].raw, '동원건설(248세대)/두산건설(248세대)')
   const assigned = summarize(split)
@@ -107,7 +107,7 @@ test('최근 10년의 사용승인일 양 끝을 포함하며 빈 날짜와 미�
   assert.deepEqual([SINCE, AS_OF], ['2016-12-12', '2026-12-11'])
   for (const date of ['', '2016-12-11', '2026-12-12']) assert.equal(inPeriod({date}, true), false)
   for (const date of [SINCE, '2020-02-29', AS_OF]) assert.equal(inPeriod({date}, true), true)
-  const before = rows.map(r => r.audit ? {...r,builder:r.audit.before} : r)
+  const before = rows.map(r => r.audit ? {...r,builder:r.audit.before,parts:undefined} : r)
   const all = summarize(before.filter(r => inPeriod(r, false)))
   const recent = summarize(before.filter(r => inPeriod(r, true)))
   assert.deepEqual([all.count, all.units, all.leaders[0].name, all.leaders[0].units],

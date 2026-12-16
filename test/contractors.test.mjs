@@ -12,13 +12,13 @@ const byCode=id=>rows.find(r=>r.code===id)
 
 test('시공사 원문·시행사·근거·검토 결과가 코드별 검토 목록과 일치한다',()=>{
   assert.deepEqual([targets.length,sum(targets),core.length,sum(core)],[385,387060,333,335163])
-  assert.deepEqual(['자료 확인','포털 일치','보류'].map(b=>core.filter(r=>r.audit.basis===b).length),[27,148,158])
+  assert.deepEqual(['자료 확인','포털 일치','보류'].map(b=>core.filter(r=>r.audit.basis===b).length),[40,145,148])
   assert.equal(core.filter(r=>r.audit.naver!=='동일 단지 미확인'&&r.audit.kb!=='동일 단지 미확인').length,260)
-  assert.deepEqual([summarize(core).joint.units,summarize(core).unknown.units],[62287,183026])
+  assert.deepEqual([summarize(core).joint.units,summarize(core).unknown.units],[66509,170704])
   assert.equal(targets.length,Object.keys(reviews).length)
   for(const r of targets){
     const a=r.audit
-    assert.deepEqual(reviews[r.code],{raw:r.raw,units:r.units,after:r.builder,...a})
+    assert.deepEqual(reviews[r.code],{raw:r.raw,units:r.units,after:r.builder,...a,...(r.parts?{parts:r.parts}:{})})
     assert.ok(typeof a.developer==='string'&&a.naver&&a.kb&&a.reason)
     assert.ok(['자료 확인','포털 일치','보류'].includes(a.basis))
     const hosts=a.links.map(([,url])=>new URL(url).hostname.replace(/^www\./,''))
@@ -29,7 +29,50 @@ test('시공사 원문·시행사·근거·검토 결과가 코드별 검토 목
     }
     if(a.basis==='자료 확인')assert.ok(hosts.some(h=>!h.endsWith('.land.naver.com')&&h!=='kbland.kr'))
     if(a.basis==='보류')assert.ok([UNKNOWN,JOINT].includes(r.builder))
-    assert.ok(!r.parts)
+    if(r.parts)assert.equal(r.parts.reduce((n,[,amount])=>n+amount,0),r.units)
+  }
+})
+
+test('최근 10년 공공기관 명의 19단지는 모두 추가 자료가 있고 도급 지분은 가구 수에 적용하지 않는다',()=>{
+  const recent=core.filter(r=>inPeriod(r,true))
+  assert.deepEqual([recent.length,sum(recent)],[19,16111])
+  for (const r of recent) assert.equal(r.audit.basis,'자료 확인',r.code)
+  for (const id of ['A10022798','A10023029','A10023473','A40072002']) {
+    const row=byCode(id)
+    assert.equal(row.builder,JOINT)
+    assert.ok(!row.parts)
+  }
+})
+
+test('남동구 포레시안 3개 공구는 한 단지로 유지하고 가구만 시공사별로 배분한다',()=>{
+  const r=byCode('A40574201')
+  const credits=[['서희건설',963],['진흥기업',1208],['동양건설산업',1037]]
+  assert.deepEqual(r.parts,credits)
+  const s=summarize([r])
+  assert.equal(s.count,1)
+  assert.equal(s.units,3208)
+  assert.equal(s.joint.units+s.unknown.units,0)
+  assert.deepEqual(new Map(s.ranked.map(g=>[g.name,g.units])),new Map(credits))
+  assert.ok(s.ranked.every(g=>g.rows[0].total===3208))
+  assert.equal(r.audit.links.filter(([,url])=>url.includes('dart.fss.or.kr')).length,3)
+})
+
+test('재조사·기관 필터는 단지 목록만 좁히고 원래의 지역 순위를 유지한다',()=>{
+  const places=compareDistricts(rows,false)
+  const matches=(q,f)=>findPlaces(places,q,false,f).flatMap(p=>p.matches)
+  const added=matches('','new')
+  assert.deepEqual([added.length,sum(added)],[10,12322])
+  assert.equal(byCode('A44671101').builder,'삼환까뮤')
+  assert.deepEqual([matches('SH','new').length,sum(matches('SH','new'))],[2,2335])
+  assert.deepEqual([matches('SH','held').length,sum(matches('SH','held'))],[12,15807])
+  assert.equal(byCode('A41279931').builder,JOINT)
+  assert.equal(byCode('A13593908').builder,'남광토건')
+  assert.equal(byCode('A44376001').builder,'계룡건설산업')
+  for(const r of added) assert.equal(r.audit.basis,'자료 확인')
+  for (const recent of [false,true]){
+    const initial=rows.map(x=>x.audit?.followUp?{...x,builder:UNKNOWN,parts:undefined}:x)
+    const leaders=d=>new Map(compareDistricts(d,recent).map(x=>[x.id,x.after.map(g=>g.name)]))
+    assert.deepEqual(leaders(initial),leaders(rows))
   }
 })
 
@@ -66,7 +109,8 @@ test('같은 모집단에서 시공사 대조 효과와 보류 물량 제외 효
           const groups=new Map()
           for(const r of records){
             const before=mode==='before'||(retain&&r.audit?.basis==='보류')
-            for(const [builder,amount] of r.parts||[[before&&r.audit?r.audit.before:r.builder,r.units]]){
+            const credits=before&&r.audit?[[r.audit.before,r.units]]:r.parts||[[r.builder,r.units]]
+            for(const [builder,amount] of credits){
               if(builder!==JOINT&&builder!==UNKNOWN&&amount)groups.set(builder,(groups.get(builder)||0)+amount)
             }
           }

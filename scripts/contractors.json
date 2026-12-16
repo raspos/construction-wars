@@ -121,15 +121,20 @@
   "before": "서울주택도시개발공사",
   "developer": "한신공영",
   "basis": "보류",
-  "reason": "면목동 1382의 905가구는 시공사에 SH공사, 시행사에 한신공영이 기재됐다. 공사 계약을 확인하지 못해 두 역할을 바꾸지 않았다.",
+  "reason": "서울기록원 기공식 기록과 중랑구 현황에서 면목지구 영구임대 905가구를 확인했다. 한신공영은 K-apt 시행사에 적혀 있다. 1989년 기공식 기록은 시공업체를 밝히지 않아 한신공영으로 바꾸지 않았다.",
   "naver": "동일 단지 미확인",
   "kb": "동일 단지 미확인",
   "links": [
    [
-    "면목 (중랑구 면목동) 실거래·단지 정보 · 선아파트",
-    "https://lineestate.co.kr/complexes/A13177701"
+    "서울기록원 1989년 8월 17일 면목지구 임대아파트 기공식",
+    "https://archives.seoul.go.kr/item/423"
+   ],
+   [
+    "중랑구 영구임대주택 현황 93쪽",
+    "https://ecatalog.jungnang.go.kr/src/viewer/download.php?host=main&no=1&site=20220725_151418#page=93"
    ]
-  ]
+  ],
+  "followUp": true
  },
  "A13184609": {
   "raw": "SH공사",
@@ -328,7 +333,7 @@
   "before": "서울주택도시개발공사",
   "developer": "sh 공사",
   "basis": "보류",
-  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "reason": "창동 347·350 일대 32개 동 2,856가구는 K-apt가 SH공사, KB가 대한주택공사를 건설사로 표기한다. 양쪽 모두 공공기관명이다. 서울기록원 창동지구 자료의 설명에는 창동상아와 창동2지구 도면이 언급되며 3단지 원도급 업체를 특정할 수 없다.",
   "naver": "기관 표기",
   "kb": "기관 표기",
   "links": [
@@ -337,10 +342,19 @@
     "https://fin.land.naver.com/complexes/326?tab=complex-info"
    ],
    [
-    "KB부동산",
+    "KB부동산 창동주공3단지 기본정보",
     "https://kbland.kr/se/c/1182"
+   ],
+   [
+    "서울시 공동주택 통합정보마당 창동주공3단지",
+    "https://openapt.seoul.go.kr/openApt/index.do?aptCode=A13204105"
+   ],
+   [
+    "서울기록원 주택 분야 기록과 택지개발지구별 보유 범위",
+    "https://archives.seoul.go.kr/research-guide/3861"
    ]
-  ]
+  ],
+  "followUp": true
  },
  "A13204104": {
   "raw": "대한주택공사",
@@ -473,15 +487,28 @@
   "before": "서울주택도시개발공사",
   "developer": "성원건설",
   "basis": "보류",
-  "reason": "월계동 774의 1,147가구에서 성원건설은 시행사로 기록됐다. 시공사로 바꿀 독립 근거를 찾지 못했다.",
+  "reason": "1993년 보도에 따르면 서울시 도시개발공사가 사업승인을 받은 월계5지구의 공공임대 물량은 1,147가구다. 성원건설은 K-apt 시행사로 기록됐다. 성원건설 실적에 나온 월계4단지 성원아파트는 월계동 322-1의 713가구로 청백1단지와 별개다. 시공사를 확정할 자료는 찾지 못했다.",
   "naver": "동일 단지 미확인",
   "kb": "동일 단지 미확인",
   "links": [
    [
-    "서울특별시 노원구 월계동 월계청백1단지아파트 관리비 조회 서비스",
-    "https://apt.koreacharts.com/apt/A13985106/contents.html"
+    "매일경제 1993년 12월 28일 월계5·6지구 사업승인 보도",
+    "https://www.mk.co.kr/news/economy/1237274"
+   ],
+   [
+    "국토교통부 K-apt 월계청백1단지 현황",
+    "https://www.k-apt.go.kr/cmmn/introMmentPop.do?bjdCode=11&searchOccuDate=201606"
+   ],
+   [
+    "성원건설 회사소개서 14쪽 월계4단지 성원아파트",
+    "https://waf-e.dubudisk.com/sungwon7.dubuplus.com/sungwon%40sungwon.biz/Q18ASKS/DubuDisk/www/200515_%EC%84%B1%EC%9B%90%EA%B1%B4%EC%84%A4%EC%83%81%EB%96%BC%EB%B9%8C_%ED%9A%8C%EC%82%AC%EC%86%8C%EA%B0%9C%EC%84%9C_%EC%84%B8%EB%A1%9C%ED%98%95_%EA%B3%A1%EC%84%A0%ED%99%94.pdf#page=14"
+   ],
+   [
+    "서울기록원 월계지구 공동주택 건설 기록 1982~1993년",
+    "https://archives.seoul.go.kr/aggregation/119902"
    ]
-  ]
+  ],
+  "followUp": true
  },
  "A13985107": {
   "raw": "서울특별시도시개발공사",
@@ -491,7 +518,7 @@
   "before": "서울주택도시개발공사",
   "developer": "(주)태영건설",
   "basis": "보류",
-  "reason": "월계동 781의 520가구와 1998년 8월 10일 승인일이 일치하는 KB는 기산을 건설사로 표기한다. K-apt에는 시공사가 서울특별시도시개발공사, 시행사가 태영건설로 나와 별도 계약 확인을 보류했다.",
+  "reason": "월계동 781의 520가구와 승인일이 일치하는 KB는 기산을 건설사로 적었다. K-apt에는 서울특별시도시개발공사가 시공사, 태영건설이 시행사로 적혔다. 월계5지구 공공분양 520가구 사업승인 보도는 사업 주체만 확인해 준다. 서울기록원 월계지구 목록은 1993년까지여서 1998년 준공한 이 단지의 시공사를 판정할 수 없었다.",
   "naver": "건설사 표기",
   "kb": "건설사 표기",
   "links": [
@@ -500,14 +527,23 @@
     "https://fin.land.naver.com/complexes/225?tab=complex-info"
    ],
    [
-    "KB부동산 월계동 청백4단지 기본정보",
+    "KB부동산 청백4단지 기본정보",
     "https://kbland.kr/se/c/956"
    ],
    [
-    "월계청백4단지 아파트 관리비 조회·비교",
-    "https://www.aptdamoa.com/apt/A13985107/contents.html"
+    "서울시 공동주택 통합정보마당 월계청백4단지",
+    "https://openapt.seoul.go.kr/openApt/index.do?aptCode=A13985107"
+   ],
+   [
+    "매일경제 1993년 12월 28일 월계5·6지구 사업승인 보도",
+    "https://www.mk.co.kr/news/economy/1237274"
+   ],
+   [
+    "서울기록원 월계지구 공동주택 건설 기록 1982~1993년",
+    "https://archives.seoul.go.kr/aggregation/119902"
    ]
-  ]
+  ],
+  "followUp": true
  },
  "A13980510": {
   "raw": "서울특별시 도시개발공사",
@@ -754,10 +790,22 @@
   "before": "서울주택도시개발공사",
   "developer": "sh공사",
   "basis": "보류",
-  "reason": "사용승인일이 SH 설립일보다 앞선다. 공무원 임대주택이라는 사실만 확인돼 실제 시공사 배정을 보류했다.",
+  "reason": "노원구와 공무원연금공단이 상계동 624 상계상록아파트 15단지를 2,100가구로 확인한다. 공단의 2005년 공고는 주거환경 개선 설계용역이어서 1988년 원시공사에 대한 근거가 되지 않는다. 서울기록원의 상계지구 건설 기록 설명에 15단지는 포함되지 않았다.",
   "naver": "동일 단지 미확인",
   "kb": "동일 단지 미확인",
   "links": [
+   [
+    "노원구 상계동 공동주택 현황 131쪽",
+    "https://ebook.nowon.kr/src/viewer/download.php?host=main&no=1&site=20130318_110432#page=131"
+   ],
+   [
+    "공무원연금공단 2005년 상계 상록아파트 주거환경개선공사 설계용역 입찰공고",
+    "https://www.geps.or.kr/notiCommunication_bidContract/520"
+   ],
+   [
+    "서울기록원 상계지구 공동주택 건설 기록",
+    "https://archives.seoul.go.kr/aggregation/119898"
+   ],
    [
     "서울기록원 · SH 연혁",
     "https://archives.seoul.go.kr/contents/house-02"
@@ -766,7 +814,8 @@
     "공무원연금공단",
     "https://www.geps.or.kr/notiCommunication_bidContract/44152"
    ]
-  ]
+  ],
+  "followUp": true
  },
  "A13920803": {
   "raw": "주택공사",
@@ -974,10 +1023,24 @@
   "before": "서울주택도시개발공사",
   "developer": "sh공사",
   "basis": "보류",
-  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "reason": "노원구 자료에서 중계시영3단지 2,619가구를 확인했다. 1989년 보도는 중계 3·4단지 착공 물량을 합쳐 2,439가구로 제시해 준공 규모와 다르고 원도급 업체도 명시하지 않았다. K-apt의 시공사와 시행사가 모두 SH공사로 기재돼 민간 시공사를 확정하지 못했다.",
   "naver": "동일 단지 미확인",
   "kb": "동일 단지 미확인",
-  "links": []
+  "links": [
+   [
+    "노원구 2026년 구정기본현황 91쪽",
+    "https://ebook.nowon.kr/src/viewer/download.php?host=main&no=1&site=20260421_132545#page=91"
+   ],
+   [
+    "한국경제 1989년 8월 30일 서울시 영구임대아파트 착공 보도",
+    "https://www.hankyung.com/article/1989083000181"
+   ],
+   [
+    "서울기록원 주택 분야 기록과 택지개발지구별 보유 범위",
+    "https://archives.seoul.go.kr/research-guide/3861"
+   ]
+  ],
+  "followUp": true
  },
  "A13985909": {
   "raw": "LH공사",
@@ -1127,24 +1190,37 @@
  "A41279931": {
   "raw": "SH공사",
   "units": 712,
-  "after": "시공사 미확인",
+  "after": "공동시공",
   "scope": "공공",
   "before": "서울주택도시개발공사",
   "developer": "금호건설",
-  "basis": "보류",
-  "reason": "진관동 29의 712가구는 K-apt 시행사에 금호건설이 나온다. 은평뉴타운 3지구 A공구 입찰 보도에서 금호산업·벽산건설 컨소시엄이 언급되지만 3관리 대상 동의 실제 도급 범위를 확인할 수 없다.",
+  "basis": "자료 확인",
+  "reason": "서울시 단지정보의 북한산로 2, 9개 동 712가구는 은평뉴타운 3지구 5블록이다. 파이낸셜뉴스가 3-5블록 712가구를 금호건설과 벽산건설이 공동 공급한다고 보도했다. 매일경제는 5블록을 A공구로 명시했고 벽산건설 공시의 SH 발주 A공구 실적과 금호산업의 은평뉴타운 3지구 공사 실적이 확인된다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
   "naver": "동일 단지 미확인",
   "kb": "동일 단지 미확인",
   "links": [
    [
-    "은평뉴타운구파발10단지3관리(서울 은평구 진관동)|아파트|공동주택 정보 - 똑똑정보찾기",
-    "https://dokdokinfo.kr/housingspecific/a41279931/"
+    "서울시 공동주택 통합정보마당 은평뉴타운구파발10단지3관리",
+    "https://openapt.seoul.go.kr/openApt/index.do?aptCode=A41279931"
    ],
    [
-    "은평뉴타운3지구 시공사, 금호·삼성·대우·현대 유력 : 네이트 뉴스",
-    "https://news.nate.com/view/20060418n02047?mid=n0000"
+    "파이낸셜뉴스 2009년 12월 27일 은평뉴타운 3-5블록 공동 공급 보도",
+    "https://www.fnnews.com/news/200912271659315200"
+   ],
+   [
+    "매일경제 은평뉴타운 3지구 A공구 5블록 보도",
+    "https://www.mk.co.kr/news/economy/4349338"
+   ],
+   [
+    "한국거래소 벽산건설 2013년 3분기 보고서 수주 현황",
+    "https://kind.krx.co.kr/external/2013/11/29/001121/20131129002531/11013.htm"
+   ],
+   [
+    "한국거래소 금호산업 2014년 2월 공시 은평뉴타운3지구 공사 현황",
+    "https://kind.krx.co.kr/external/2014/02/24/000027/20140224000209/10601.htm"
    ]
-  ]
+  ],
+  "followUp": true
  },
  "A12220002": {
   "raw": "SH공사",
@@ -1176,7 +1252,7 @@
   "before": "서울주택도시개발공사",
   "developer": "서울시도시개발공사",
   "basis": "보류",
-  "reason": "1988년 준공으로 SH 설립보다 앞선다. 두 포털은 금강개발을 적었으나 공구 기록과 조사자료에 다른 참여사도 등장한다. 1,860가구의 시공 범위를 확정하지 못했다.",
+  "reason": "서울기록원은 목동12단지를 16공구와 연결한다. 두 포털은 금강개발을 적었으나 KCC건설의 16공구 실적과 별도 조사표의 저층 420가구·고층 1,440가구 시공 표기가 일치하지 않는다. 1988년 준공으로 SH 설립보다 앞선다. 원도급·회사별 범위를 확인할 때까지 1,860가구 모두 보류했다.",
   "naver": "건설사 표기",
   "kb": "건설사 표기",
   "links": [
@@ -1187,6 +1263,10 @@
    [
     "KB부동산",
     "https://kbland.kr/se/c/36650"
+   ],
+   [
+    "KCC건설 · 주택공사 실적 30쪽",
+    "https://www.kccworld.net/common/eBook-KOR.pdf#page=15"
    ],
    [
     "서울기록원 · 16공구",
@@ -1200,7 +1280,8 @@
     "서울기록원 · SH 연혁",
     "https://archives.seoul.go.kr/contents/house-02"
    ]
-  ]
+  ],
+  "followUp": true
  },
  "A15807604": {
   "raw": "도시개발공사",
@@ -1466,15 +1547,28 @@
   "before": "서울주택도시개발공사",
   "developer": "SH",
   "basis": "보류",
-  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "reason": "서울시의회 자료의 가양4단지 영구임대 1,998가구와 주소를 확인했다. 위탁관리업체는 원시공사 근거에서 제외했다. 서울기록원에는 가양지구 4단지 공사 도면이 있으나 시공사를 특정할 계약 기록은 확인하지 못했다.",
   "naver": "임대 공고 · 기관 표기",
   "kb": "동일 단지 미확인",
   "links": [
    [
     "네이버페이 임대 공고",
     "https://pre.land.naver.com/complexes/6005509/9050168"
+   ],
+   [
+    "서울시의회 · SH 소유 영구임대주택 현황 14쪽",
+    "https://ms.smc.seoul.kr/attach/record/SEOUL/appendix/a10/A0044045.pdf?time=20260423020939#page=14"
+   ],
+   [
+    "서울시 공동주택 통합정보마당 · 가양4단지",
+    "https://openapt.seoul.go.kr/openApt/index.do?aptCode=A15780705"
+   ],
+   [
+    "서울기록원 · 공동주택 건설 기록 안내",
+    "https://archives.seoul.go.kr/research-guide/3861"
    ]
-  ]
+  ],
+  "followUp": true
  },
  "A15781002": {
   "raw": "SH공사",
@@ -1484,19 +1578,24 @@
   "before": "서울주택도시개발공사",
   "developer": "일성건설",
   "basis": "보류",
-  "reason": "서울시의회 자료로 가양동 1489 공공임대 914가구를 확인했다. 일성건설은 K-apt 시행사에만 기재돼 해당 단지의 원시공사를 확정하지 않았다.",
+  "reason": "가양동 1489의 가양9-1은 1992년 준공한 공공임대 914가구다. 서울기록원에 가양지구 9단지 1·2공구 도면이 따로 있다. 일성건설이 이 임대단지를 시공했는지 확인할 근거가 부족하다.",
   "naver": "동일 단지 미확인",
   "kb": "동일 단지 미확인",
   "links": [
    [
-    "서울시의회 공공임대 재정비 자료 14쪽",
+    "서울시의회 · 가양9-1 공공임대 자료 14쪽",
     "https://ms.smc.seoul.kr/attach/record/SEOUL/appendix/a11/A0071628.pdf?time=20260512133344#page=14"
    ],
    [
-    "서울특별시 강서구 가양동 가양9-1아파트 관리비 조회 서비스",
-    "https://apt.koreacharts.com/apt/a15781002/contents.html"
+    "서울기록원 · 가양지구 9단지 1공구 도면",
+    "https://archives.seoul.go.kr/item/711054"
+   ],
+   [
+    "서울기록원 · 가양지구 9단지 2공구 도면",
+    "https://archives.seoul.go.kr/item/711055"
    ]
-  ]
+  ],
+  "followUp": true
  },
  "A15781003": {
   "raw": "도시개발공사",
@@ -1638,10 +1737,20 @@
   "before": "서울주택도시개발공사",
   "developer": "SH공사",
   "basis": "보류",
-  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "reason": "양천로11길 57의 방화9단지는 2개 동 250가구다. 서울기록원에서 방화지구 9단지 공사 도면 목록을 확인했으나 1996년 준공 당시 시공업체는 확인하지 못했다.",
   "naver": "동일 단지 미확인",
   "kb": "동일 단지 미확인",
-  "links": []
+  "links": [
+   [
+    "서울시 공동주택 통합정보마당 · 방화9단지",
+    "https://openapt.seoul.go.kr/openApt/index.do?aptCode=A15785605"
+   ],
+   [
+    "서울기록원 · 공동주택 건설 기록 안내",
+    "https://archives.seoul.go.kr/research-guide/3861"
+   ]
+  ],
+  "followUp": true
  },
  "A15785709": {
   "raw": "서울시도시개발공사",
@@ -1651,7 +1760,7 @@
   "before": "서울주택도시개발공사",
   "developer": "서울시도시개발공사",
   "basis": "보류",
-  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "reason": "방화동 832의 1994년 준공 3개 동 488가구가 일치한다. KB에는 도시개발공사로 표기됐으며 서울기록원 방화지구 3단지 자료에서도 실제 시공업체를 확인하지 못했다.",
   "naver": "기관 표기",
   "kb": "기관 표기",
   "links": [
@@ -1660,10 +1769,19 @@
     "https://fin.land.naver.com/complexes/31?tab=complex-info"
    ],
    [
-    "KB부동산",
+    "KB부동산 · 방화3단지 청솔",
     "https://kbland.kr/se/c/538"
+   ],
+   [
+    "서울시 공동주택 통합정보마당 · 방화청솔3단지",
+    "https://openapt.seoul.go.kr/openApt/index.do?aptCode=A15785709"
+   ],
+   [
+    "서울기록원 · 방화지구 3단지 현황측량도",
+    "https://archives.seoul.go.kr/item/718083"
    ]
-  ]
+  ],
+  "followUp": true
  },
  "A15286809": {
   "raw": "대한주택공사",
@@ -1882,23 +2000,28 @@
   "before": "서울주택도시개발공사",
   "developer": "SH공사",
   "basis": "보류",
-  "reason": "SH 공고가 난곡로 80의 신림SH빌 150가구를 신림7구역으로 명시한다. 당시 신림7구역 재개발 시공자로 대우건설이 선정됐고 준공한 같은 구역 분양동 시공사도 대우건설이다. 임대동 개별 도급계약은 확인하지 못했다. 임대동 단독 실적으로 배정하지 않았다.",
+  "reason": "서울시 정비사업 자료에서 신림7구역 499가구는 분양 349가구와 임대 150가구로 나뉜다. 대우건설의 신림2차 푸르지오 시공 실적은 난곡로 66의 분양 8개 동 349가구와 일치한다. 난곡로 80의 임대 1개 동 150가구를 시공했다는 별도 근거는 확인하지 못했다.",
   "naver": "동일 단지 미확인",
   "kb": "동일 단지 미확인",
   "links": [
    [
-    "SH 2026년 재개발임대주택 모집공고 37쪽",
-    "https://naver-file.ebunyang.co.kr/files/naver_bunyang/pdf/60064/uploadfile_20260805514254.pdf#page=37"
+    "서울시 · 정비사업 추진 현황 4쪽 424번 신림7",
+    "https://opengov.seoul.go.kr/og/com/download.php?dname=%EC%A0%95%EB%B9%84%EC%82%AC%EC%97%85+%EC%B6%94%EC%A7%84+%ED%98%84%ED%99%A9+%2822%EB%85%843%EB%B6%84%EA%B8%B0%2C+22.9.30.%EA%B8%B0%EC%A4%80%29.pdf&dtype=basic&fid=193438&nid=27048922&rid=&uri=%2Fsites%2Fdefault%2Ffiles%2Fpublic_new%2F202210%2F193438.pdf#page=4"
    ],
    [
-    "파이낸셜뉴스 2002년 5월 15일 신림4·7지구 재개발 시공자",
-    "https://www.fnnews.com/news/200205150753487500"
+    "대우건설 · 신림2차 푸르지오 시공 실적",
+    "https://www.prugio.com/brand/record.aspx?gbn=&page=35&srchText="
    ],
    [
-    "신림2차푸르지오 실거래가 · 관악구 신림동",
-    "https://zip.statnorth.kr/apt/%EC%84%9C%EC%9A%B8/%EA%B4%80%EC%95%85%EA%B5%AC/%EC%8B%A0%EB%A6%BC%EB%8F%99-%EC%8B%A0%EB%A6%BC2%EC%B0%A8%ED%91%B8%EB%A5%B4%EC%A7%80%EC%98%A4-9075399161f2"
+    "서울시 공동주택 통합정보마당 · 신림SH빌 임대",
+    "https://openapt.seoul.go.kr/openApt/index.do?aptCode=A15101509"
+   ],
+   [
+    "서울시 공동주택 통합정보마당 · 신림2차푸르지오 분양",
+    "https://openapt.seoul.go.kr/commonPortal/programLink.do?aptCode=A15101503&codParams=&jspNm=%2FopenApt%2FdMenu%2FdangiInfo%2FdangiInfo.open&tr_code=sweb"
    ]
-  ]
+  ],
+  "followUp": true
  },
  "A15101507": {
   "raw": "LH",
@@ -1985,12 +2108,12 @@
  "A13593908": {
   "raw": "SH공사",
   "units": 1623,
-  "after": "시공사 미확인",
+  "after": "남광토건",
   "scope": "공공",
   "before": "서울주택도시개발공사",
   "developer": "남강개발",
-  "basis": "보류",
-  "reason": "개포동 12의 1,623가구에 남강개발은 시행사로 기재됐다. KB 대치 1,758가구는 사용승인일이 329일 다르므로 배제했다.",
+  "basis": "자료 확인",
+  "reason": "남광토건의 주택 시공 실적에 도시개발공사가 발주한 대치지구 1공구 제1차 영구임대 공사(1990.9.13~1991.11.15)가 있다. 당시 공급 보도에서 대치지구 1차는 모두 영구임대 1,623가구다. 서울시의회가 밝힌 대치1단지 영구임대 규모와 일치하며 K-apt 사용승인일은 1991.11.20이다. 별도 2차 사업은 제외했다. 1차 전체에 대한 단독 도급계약서까지 확인한 것은 아니다.",
   "naver": "임대 공고 · 기관 표기",
   "kb": "일치 조건 미충족 · 복수 업체",
   "links": [
@@ -1999,14 +2122,27 @@
     "https://pre.land.naver.com/complexes/6005493/9050163"
    ],
    [
-    "KB부동산 개포동 대치 기본정보",
+    "KB부동산",
     "https://kbland.kr/se/c/128"
    ],
    [
-    "SH대치1단지아파트(서울특별시 강남구 개포동) 실거래가 - 부동산계산기.com",
-    "https://xn--989a00af8jnslv3dba.com/%EC%8B%A4%EA%B1%B0%EB%9E%98/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C_%EA%B0%95%EB%82%A8%EA%B5%AC_%EA%B0%9C%ED%8F%AC%EB%8F%99/SH%EB%8C%80%EC%B9%981%EB%8B%A8%EC%A7%80%EC%95%84%ED%8C%8C%ED%8A%B8"
+    "남광토건 · 주택 시공 실적 중 대치지구 1공구",
+    "https://www.namkwang.co.kr/BfHouse/NGBFAT01/tablelist/1"
+   ],
+   [
+    "중앙일보 · 대치지구 1·2차 사업 구분",
+    "https://www.joongang.co.kr/article/2419151"
+   ],
+   [
+    "매일경제 1991.8.27 · 대치지구 영구임대 1,623가구",
+    "https://m.mk.co.kr/amp/1002376"
+   ],
+   [
+    "서울시의회 · SH 소유 영구임대주택 현황 14쪽",
+    "https://ms.smc.seoul.kr/attach/record/SEOUL/appendix/a10/A0044045.pdf?time=20260423020939#page=14"
    ]
-  ]
+  ],
+  "followUp": true
  },
  "A13599402": {
   "raw": "대한주택공사",
@@ -2405,15 +2541,33 @@
  "A40072002": {
   "raw": "LH",
   "units": 770,
-  "after": "시공사 미확인",
+  "after": "공동시공",
   "scope": "공공",
   "before": "한국토지주택공사",
   "developer": "한일건설",
-  "basis": "보류",
-  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "basis": "자료 확인",
+  "reason": "인천영종 A5블록 국민임대 770가구의 가구 수와 입주 시기를 LH 영종1단지 자료와 대조했다. 2009년 11월 11일 한일건설의 A5블록 아파트 1공구 계약 공시 6항은 토건 80%, 소방 100% 지분을 구분한다. 토건 계약 지분으로 담당 가구 수를 나누지 않았다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
   "naver": "동일 단지 미확인",
   "kb": "동일 단지 미확인",
-  "links": []
+  "links": [
+   [
+    "한일건설 A5블록 원계약 공시 6항",
+    "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20091111800062"
+   ],
+   [
+    "LH 영종1단지 주소 및 가구 수",
+    "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=07&ccrCnntSysDsCd=03&mi=1026&panId=2015122300017234&uppAisTpCd=06"
+   ],
+   [
+    "인천영종 A5블록 모집 팸플릿 770가구",
+    "https://cityplan.rsun.kr/photo/complex/apt_supply_mst/uploadfile_201106025603271.pdf#page=5"
+   ],
+   [
+    "2012년 10월 입주 시기와 가구 수",
+    "https://www.hankyung.com/article/201205143005i"
+   ]
+  ],
+  "followUp": true
  },
  "A40034007": {
   "raw": "대한주택공사",
@@ -2792,12 +2946,12 @@
  "A40574201": {
   "raw": "LH공사",
   "units": 3208,
-  "after": "시공사 미확인",
+  "after": "서희건설 · 진흥기업 · 동양건설산업",
   "scope": "공공",
   "before": "한국토지주택공사",
   "developer": "서희건설, 진흥건설, 동양건설",
-  "basis": "보류",
-  "reason": "두 포털에는 한 업체가 기재됐지만 이 단지 또는 통합 단지의 K-apt 시행사란에 여러 건설사가 등장한다. 참여 범위가 불명확해 단독 실적으로 배정하지 않았다.",
+  "basis": "자료 확인",
+  "reason": "인천향촌 1~3공구의 원도급사를 각 사 계약 공시에서 확인했다. 라비채의 공구별 납품 실적에는 서희건설 963가구, 진흥기업 1,208가구, 동양건설산업 1,037가구가 명시돼 있다. 1공구는 서희건설의 실적과도 일치한다. 세 공구의 합계가 3,208가구로 K-apt와 맞아 공구별로 집계했다. 별도 4공구 438가구는 제외했다. 2·3공구의 가구 수는 납품사 기록에서만 확인했다.",
   "naver": "건설사 표기",
   "kb": "건설사 표기",
   "links": [
@@ -2808,6 +2962,45 @@
    [
     "KB부동산",
     "https://kbland.kr/se/c/16150"
+   ],
+   [
+    "서희건설 1공구 계약",
+    "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20071130900017"
+   ],
+   [
+    "진흥기업 2공구 계약",
+    "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20071130800003"
+   ],
+   [
+    "동양건설산업 3공구 계약",
+    "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20071204800245"
+   ],
+   [
+    "서희건설 · 1공구 12개 동",
+    "https://www.seohee.co.kr/home/seohees/base/v2.seohee.sub02/v2.seohee.sub01.v5.php"
+   ],
+   [
+    "라비채 · 1~3공구별 가구 수",
+    "https://laviche1.cafe24.com/shopinfo/result3.html"
+   ],
+   [
+    "이수건설 · 별도 4공구",
+    "https://const.isu.co.kr/kor/prcenter/press_view.jsp?flag=&pageno=6&sch_cd=all&sch_nm=&sno=92"
+   ]
+  ],
+  "followUp": true,
+  "parts": [
+   [
+    "서희건설",
+    963
+   ],
+   [
+    "진흥기업",
+    1208
+   ],
+   [
+    "동양건설산업",
+    1037
    ]
   ]
  },
@@ -3406,20 +3599,29 @@
  "A10024465": {
   "raw": "한국주택토지공사",
   "units": 500,
-  "after": "시공사 미확인",
+  "after": "공동시공",
   "scope": "공공",
   "before": "한국토지주택공사",
   "developer": "경남기업",
-  "basis": "보류",
-  "reason": "주소·가구 수·승인일 중 일치하지 않는 항목이 있어 시공사를 확정하지 못했다.",
+  "basis": "자료 확인",
+  "reason": "LH 수원고등 C1블록 행복주택 최초 공고는 사업주체를 한국토지주택공사, 시공업체를 경남기업 외 5개사로 구분한다. 후속 공고에서 C1블록의 단지명과 고등로 8을 확인했다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
   "naver": "동일 단지 미확인",
   "kb": "일치 조건 미충족 · 복수 업체",
   "links": [
    [
     "KB부동산",
     "https://kbland.kr/se/c/340462"
+   ],
+   [
+    "LH 수원고등 C1 행복주택 입주자모집공고",
+    "https://www.myhome.go.kr/hws/com/fms/cvplFileDownload.do?atchFileId=16ed46c507632&fileSn=1#page=33"
+   ],
+   [
+    "LH 수원고등2단지 단지명 및 주소",
+    "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=10&ccrCnntSysDsCd=03&panId=2015122300021130&uppAisTpCd=06"
    ]
-  ]
+  ],
+  "followUp": true
  },
  "A44281604": {
   "raw": "LH공사",
@@ -3594,15 +3796,29 @@
  "A44376001": {
   "raw": "한국토지주택공사",
   "units": 2289,
-  "after": "시공사 미확인",
+  "after": "계룡건설산업",
   "scope": "공공",
   "before": "한국토지주택공사",
   "developer": "계룡건설",
-  "basis": "보류",
-  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "basis": "자료 확인",
+  "reason": "LH 공고의 수원광교 A19블록은 광교중앙로 247의 32단지 2,289가구다. 계룡건설산업이 2008년 12월 11일 A19블록 아파트 1공구와 2공구 건설공사 계약을 각각 공시했다. 두 공시 모두 계약상대는 대한주택공사이고 별도 공동수급 지분 기재는 없다. K-apt 시행사란에도 계룡건설이 기재돼 있다.",
   "naver": "동일 단지 미확인",
   "kb": "동일 단지 미확인",
-  "links": []
+  "links": [
+   [
+    "LH 수원광교 A19블록·가구 수·주소",
+    "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=07&ccrCnntSysDsCd=03&panId=2015122300019429&uppAisTpCd=06"
+   ],
+   [
+    "계룡건설산업 1공구 계약 공시",
+    "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20081211800028"
+   ],
+   [
+    "계룡건설산업 2공구 계약 공시",
+    "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20081211800021"
+   ]
+  ],
+  "followUp": true
  },
  "A44328001": {
   "raw": "LH",
@@ -3909,15 +4125,25 @@
  "A10024607": {
   "raw": "경기주택도시공사",
   "units": 300,
-  "after": "시공사 미확인",
+  "after": "공동시공",
   "scope": "공공",
   "before": "경기주택도시공사",
   "developer": "이수건설(주)",
-  "basis": "보류",
-  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "basis": "자료 확인",
+  "reason": "경기주택도시공사 사업편람 454쪽의 성남판교 경기행복주택 공사개요는 시공사를 이수건설 외 2개사로 적었다. 판교로319번길 14, 300가구, 준공일 2020년 8월 10일이 모두 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
   "naver": "동일 단지 미확인",
   "kb": "동일 단지 미확인",
-  "links": []
+  "links": [
+   [
+    "GH 사업편람 454쪽",
+    "https://fliphtml5.com/drpiw/iwgm/%EA%B2%BD%EA%B8%B0%EC%A3%BC%ED%83%9D%EB%8F%84%EC%8B%9C%EA%B3%B5%EC%82%AC_%EC%82%AC%EC%97%85%ED%8E%B8%EB%9E%8C/454/"
+   ],
+   [
+    "건축공간연구원 건축자산 정보",
+    "https://www.aurum.re.kr/Bits/BuildingDoc.aspx?num=9769&page=1&tb=A"
+   ]
+  ],
+  "followUp": true
  },
  "A46341010": {
   "raw": "한국토지주택공사",
@@ -6254,15 +6480,29 @@
  "A10027148": {
   "raw": "한국토지주택공사",
   "units": 1058,
-  "after": "시공사 미확인",
+  "after": "공동시공",
   "scope": "공공",
   "before": "한국토지주택공사",
   "developer": "양우건설,효림종합건설,평광건설,혜성산업",
-  "basis": "보류",
-  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "basis": "자료 확인",
+  "reason": "LH 공고 18쪽에는 A16-2·3블록 시공업체로 양우건설만 기재했다. 같은 블록 11공구 수주 보도에서 양우건설과 효림종합건설 등 공동계약이 확인된다. 미리내마을 4-2단지는 A16-2의 1,058가구로, 공구 지분은 가구별 배분 근거가 되지 않는다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
   "naver": "동일 단지 미확인",
   "kb": "동일 단지 미확인",
-  "links": []
+  "links": [
+   [
+    "LH A16-2 단지명·주소와 가구 수",
+    "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=07&ccrCnntSysDsCd=03&mi=1026&panId=2015122300020311&uppAisTpCd=06"
+   ],
+   [
+    "이수건설 게시 11공구 공동수주 보도",
+    "https://const.isu.co.kr/kor/prcenter/press_view.jsp?flag=&pageno=6&sch_cd=total&sch_nm=&sno=149"
+   ],
+   [
+    "LH 최초 모집공고 18쪽",
+    "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=26913308#page=18"
+   ]
+  ],
+  "followUp": true
  },
  "A47274214": {
   "raw": "한국토지주택공사",
@@ -6670,8 +6910,8 @@
   "scope": "공공",
   "before": "한국토지주택공사",
   "developer": "(주)서한",
-  "basis": "포털 일치",
-  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "basis": "자료 확인",
+  "reason": "시흥장현 A-12블록 8공구 413가구의 모집공고에는 서한만 적혀 있으나 낙찰 보도에는 서한과 태평양개발이 공동수급한 것으로 나온다. 서한의 계약 공시도 같은 공구다. 80%와 20%는 계약 지분이라 가구 수에 적용하지 않았다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
   "naver": "복수 업체",
   "kb": "복수 업체",
   "links": [
@@ -6682,6 +6922,18 @@
    [
     "KB부동산",
     "https://kbland.kr/se/c/47702"
+   ],
+   [
+    "시흥장현 A-12블록 모집공고",
+    "https://www.myhome.go.kr/hws/com/fms/cvplFileDownload.do?atchFileId=178a651d13641&fileSn=1"
+   ],
+   [
+    "대한경제 · 공동수급과 낙찰 결과",
+    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=201911201611499680455"
+   ],
+   [
+    "서한 · 8공구 계약 공시",
+    "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20200520900447"
    ]
   ]
  },
@@ -7251,15 +7503,33 @@
  "A44671101": {
   "raw": "LH",
   "units": 980,
-  "after": "시공사 미확인",
+  "after": "삼환까뮤",
   "scope": "공공",
   "before": "한국토지주택공사",
   "developer": "LH",
-  "basis": "보류",
-  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "basis": "자료 확인",
+  "reason": "LH 공고에서 용인서천3은 서천서로 125 서천마을휴먼시아3단지 980가구다. 삼환까뮤는 대한주택공사가 발주한 용인서천 3블록 아파트 건설공사 1공구를 2009년 2월 5일 공시했다. 자재 발주 내역의 3블록 1공구 국민임대 980호와 시공사별 납품 실적의 삼환까뮤 용인서천 980호가 일치한다. 계약 공시에 별도 공동수급 지분 기재는 없다.",
   "naver": "동일 단지 미확인",
   "kb": "동일 단지 미확인",
-  "links": []
+  "links": [
+   [
+    "삼환까뮤 용인서천 3블록 1공구 공시",
+    "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20090205800038"
+   ],
+   [
+    "LH 용인서천3 주소와 세대 수",
+    "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=07&ccrCnntSysDsCd=03&panId=2015122300019457&uppAisTpCd=06"
+   ],
+   [
+    "발주내역서 3블록 1공구 980호 사본",
+    "https://www.scribd.com/document/932995191/%EB%B0%9C%EC%A3%BC%EB%82%B4%EC%97%AD%EC%84%9C-%EC%9A%A9%EC%9D%B8%EC%84%9C%EC%B2%9C2-3BL-%EC%9E%90%EC%A0%84%EA%B1%B0%EB%B3%B4%EA%B4%80%EB%8C%80"
+   ],
+   [
+    "시공사별 자재 납품 실적",
+    "https://chi.easyroom.co.kr/result03/"
+   ]
+  ],
+  "followUp": true
  },
  "A44691505": {
   "raw": "LH",
@@ -7435,15 +7705,29 @@
  "A10020594": {
   "raw": "한국토지주택공사",
   "units": 882,
-  "after": "시공사 미확인",
+  "after": "공동시공",
   "scope": "공공",
   "before": "한국토지주택공사",
   "developer": "SG신성건설(주)",
-  "basis": "보류",
-  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "basis": "자료 확인",
+  "reason": "파주운정3 A47블록 행복주택 입주자 모집공고 9절은 사업주체를 한국토지주택공사 인천지역본부로, 시공업체를 에스지신성건설·태조건설·풍림산업·성일기계로 구분한다. LH 후속 공고에서 물향기마을 7단지와 물향기2로 140을 확인했다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
   "naver": "동일 단지 미확인",
   "kb": "동일 단지 미확인",
-  "links": []
+  "links": [
+   [
+    "LH 모집공고 9절 시공업체",
+    "https://naver-file.ebunyang.co.kr/files/naver_bunyang/pdf/60260/uploadfile_20221202363862.pdf#page=31"
+   ],
+   [
+    "LH 파주운정3 A47 최초 공고",
+    "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=10&ccrCnntSysDsCd=03&mi=1026&panId=2015122300012867&uppAisTpCd=06"
+   ],
+   [
+    "LH A47블록 단지명과 주소",
+    "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=10&ccrCnntSysDsCd=03&mi=1026&panId=2015122300016414&uppAisTpCd=06"
+   ]
+  ],
+  "followUp": true
  },
  "A41319001": {
   "raw": "한국토지주택공사",
@@ -7772,8 +8056,8 @@
   "scope": "공공",
   "before": "한국토지주택공사",
   "developer": "lh",
-  "basis": "포털 일치",
-  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "basis": "자료 확인",
+  "reason": "화성능동 B-1블록 447가구는 공공분양과 행복주택이 함께 있는 단지다. LH 공고에서 사업주체는 LH, 시공업체는 양우건설·새천년종합건설·효림종합건설로 확인된다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
   "naver": "복수 업체",
   "kb": "복수 업체",
   "links": [
@@ -7784,6 +8068,14 @@
    [
     "KB부동산",
     "https://kbland.kr/se/c/381515"
+   ],
+   [
+    "화성능동 B-1블록 모집공고 · 시공업체 현황",
+    "https://www.myhome.go.kr/hws/com/fms/cvplFileDownload.do?atchFileId=17a3cb0567447&fileSn=1#page=26"
+   ],
+   [
+    "LH 청약플러스 · 화성능동 B-1블록 규모",
+    "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=39&ccrCnntSysDsCd=02&mi=1027&panId=0000060338&uppAisTpCd=39"
    ]
   ]
  },
@@ -7950,8 +8242,8 @@
   "scope": "공공",
   "before": "한국토지주택공사",
   "developer": "신동아건설(주)",
-  "basis": "포털 일치",
-  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "basis": "자료 확인",
+  "reason": "양주회천 A18블록 1,304가구 모집공고의 사업주체는 LH 서울지역본부, 시공업체는 신동아건설·선원건설·강산건설이다. 선원건설 실적의 A18블록 3공구와도 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
   "naver": "복수 업체",
   "kb": "복수 업체",
   "links": [
@@ -7962,6 +8254,14 @@
    [
     "KB부동산",
     "https://kbland.kr/se/c/381505"
+   ],
+   [
+    "LH 양주회천 A18블록 모집공고 · 시공업체 현황",
+    "https://image.ebunyang.co.kr/files/bunyang/pdf/uploadfile_202105315912679.pdf"
+   ],
+   [
+    "선원건설 · 주택사업 실적",
+    "https://www.sunwon.co.kr/majorbussiness?menu=house"
    ]
   ]
  },

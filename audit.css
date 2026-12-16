@@ -37,6 +37,10 @@
 .agency-links{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}
 .agency-links button{padding:7px 10px;font-size:13px;border-radius:6px;background:var(--wash);color:var(--blue)}
 .agency-links button[aria-pressed=true]{background:var(--navy);color:var(--active)}
+#decision{margin-left:auto;min-height:38px;padding:5px 28px 5px 10px;color:var(--fg);background:var(--white);border:1px solid var(--line);border-radius:5px;appearance:auto;font-size:14px}
+.review-flag{color:var(--accent);font-size:13px;font-weight:600}
+@media(max-width:430px){#decision{font-size:13px;padding-right:5px}.agency-links button{padding-inline:8px}}
+@media(max-width:350px){#decision{width:100%}}
 #agency-summary{font-size:15px;line-height:1.65;margin:10px 0;color:var(--fg)}
 .report-tools{padding-top:28px}
 .report-tools p{font-size:14px}

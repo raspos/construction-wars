@@ -26,9 +26,17 @@ for (const r of input) {
   // Reviews are tied to a single K-apt snapshot and unit of management.
   const review=reviews[r.code]
   if(review){
-    const {raw,units,after,...audit}=review
+    const {raw,units,after,parts,...audit}=review
     assert.deepEqual([r.raw,r.units,r.builder,!!r.parts],[raw,units,audit.before,false],r.code)
     assert(after && audit.reason && audit.basis,r.code)
+    if(parts){
+      assert(audit.basis==='자료 확인'&&parts.length>1,r.code)
+      assert(parts.every(([co,n])=>co&&Number.isSafeInteger(n)&&n>0),r.code)
+      assert.equal(new Set(parts.map(([co])=>co)).size,parts.length,r.code)
+      assert.equal(parts.reduce((s,[,n])=>s+n,0),r.units,r.code)
+      assert.equal(parts.map(([co])=>co).join(' · '),after,r.code)
+      r.parts=parts
+    }
     r.audit=audit
     r.builder=after
   }

@@ -39,16 +39,24 @@ export function compareDistricts(rows,recent,retain=false){
     || a.name.localeCompare(b.name,'ko'))
 }
 
-export function findPlaces(areas,query,changedOnly){
+const added = row => row.audit.followUp && corrected(row)
+const filters = new Map([
+  ['new',added], ['held',r=>!corrected(r)], ['portals',r=>r.audit.basis==='포털 일치'],
+  ['docs',r=>r.audit.basis==='자료 확인']
+])
+
+export function findPlaces(areas,query,changedOnly,decision=''){
   const q=key(query)
+  const test=filters.get(decision)
+  const agency=({sh:'서울주택도시개발공사',lh:'한국토지주택공사',gh:'경기주택도시공사',주공:'대한주택공사'})[q]
   const results=[]
   for(const area of areas){
     if(changedOnly && !area.changed)continue
     const label=[area.name,area.original].some(name=>key(area.province+name).includes(q))
-    const agency=({sh:'서울주택도시개발공사',lh:'한국토지주택공사',gh:'경기주택도시공사',주공:'대한주택공사'})[q]
-    const matches=label?area.audited:area.audited.filter(row=>agency?row.audit.before===agency:
+    const subset=test?area.audited.filter(test):area.audited
+    const matches=label?subset:subset.filter(row=>agency?row.audit.before===agency:
       [row.name,row.code,row.road,row.address,row.audit.before,row.builder,row.dong+row.name,area.name+row.name].some(s=>s && key(s).includes(q)))
-    if(label || matches.length)results.push({...area,matches,open:!label})
+    if((label&&!test)||matches.length)results.push({...area,matches,open:!label||decision==='new'})
   }
   return results
 }
@@ -73,6 +81,7 @@ function evidence(row,recent){
     </div>
     <div>
       <p class="decision">${after} · ${html(a.basis)}</p>
+      ${added(row)?'<span class="review-flag">재조사로 확인</span>':''}
       <p class="reason">${html(a.reason)}</p>
       <dl class="references">
         <dt>K-apt 시공사</dt><dd>${html(row.raw||'기재 없음')}</dd>
@@ -128,11 +137,16 @@ async function init(){
     return
   }
   const all=counts(targets)
+  const second=targets.filter(r=>r.audit.followUp)
+  const resolved=second.filter(added)
+  $('followup').textContent=`‘이번에 확인’은 1차 조사에서 보류한 뒤 다시 검토한 ${second.length}단지 중 시공 근거를 찾은 ${resolved.length}단지 ${num(summarize(resolved).units)}가구입니다. 기관·확인 상태·검색 조건은 표시할 단지만 좁히며 1위는 해당 지역 전체 단지로 계산합니다.`
   $('universe').textContent=`기존 순위에서 공공기관 명의로 집계한 ${all.core}단지와 기관명 약칭·지자체·복수 표기 등 연관 ${all.related}단지를 조사했습니다. 두 집단의 보정을 모두 반영했습니다.`
   $('as-of').textContent=date(AS_OF)
   const params=new URLSearchParams(location.search)
   let recent=params.get('years')==='10', changedOnly=params.get('view')==='changed'
   const input=$('lookup'), list=$('comparisons')
+  const decision=$('decision')
+  if(filters.has(params.get('review')))decision.value=params.get('review')
   const shortcuts=[...document.querySelectorAll('[data-query]')]
   const period=[...$('period').children], view=[...$('view').children]
   const retain=$('retain')
@@ -159,19 +173,21 @@ async function init(){
       const subset=findPlaces(modes[0][Number(recent)],q,false).flatMap(p=>p.matches)
       const stats=summarize(subset)
       const {joint,unknown}=stats
-      const total=stats.count-joint.rows.length-unknown.rows.length
+      const split=subset.filter(r=>r.parts?.length).length
+      const total=stats.count-joint.rows.length-unknown.rows.length-split
       const sh=key(q)==='sh'&&!recent?' 이 중 19곳은 시행사도 SH로 기재됐습니다.':''
-      $('agency-summary').textContent=`지도 기준 · ${agency.dataset.query} 명의 ${stats.count}단지 ${num(stats.units)}가구 중 한 업체로 집계한 곳은 ${total}단지, 공동시공은 ${joint.rows.length}단지, 미확인은 ${unknown.rows.length}단지입니다.${sh}`
+      $('agency-summary').textContent=`지도 기준 · ${agency.dataset.query} 명의 ${stats.count}단지 ${num(stats.units)}가구 중 한 업체로 집계한 곳은 ${total}단지, ${split?`업체별로 나눈 곳은 ${split}단지, `:''}공동시공은 ${joint.rows.length}단지, 미확인은 ${unknown.rows.length}단지입니다.${sh}`
     }
-    visible=findPlaces(places,q,changedOnly)
+    visible=findPlaces(places,q,changedOnly,decision.value)
     view.forEach((btn,i)=>btn.setAttribute('aria-pressed',String(!!i===changedOnly)))
-    $('found').textContent=`${num(visible.length)}개 지역 · 조사 ${num(visible.reduce((sum,p)=>sum+p.matches.length,0))}단지`
+    const matches=visible.flatMap(p=>p.matches)
+    $('found').textContent=`${num(visible.length)}개 지역 · ${num(matches.length)}단지 · ${num(matches.reduce((s,r)=>s+r.units,0))}가구`
     list.innerHTML=visible.map((p,i)=>district(p,i,expanded.has(p.id) || p.open || !!q && visible.length===1)).join('')||
-      `<div class="empty"><p>${q?'검색 조건에 맞는 지역이나 조사 단지가 없습니다.':'선택한 기간에는 1위가 바뀐 지역이 없습니다.'}</p><button id="clear">전체 지역 보기</button></div>`
+      `<div class="empty"><p>${q||decision.value?'검색 조건에 맞는 지역이나 조사 단지가 없습니다.':'선택한 기간에는 1위가 바뀐 지역이 없습니다.'}</p><button id="clear">전체 지역 보기</button></div>`
     list.querySelectorAll('details[open]').forEach(fill)
-    if(!visible.length)$('clear').onclick=()=>{input.value='';changedOnly=false;show();input.focus()}
+    if(!visible.length)$('clear').onclick=()=>{input.value='';changedOnly=false;decision.value='';show();input.focus()}
     const url=new URL(location.href)
-    for(const [k,v] of [['years',recent?'10':''],['view',changedOnly?'changed':''],['q',q],['hold',retain.checked?'keep':'']]){
+    for(const [k,v] of [['years',recent?'10':''],['view',changedOnly?'changed':''],['q',q],['hold',retain.checked?'keep':''],['review',decision.value]]){
       if(v)url.searchParams.set(k,v)
       else url.searchParams.delete(k)
     }
@@ -199,6 +215,7 @@ async function init(){
     show(true)
   }
   input.addEventListener('input',()=>show())
+  decision.onchange=()=>show()
   shortcuts.forEach(b=>{
     b.onclick=()=>{input.value=key(input.value)===key(b.dataset.query)?'':b.dataset.query;changedOnly=false;show()}
   })

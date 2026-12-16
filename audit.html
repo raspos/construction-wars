@@ -50,6 +50,13 @@
         <button data-query="SH">SH</button>
         <button data-query="LH">LH</button>
         <button data-query="주공">대한주택공사</button>
+        <select id="decision" aria-label="시공사 확인 상태">
+          <option value="">전체 대조 결과</option>
+          <option value="new">이번에 확인</option>
+          <option value="docs">자료 확인</option>
+          <option value="portals">포털 일치</option>
+          <option value="held">보류</option>
+        </select>
       </div>
       <p id="agency-summary" hidden></p>
       <details class="method">
@@ -58,6 +65,7 @@
         <p>공공기관 333곳 중 네이버페이에서 265곳, KB에서 261곳의 후보 단지나 임대 공고를 찾았습니다. 두 서비스 모두에서 후보를 찾은 260곳에는 시공사 칸이 비었거나 단지 구분이 달라 보류한 경우도 포함됩니다.</p>
         <p>2026.12.16에 네이버페이 부동산과 KB부동산에서 주소·가구 수·사용승인일을 대조했습니다. 임대는 모집공고도 살폈습니다. ‘동일 단지 미확인’은 검색으로 연결할 수 없었다는 뜻으로 해당 포털에 자료가 없다는 뜻은 아닙니다.</p>
         <p>‘자료 확인’은 모집공고·공시·계약·당시 보도 등을 추가 대조했습니다. ‘포털 일치’는 두 포털의 건설사 표기가 같고 다른 근거와 충돌이 드러나지 않은 경우에 적용한 잠정 분류입니다. 포털끼리 같은 자료를 쓸 수 있으며 단독 시공이 입증된 것은 아닙니다.</p>
+        <p id="followup"></p>
         <p>‘보류’는 실제 건설사를 가리기 어려운 상태입니다. 지도에서는 기관의 직접 시공이 확인되지 않은 가구를 시공사 미확인에 넣습니다. 위 선택란을 켜면 이 표에 한해 보류 단지를 종전대로 집계합니다. ‘공동시공’으로 확인된 건은 유지합니다.</p>
         <p>시행사와 시공사는 다른 역할입니다. SH 등 기관명이나 시행사 칸의 건설사명만으로 시공사를 정하지 않았습니다. SH가 발주한 공사의 <a href="https://biz.chosun.com/real_estate/real_estate_general/2024/02/13/PNST6LGSZJFMXO5TSISHVWFTNI/" target="_blank" rel="noopener">직접시공제</a>는 원도급사의 직접 시공 비율에 관한 제도입니다.</p>
         <p>선택한 기간의 수도권 아파트 전체를 같은 기준으로 두 번 집계했습니다. 보정 전에는 K-apt 시공사명을 정리한 값을, 보정 후에는 단지별 검토 결과를 적용했습니다. 가구 수는 두 집계 모두 K-apt 기준입니다.</p>
