@@ -21,6 +21,12 @@ header{border-bottom:1px solid var(--line)}
 .wordmark span{color:#b56f42}
 nav{gap:18px;color:var(--muted);font-size:14px}
 nav button,.icon{height:42px}
+#audit{font-weight:600;color:var(--accent);text-underline-offset:4px;text-decoration:none}
+#audit:hover{text-decoration:underline}
+.audit-note{margin:18px 0;padding:1px 15px 16px;border:1px solid var(--line);border-radius:8px;font-size:14px;word-break:keep-all;overflow-wrap:anywhere}
+.audit-note a{color:var(--accent)}
+@media(max-width:610px){#audit span{display:none}#audit{margin-right:5px}}
+@media(max-width:390px){.mast #share svg,.mast #about svg{display:none}.mast nav{font-size:12px}}
 #about span{margin-left:-6px}
 #theme{width:38px}
 #share{border:1px solid var(--line);border-radius:5px;padding:0 13px;height:34px;color:var(--fg)}

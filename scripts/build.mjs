@@ -4,6 +4,7 @@ import {normalize} from './normalize.mjs'
 import assert from 'node:assert/strict'
 
 const input=JSON.parse(readFileSync(process.argv[2]||'capital.json','utf8'))
+const reviews=JSON.parse(readFileSync(new URL('./contractors.json',import.meta.url),'utf8'))
 const districts=JSON.parse(readFileSync('data/districts.geojson','utf8')).features.map(f=>f.properties)
 const key=s=>s.replace(/시 (?=.+구$)/,'').replace(/\s/g,'')
 const seen=new Set()
@@ -22,7 +23,17 @@ for (const r of input) {
     r.builder='동원건설 · 두산건설'
   } else r.builder=normalize(r.raw)
   assert(r.builder,r.raw)
+  // Reviews are tied to a single K-apt snapshot and unit of management.
+  const review=reviews[r.code]
+  if(review){
+    const {raw,units,after,...audit}=review
+    assert.deepEqual([r.raw,r.units,r.builder,!!r.parts],[raw,units,audit.before,false],r.code)
+    assert(after && audit.reason && audit.basis,r.code)
+    r.audit=audit
+    r.builder=after
+  }
 }
+assert(Object.keys(reviews).every(id=>seen.has(id)),'대조 목록에서 원자료에 없는 단지 발견')
 const totals=coverage(input)
 console.table(totals)
 for (const recent of [false,true]) {

@@ -1,0 +1,8243 @@
+{
+ "A14003008": {
+  "raw": "주택공사",
+  "units": 660,
+  "after": "시공사 미확인",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/503?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/2320"
+   ]
+  ]
+ },
+ "A10027425": {
+  "raw": "대한주택공사",
+  "units": 130,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/774?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/2365"
+   ]
+  ]
+ },
+ "A13075405": {
+  "raw": "SH공사",
+  "units": 310,
+  "after": "두산건설",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "두산건설",
+  "basis": "자료 확인",
+  "reason": "SH 공고의 답십리9구역 임대 310가구와 답십리로56길 21-1이 일치한다. 매일경제의 답십리9구역 전체 1,049가구 중 공공임대 310가구를 포함한 사업의 건설사는 두산건설이다.",
+  "naver": "임대 공고 · 기관 표기",
+  "kb": "동일 단지 미확인",
+  "links": [
+   [
+    "네이버페이 임대 공고",
+    "https://pre.land.naver.com/complexes/6003692/9049550"
+   ],
+   [
+    "SH 2026년 재개발임대주택 모집공고 38쪽",
+    "https://naver-file.ebunyang.co.kr/files/naver_bunyang/pdf/60255/uploadfile_202608055084659.pdf#page=38"
+   ],
+   [
+    "매일경제 1998년 1월 22일 서울지역 주요 재개발사업 시행인가 구역",
+    "https://m.mk.co.kr/amp/1973325"
+   ]
+  ]
+ },
+ "A13009002": {
+  "raw": "대한주택공사",
+  "units": 1224,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "서한,신동아,두산",
+  "basis": "보류",
+  "reason": "두 포털에는 한 업체가 기재됐지만 이 단지 또는 통합 단지의 K-apt 시행사란에 여러 건설사가 등장한다. 참여 범위가 불명확해 단독 실적으로 배정하지 않았다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/3379?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/1254"
+   ]
+  ]
+ },
+ "A13087407": {
+  "raw": "LH공사",
+  "units": 800,
+  "after": "금호건설",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/100207?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/1258"
+   ]
+  ]
+ },
+ "A13177701": {
+  "raw": "SH공사",
+  "units": 905,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "한신공영",
+  "basis": "보류",
+  "reason": "면목동 1382의 905가구는 시공사에 SH공사, 시행사에 한신공영이 기재됐다. 공사 계약을 확인하지 못해 두 역할을 바꾸지 않았다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": [
+   [
+    "면목 (중랑구 면목동) 실거래·단지 정보 · 선아파트",
+    "https://lineestate.co.kr/complexes/A13177701"
+   ]
+  ]
+ },
+ "A13184609": {
+  "raw": "SH공사",
+  "units": 1070,
+  "after": "진덕산업",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "SH공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/10528?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/2579"
+   ]
+  ]
+ },
+ "A14206003": {
+  "raw": "대한주택공사",
+  "units": 1430,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1337?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/387"
+   ]
+  ]
+ },
+ "A14206202": {
+  "raw": "대한주택공사",
+  "units": 900,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1302?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/382"
+   ]
+  ]
+ },
+ "A14286203": {
+  "raw": "주택공사",
+  "units": 1123,
+  "after": "시공사 미확인",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "주택공사",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A13204408": {
+  "raw": "대한주택공사",
+  "units": 1980,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/314?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/1190"
+   ]
+  ]
+ },
+ "A13204302": {
+  "raw": "sh공사",
+  "units": 609,
+  "after": "호산건설",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "sh공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/930?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/1202"
+   ]
+  ]
+ },
+ "A13290105": {
+  "raw": "주택공사",
+  "units": 910,
+  "after": "시공사 미확인",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "주택공사",
+  "basis": "보류",
+  "reason": "단지별 건설사 정보가 부족하거나 서로 달라 업체를 특정하지 못했다.",
+  "naver": "건설사 미기재",
+  "kb": "건설사 미기재",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/102830?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/44281"
+   ]
+  ]
+ },
+ "A13290809": {
+  "raw": "대한주택공사",
+  "units": 808,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/323?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/1193"
+   ]
+  ]
+ },
+ "A13204508": {
+  "raw": "대한주택공사",
+  "units": 750,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/325?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/1194"
+   ]
+  ]
+ },
+ "A13204105": {
+  "raw": "sh 공사",
+  "units": 2856,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "sh 공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/326?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/1182"
+   ]
+  ]
+ },
+ "A13204104": {
+  "raw": "대한주택공사",
+  "units": 1710,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/328?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/1195"
+   ]
+  ]
+ },
+ "A13201208": {
+  "raw": "도시개발공사",
+  "units": 1716,
+  "after": "시공사 미확인",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "도시개발공사",
+  "basis": "보류",
+  "reason": "포털과 K-apt의 단지 구분 또는 가구 수가 다르다. 이 코드의 시공 범위를 특정하지 못했다.",
+  "naver": "통합 등재 · 건설사 표기",
+  "kb": "일치 조건 미충족 · 건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1120?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/1122"
+   ]
+  ]
+ },
+ "A13905204": {
+  "raw": "서울도시개발공사",
+  "units": 410,
+  "after": "삼익",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "서울도시개발공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/3254?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/953"
+   ]
+  ]
+ },
+ "A13905208": {
+  "raw": "도시개발공사",
+  "units": 571,
+  "after": "삼익",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "삼익건설",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/3255?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/954"
+   ]
+  ]
+ },
+ "A13984813": {
+  "raw": "한국토지주택공사",
+  "units": 2298,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "한국토지주택공사",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A13984814": {
+  "raw": "주택공사",
+  "units": 2002,
+  "after": "공동시공",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/227?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://www.kbland.kr/se/c/961"
+   ]
+  ]
+ },
+ "A13985106": {
+  "raw": "SH공사",
+  "units": 1147,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "성원건설",
+  "basis": "보류",
+  "reason": "월계동 774의 1,147가구에서 성원건설은 시행사로 기록됐다. 시공사로 바꿀 독립 근거를 찾지 못했다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": [
+   [
+    "서울특별시 노원구 월계동 월계청백1단지아파트 관리비 조회 서비스",
+    "https://apt.koreacharts.com/apt/A13985106/contents.html"
+   ]
+  ]
+ },
+ "A13985107": {
+  "raw": "서울특별시도시개발공사",
+  "units": 520,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "(주)태영건설",
+  "basis": "보류",
+  "reason": "월계동 781의 520가구와 1998년 8월 10일 승인일이 일치하는 KB는 기산을 건설사로 표기한다. K-apt에는 시공사가 서울특별시도시개발공사, 시행사가 태영건설로 나와 별도 계약 확인을 보류했다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/225?tab=complex-info"
+   ],
+   [
+    "KB부동산 월계동 청백4단지 기본정보",
+    "https://kbland.kr/se/c/956"
+   ],
+   [
+    "월계청백4단지 아파트 관리비 조회·비교",
+    "https://www.aptdamoa.com/apt/A13985107/contents.html"
+   ]
+  ]
+ },
+ "A13980510": {
+  "raw": "서울특별시 도시개발공사",
+  "units": 660,
+  "after": "라이프주택개발",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "서울특별시 도시개발공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/174?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/1097"
+   ]
+  ]
+ },
+ "A13980511": {
+  "raw": "LH",
+  "units": 840,
+  "after": "라이프주택개발",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "도시공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/3241?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/1098"
+   ]
+  ]
+ },
+ "A13980509": {
+  "raw": "도시개발공사",
+  "units": 525,
+  "after": "삼익건설",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "도시개발공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/3242?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/1088"
+   ]
+  ]
+ },
+ "A13977913": {
+  "raw": "한국토지주택공사",
+  "units": 2694,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "한국토지주택공사",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A13982604": {
+  "raw": "군인공제회",
+  "units": 3315,
+  "after": "시공사 미확인",
+  "scope": "연관",
+  "before": "군인공제회",
+  "developer": "군인공제회",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/186?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/963"
+   ]
+  ]
+ },
+ "A13983810": {
+  "raw": "SH공사",
+  "units": 468,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "SH공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/10433?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/1012"
+   ]
+  ]
+ },
+ "A13920804": {
+  "raw": "대한주택공사",
+  "units": 2654,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "같은 단지의 KB 기록이 서로 달라 업체를 확정하지 못했다.",
+  "naver": "기관 표기",
+  "kb": "KB 기록 간 불일치",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/72?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/36638"
+   ],
+   [
+    "KB 추가 기록",
+    "https://kbland.kr/se/c/382727"
+   ]
+  ]
+ },
+ "A13982301": {
+  "raw": "대한주택공사",
+  "units": 1944,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/196?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://www.kbland.kr/se/c/989"
+   ]
+  ]
+ },
+ "A13982202": {
+  "raw": "대한주택공사",
+  "units": 1739,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/197?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/967"
+   ]
+  ]
+ },
+ "A13981901": {
+  "raw": "대한주택공사",
+  "units": 939,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/198?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://www.kbland.kr/se/c/990"
+   ]
+  ]
+ },
+ "A13981903": {
+  "raw": "주공",
+  "units": 2265,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "주공",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/199?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/386997"
+   ]
+  ]
+ },
+ "A13920802": {
+  "raw": "sh공사",
+  "units": 2100,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "sh공사",
+  "basis": "보류",
+  "reason": "사용승인일이 SH 설립일보다 앞선다. 공무원 임대주택이라는 사실만 확인돼 실제 시공사 배정을 보류했다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": [
+   [
+    "서울기록원 · SH 연혁",
+    "https://archives.seoul.go.kr/contents/house-02"
+   ],
+   [
+    "공무원연금공단",
+    "https://www.geps.or.kr/notiCommunication_bidContract/44152"
+   ]
+  ]
+ },
+ "A13920803": {
+  "raw": "주택공사",
+  "units": 2392,
+  "after": "시공사 미확인",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/201?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/991"
+   ]
+  ]
+ },
+ "A13983105": {
+  "raw": "대한주택공사",
+  "units": 2064,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/202?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://www.kbland.kr/se/c/36644"
+   ]
+  ]
+ },
+ "A13983004": {
+  "raw": "대한주택공사",
+  "units": 2029,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/203?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/336442"
+   ]
+  ]
+ },
+ "A13971502": {
+  "raw": "한국주택공사",
+  "units": 2213,
+  "after": "시공사 미확인",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "한국주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/192?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/36435"
+   ]
+  ]
+ },
+ "A13920706": {
+  "raw": "대한주택공사",
+  "units": 2136,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/918?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/964"
+   ]
+  ]
+ },
+ "A13920703": {
+  "raw": "대한주택공사",
+  "units": 840,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/919?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://www.kbland.kr/se/c/986"
+   ]
+  ]
+ },
+ "A13920707": {
+  "raw": "대한주택공사",
+  "units": 2646,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/920?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/966"
+   ]
+  ]
+ },
+ "A13921005": {
+  "raw": "대힌주택공사",
+  "units": 2830,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "한국주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/206?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/988"
+   ]
+  ]
+ },
+ "A13986306": {
+  "raw": "서울도시개발공사",
+  "units": 3481,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "롯데건설(주)라이프주택(주)신동아건설(주)(주)삼호",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/240?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/1022"
+   ]
+  ]
+ },
+ "A13986505": {
+  "raw": "sh공사",
+  "units": 2619,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "sh공사",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A13985909": {
+  "raw": "LH공사",
+  "units": 1800,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1109?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/1046"
+   ]
+  ]
+ },
+ "A13985908": {
+  "raw": "LH",
+  "units": 1455,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "선경건설(주),흥화건설(주)",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A13922406": {
+  "raw": "대한주택공사",
+  "units": 690,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "단지별 건설사 정보가 부족하거나 서로 달라 업체를 특정하지 못했다.",
+  "naver": "건설사 미기재",
+  "kb": "건설사 미기재",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/924?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://www.kbland.kr/se/c/1047"
+   ]
+  ]
+ },
+ "A13922114": {
+  "raw": "대한주택공사",
+  "units": 2328,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/245?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/1025"
+   ]
+  ]
+ },
+ "A13922909": {
+  "raw": "대한주택공사",
+  "units": 600,
+  "after": "BS한양",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1110?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/1054"
+   ]
+  ]
+ },
+ "A13922910": {
+  "raw": "한국주택공사",
+  "units": 630,
+  "after": "BS한양",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "한양공영(주)",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1111?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://www.kbland.kr/se/c/1053"
+   ]
+  ]
+ },
+ "A13922111": {
+  "raw": "대한주택공사",
+  "units": 696,
+  "after": "BS한양",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "한양",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/246?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/1038"
+   ]
+  ]
+ },
+ "A41279931": {
+  "raw": "SH공사",
+  "units": 712,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "금호건설",
+  "basis": "보류",
+  "reason": "진관동 29의 712가구는 K-apt 시행사에 금호건설이 나온다. 은평뉴타운 3지구 A공구 입찰 보도에서 금호산업·벽산건설 컨소시엄이 언급되지만 3관리 대상 동의 실제 도급 범위를 확인할 수 없다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": [
+   [
+    "은평뉴타운구파발10단지3관리(서울 은평구 진관동)|아파트|공동주택 정보 - 똑똑정보찾기",
+    "https://dokdokinfo.kr/housingspecific/a41279931/"
+   ],
+   [
+    "은평뉴타운3지구 시공사, 금호·삼성·대우·현대 유력 : 네이트 뉴스",
+    "https://news.nate.com/view/20060418n02047?mid=n0000"
+   ]
+  ]
+ },
+ "A12220002": {
+  "raw": "SH공사",
+  "units": 298,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "현대산업개발",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/26298?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://www.kbland.kr/se/c/15545"
+   ]
+  ]
+ },
+ "A15807706": {
+  "raw": "서울시도시개발공사",
+  "units": 1860,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "서울시도시개발공사",
+  "basis": "보류",
+  "reason": "1988년 준공으로 SH 설립보다 앞선다. 두 포털은 금강개발을 적었으나 공구 기록과 조사자료에 다른 참여사도 등장한다. 1,860가구의 시공 범위를 확정하지 못했다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/666?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/36650"
+   ],
+   [
+    "서울기록원 · 16공구",
+    "https://archives.seoul.go.kr/aggregation/509563"
+   ],
+   [
+    "목동 단지 조사 26쪽",
+    "https://www.eugenefn.com/common/files/amail/20160907_B20_tinycare_690.pdf#page=26"
+   ],
+   [
+    "서울기록원 · SH 연혁",
+    "https://archives.seoul.go.kr/contents/house-02"
+   ]
+  ]
+ },
+ "A15807604": {
+  "raw": "도시개발공사",
+  "units": 1352,
+  "after": "동부건설",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "미륭건설(주)",
+  "basis": "자료 확인",
+  "reason": "목동8단지 9공구의 당시 시공사 미륭건설은 1989년 동부건설로 상호를 변경했다. 두 포털과 당시 자료가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/440?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/2074"
+   ],
+   [
+    "서울기록원 · 9공구",
+    "https://archives.seoul.go.kr/aggregation/509559"
+   ],
+   [
+    "착공 당시 보도",
+    "https://m.mk.co.kr/amp/709484"
+   ],
+   [
+    "동부건설 공시",
+    "https://kind.krx.co.kr/external/2012/03/29/000436/20120329001607/11011.htm"
+   ]
+  ]
+ },
+ "A15876402": {
+  "raw": "서울주택도시공사",
+  "units": 506,
+  "after": "삼성종합건설",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "서울주택도시공사",
+  "basis": "자료 확인",
+  "reason": "SH 공고는 신목로 5의 임대 506가구를 신정6-2구역으로 확인한다. 매일경제의 구역별 표는 신정6-2구역 926가구 중 임대 506가구를 포함한 건설사를 삼성종합건설로 명시했다. 인근 분양 420가구는 합산하지 않았다.",
+  "naver": "임대 공고 · 기관 표기",
+  "kb": "동일 단지 미확인",
+  "links": [
+   [
+    "네이버페이 임대 공고",
+    "https://pre.land.naver.com/complexes/6004718/9049651"
+   ],
+   [
+    "SH 2026년 재개발임대주택 모집공고 46쪽",
+    "https://naver-file.ebunyang.co.kr/files/naver_bunyang/pdf/60255/uploadfile_202610023975911.pdf#page=46"
+   ],
+   [
+    "매일경제 1998년 1월 22일 서울지역 주요 재개발사업 시행인가 구역",
+    "https://m.mk.co.kr/amp/1973325"
+   ]
+  ]
+ },
+ "A15807004": {
+  "raw": "SH공사",
+  "units": 546,
+  "after": "한진중공업",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "SH공사",
+  "basis": "자료 확인",
+  "reason": "신정3지구 1·4단지 아파트 공사를 SH공사가 발주하고 한진중공업이 단독 수주했다. 서울시보가 4단지 12동 546가구를 확인한다.",
+  "naver": "승인일 차이 · 건설사 표기",
+  "kb": "승인일 1일 차이 · 건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/102877?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/24730"
+   ],
+   [
+    "한진중공업 수주 발표",
+    "https://www.hjsc.co.kr/mobile/pcenter/press_release.asp?artistidx=&idx=1195&mode=view&page=31&search=1&searchStr=&serboardsort=1&seritemidx="
+   ],
+   [
+    "서울시보 제3018호 140쪽",
+    "https://event.seoul.go.kr/seoulsibo/fileDownload.do?fileName=%EC%A0%9C3018%ED%98%B8.pdf#page=140"
+   ]
+  ]
+ },
+ "A15807311": {
+  "raw": "서울시도시개발공사",
+  "units": 537,
+  "after": "진흥기업",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "진흥기업",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/3443?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/2104"
+   ]
+  ]
+ },
+ "A15884703": {
+  "raw": "서울도시개발공사",
+  "units": 2256,
+  "after": "한보주택",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "서울도시개발공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. SH 설립 전 준공 단지다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/858?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/2128"
+   ],
+   [
+    "서울기록원 · SH 연혁",
+    "https://archives.seoul.go.kr/contents/house-02"
+   ]
+  ]
+ },
+ "A15703308": {
+  "raw": "LH공사",
+  "units": 1016,
+  "after": "서한",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/12?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/465"
+   ]
+  ]
+ },
+ "A15703301": {
+  "raw": "주택공사",
+  "units": 445,
+  "after": "공동시공",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/14?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://www.kbland.kr/se/c/476"
+   ]
+  ]
+ },
+ "A15776414": {
+  "raw": "lh",
+  "units": 1575,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "lh",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A15703309": {
+  "raw": "대한주택공사",
+  "units": 1045,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/13?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://www.kbland.kr/se/c/466"
+   ]
+  ]
+ },
+ "A15776617": {
+  "raw": "대한주택공사",
+  "units": 559,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A15776715": {
+  "raw": "한국토지주택공사",
+  "units": 1146,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "한국토지주택공사",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A15776916": {
+  "raw": "LH",
+  "units": 1445,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A15780705": {
+  "raw": "SH공사",
+  "units": 1998,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "SH",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "임대 공고 · 기관 표기",
+  "kb": "동일 단지 미확인",
+  "links": [
+   [
+    "네이버페이 임대 공고",
+    "https://pre.land.naver.com/complexes/6005509/9050168"
+   ]
+  ]
+ },
+ "A15781002": {
+  "raw": "SH공사",
+  "units": 914,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "일성건설",
+  "basis": "보류",
+  "reason": "서울시의회 자료로 가양동 1489 공공임대 914가구를 확인했다. 일성건설은 K-apt 시행사에만 기재돼 해당 단지의 원시공사를 확정하지 않았다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": [
+   [
+    "서울시의회 공공임대 재정비 자료 14쪽",
+    "https://ms.smc.seoul.kr/attach/record/SEOUL/appendix/a11/A0071628.pdf?time=20260512133344#page=14"
+   ],
+   [
+    "서울특별시 강서구 가양동 가양9-1아파트 관리비 조회 서비스",
+    "https://apt.koreacharts.com/apt/a15781002/contents.html"
+   ]
+  ]
+ },
+ "A15781003": {
+  "raw": "도시개발공사",
+  "units": 1005,
+  "after": "시공사 미확인",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "도시개발공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1348?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://www.kbland.kr/se/c/528"
+   ]
+  ]
+ },
+ "A15722010": {
+  "raw": "에스에이치공사",
+  "units": 439,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "TEC건설+새천년종합건설",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/107475?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://www.kbland.kr/se/c/28620"
+   ]
+  ]
+ },
+ "A15728002": {
+  "raw": "SH공사",
+  "units": 399,
+  "after": "명지건설",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "SH공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/25969?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/15208"
+   ]
+  ]
+ },
+ "A15728005": {
+  "raw": "SH공사",
+  "units": 643,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "TEC건설",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/26128?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/15763"
+   ]
+  ]
+ },
+ "A15785711": {
+  "raw": "도시개발공사",
+  "units": 984,
+  "after": "진로건설",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "SH공사",
+  "basis": "포털 일치",
+  "reason": "포털의 통합 단지 2,547가구와 K-apt 두 코드의 합계가 같다. 두 포털에 같은 시공사가 기재돼 이 코드의 가구 수만 반영했다.",
+  "naver": "통합 등재 · 건설사 표기",
+  "kb": "통합 등재 · 건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/23?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/537"
+   ]
+  ]
+ },
+ "A15785613": {
+  "raw": "도시개발공사",
+  "units": 1372,
+  "after": "두산개발",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "도시개발공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/24?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/539"
+   ]
+  ]
+ },
+ "A15785605": {
+  "raw": "SH공사",
+  "units": 250,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "SH공사",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A15785709": {
+  "raw": "서울시도시개발공사",
+  "units": 488,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "서울시도시개발공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/31?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/538"
+   ]
+  ]
+ },
+ "A15286809": {
+  "raw": "대한주택공사",
+  "units": 2126,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "주소·가구 수·승인일 중 일치하지 않는 항목이 있어 시공사를 확정하지 못했다.",
+  "naver": "기관 표기",
+  "kb": "일치 조건 미충족 · 기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/183037?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/764"
+   ]
+  ]
+ },
+ "A15213003": {
+  "raw": "sh공사",
+  "units": 526,
+  "after": "한진중공업",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "한진중공업",
+  "basis": "자료 확인",
+  "reason": "SH와 한진중공업이 천왕지구 2·5단지 아파트 공사 계약을 체결했다. 이 중 천왕지구 2단지는 한국철근거래소 실적표 526가구와 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/102851?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/24711"
+   ],
+   [
+    "이투데이 천왕지구 2·5단지 계약 공시 보도",
+    "https://www.etoday.co.kr/news/view/196571"
+   ],
+   [
+    "한국철근거래소 실적표",
+    "https://www.bestbar.co.kr/customerList.do"
+   ],
+   [
+    "한진중공업 천왕지구 수주 발표",
+    "https://www.hjsc.co.kr/mobile/pcenter/press_release.asp?artistidx=&idx=1195&mode=view&page=31&search=1&searchStr=&serboardsort=1&seritemidx="
+   ]
+  ]
+ },
+ "A10025386": {
+  "raw": "서울주택도시공사",
+  "units": 276,
+  "after": "동부건설",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "한신공영",
+  "basis": "자료 확인",
+  "reason": "SH 2022년 1차 행복주택 모집공고는 항동 하버라인 11단지를 별도 행에 두고 서울주택도시공사와 시공업체 동부건설을 구분했다. 2023년 2차 공고에서도 9·10·11단지 시공업체가 동부건설로 일치한다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": [
+   [
+    "SH 2022년 1차 행복주택 입주자 모집공고 14쪽",
+    "https://image.ebunyang.co.kr/files/bunyang/pdf/uploadfile_2022062336770.pdf#page=14"
+   ],
+   [
+    "SH 2023년 2차 행복주택 입주자 모집공고 16쪽",
+    "https://naver-file.ebunyang.co.kr/files/naver_bunyang/pdf/60230/uploadfile_20240110601012.pdf#page=16"
+   ]
+  ]
+ },
+ "A15383308": {
+  "raw": "LH",
+  "units": 1236,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A15375809": {
+  "raw": "대한주택공사",
+  "units": 840,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/161?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/885"
+   ]
+  ]
+ },
+ "A15303003": {
+  "raw": "서울도시개발공사",
+  "units": 173,
+  "after": "무성종합건설",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "무성건설",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1084?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/923"
+   ]
+  ]
+ },
+ "A15085404": {
+  "raw": "한국보훈복지공단",
+  "units": 420,
+  "after": "한성",
+  "scope": "공공",
+  "before": "한국보훈복지공단",
+  "developer": "한성건설",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/726?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/2234"
+   ]
+  ]
+ },
+ "A15101504": {
+  "raw": "한국토지주택공사",
+  "units": 2810,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "금호외",
+  "basis": "포털 일치",
+  "reason": "두 포털에서 1단지 545가구와 2단지 2,265가구로 나뉜다. 합계가 K-apt와 같고 각각 여러 업체가 표기됐다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "분리 등재 · 복수 업체 · 복수 업체",
+  "kb": "일치 조건 미충족 · 복수 업체",
+  "links": [
+   [
+    "네이버페이 관악산휴먼시아1단지",
+    "https://fin.land.naver.com/complexes/100344?tab=complex-info"
+   ],
+   [
+    "네이버페이 관악산휴먼시아2단지",
+    "https://fin.land.naver.com/complexes/8895?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/14271"
+   ],
+   [
+    "KB 추가 기록",
+    "https://kbland.kr/se/c/22337"
+   ]
+  ]
+ },
+ "A15101506": {
+  "raw": "대한주택공사",
+  "units": 1482,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "한국토지주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/3174?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://www.kbland.kr/se/c/648"
+   ]
+  ]
+ },
+ "A15101509": {
+  "raw": "SH공사",
+  "units": 150,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "SH공사",
+  "basis": "보류",
+  "reason": "SH 공고가 난곡로 80의 신림SH빌 150가구를 신림7구역으로 명시한다. 당시 신림7구역 재개발 시공자로 대우건설이 선정됐고 준공한 같은 구역 분양동 시공사도 대우건설이다. 임대동 개별 도급계약은 확인하지 못했다. 임대동 단독 실적으로 배정하지 않았다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": [
+   [
+    "SH 2026년 재개발임대주택 모집공고 37쪽",
+    "https://naver-file.ebunyang.co.kr/files/naver_bunyang/pdf/60064/uploadfile_20260805514254.pdf#page=37"
+   ],
+   [
+    "파이낸셜뉴스 2002년 5월 15일 신림4·7지구 재개발 시공자",
+    "https://www.fnnews.com/news/200205150753487500"
+   ],
+   [
+    "신림2차푸르지오 실거래가 · 관악구 신림동",
+    "https://zip.statnorth.kr/apt/%EC%84%9C%EC%9A%B8/%EA%B4%80%EC%95%85%EA%B5%AC/%EC%8B%A0%EB%A6%BC%EB%8F%99-%EC%8B%A0%EB%A6%BC2%EC%B0%A8%ED%91%B8%EB%A5%B4%EC%A7%80%EC%98%A4-9075399161f2"
+   ]
+  ]
+ },
+ "A15101507": {
+  "raw": "LH",
+  "units": 960,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH",
+  "basis": "보류",
+  "reason": "포털과 K-apt의 단지 구분 또는 가구 수가 다르다. 이 코드의 시공 범위를 특정하지 못했다.",
+  "naver": "가구 수 차이 · 기관 표기",
+  "kb": "일치 조건 미충족 · 기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1263?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/610"
+   ]
+  ]
+ },
+ "A13778201": {
+  "raw": "SH",
+  "units": 409,
+  "after": "진흥기업",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "진흥기업",
+  "basis": "자료 확인",
+  "reason": "우면2지구 A공구 3·4단지 시공사는 진흥기업으로 두 현장 보도에서 일치한다. 이 중 4단지 7동 409가구를 대조했다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/103238?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/25074"
+   ],
+   [
+    "아시아경제 단지별 현장 보도",
+    "https://view.asiae.co.kr/article/2011051802104887691"
+   ],
+   [
+    "대한경제 공구별 현장 보도",
+    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=201107281755521340130"
+   ]
+  ]
+ },
+ "A13778203": {
+  "raw": "SH공사",
+  "units": 275,
+  "after": "태영건설",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "태영건설",
+  "basis": "자료 확인",
+  "reason": "우면2지구 B공구 1·2·5·6·7단지 시공사는 태영건설로 두 현장 보도에서 일치한다. 이 중 7단지 5동 275가구를 대조했다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/103239?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/25075"
+   ],
+   [
+    "아시아경제 단지별 현장 보도",
+    "https://view.asiae.co.kr/article/2011051802104887691"
+   ],
+   [
+    "대한경제 공구별 현장 보도",
+    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=201107281755521340130"
+   ]
+  ]
+ },
+ "A13593908": {
+  "raw": "SH공사",
+  "units": 1623,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "남강개발",
+  "basis": "보류",
+  "reason": "개포동 12의 1,623가구에 남강개발은 시행사로 기재됐다. KB 대치 1,758가구는 사용승인일이 329일 다르므로 배제했다.",
+  "naver": "임대 공고 · 기관 표기",
+  "kb": "일치 조건 미충족 · 복수 업체",
+  "links": [
+   [
+    "네이버페이 임대 공고",
+    "https://pre.land.naver.com/complexes/6005493/9050163"
+   ],
+   [
+    "KB부동산 개포동 대치 기본정보",
+    "https://kbland.kr/se/c/128"
+   ],
+   [
+    "SH대치1단지아파트(서울특별시 강남구 개포동) 실거래가 - 부동산계산기.com",
+    "https://xn--989a00af8jnslv3dba.com/%EC%8B%A4%EA%B1%B0%EB%9E%98/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C_%EA%B0%95%EB%82%A8%EA%B5%AC_%EA%B0%9C%ED%8F%AC%EB%8F%99/SH%EB%8C%80%EC%B9%981%EB%8B%A8%EC%A7%80%EC%95%84%ED%8C%8C%ED%8A%B8"
+   ]
+  ]
+ },
+ "A13599402": {
+  "raw": "대한주택공사",
+  "units": 940,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대우건설",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1298?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://www.kbland.kr/se/c/136"
+   ]
+  ]
+ },
+ "A13599301": {
+  "raw": "주택공사",
+  "units": 900,
+  "after": "시공사 미확인",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1307?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/145"
+   ]
+  ]
+ },
+ "A13511004": {
+  "raw": "한국도시개발공사(주)",
+  "units": 1924,
+  "after": "현대산업개발",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "한국도시개발공사(주)",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/3037?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/92"
+   ]
+  ]
+ },
+ "A13511201": {
+  "raw": "도시개발",
+  "units": 515,
+  "after": "현대건설",
+  "scope": "연관",
+  "before": "도시개발",
+  "developer": "현대건설",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/8617?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/103"
+   ]
+  ]
+ },
+ "A13879102": {
+  "raw": "LH공사",
+  "units": 3960,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH",
+  "basis": "보류",
+  "reason": "포털과 K-apt의 단지 구분 또는 가구 수가 다르다. 이 코드의 시공 범위를 특정하지 못했다.",
+  "naver": "가구 수 차이 · 기관 표기",
+  "kb": "일치 조건 미충족 · 기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/639?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/2000"
+   ]
+  ]
+ },
+ "A13876110": {
+  "raw": "sh공사",
+  "units": 625,
+  "after": "신일건업",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "신일건업",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/26222?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/15663"
+   ]
+  ]
+ },
+ "A13482706": {
+  "raw": "대한주택관리공사",
+  "units": 1320,
+  "after": "시공사 미확인",
+  "scope": "연관",
+  "before": "대한주택관리공사",
+  "developer": "대한주택관리공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1314?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/345"
+   ]
+  ]
+ },
+ "A10024440": {
+  "raw": "sh서울도시공사",
+  "units": 946,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "대보건설",
+  "basis": "자료 확인",
+  "reason": "고덕강일지구 8단지 946가구. SH 팸플릿은 대보건설만 기재했지만 마이홈 사업주체·시공업체 표와 KB에는 대보건설·신해공영·세방테크 3사가 명시돼 있다. 회사별 가구 배분이 확인되지 않아 한 번만 센다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/134510?tab=complex-info"
+   ],
+   [
+    "KB부동산 강동리버스트8단지",
+    "https://kbland.kr/se/c/311862"
+   ],
+   [
+    "마이홈 SH 모집공고 7쪽",
+    "https://www.myhome.go.kr/hws/com/fms/cvplFileDownload.do?atchFileId=174b8717bdf76&fileSn=1#page=7"
+   ],
+   [
+    "SH 고덕강일 8단지 안내서 사본",
+    "https://cityplan.rsun.kr/photo/complex/apt_supply_mst/uploadfile_202006023746151.pdf#page=1"
+   ]
+  ]
+ },
+ "A10024422": {
+  "raw": "sh",
+  "units": 1244,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "sh",
+  "basis": "자료 확인",
+  "reason": "SH 2020년 국민임대 모집공고 6쪽에서 사업주체는 서울주택도시공사, 고덕강일 6단지 시공업체는 두산중공업·에스지신성건설·존슨콘트롤즈인터내셔널코리아다. 가구 배분이 확인되지 않아 1,244가구는 공동시공으로 한 번 센다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": [
+   [
+    "SH 고덕강일 공고 사본 6쪽",
+    "https://image.ebunyang.co.kr/files/bunyang/kb_pdf/60216/uploadfile_202005283873045.pdf#page=6"
+   ],
+   [
+    "매일경제 강동리버스트6단지 현장",
+    "https://www.mk.co.kr/news/special-edition/10780010"
+   ]
+  ]
+ },
+ "A13410006": {
+  "raw": "sh공사",
+  "units": 748,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "한신공영",
+  "basis": "자료 확인",
+  "reason": "강일지구 4단지 한신공영 시공 보도와 KB 단지 정보의 서광건설산업·한신공영을 대조했다. 회사별 담당 가구가 확인되지 않아 748가구는 공동시공으로 한 번 센다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/27476?tab=complex-info"
+   ],
+   [
+    "KB부동산 강일리버파크4단지",
+    "https://kbland.kr/se/c/22032"
+   ],
+   [
+    "강일지구 시공사별 취재",
+    "https://www.whitepaper.co.kr/news/articleView.html?idxno=33284&replyAll=&reply_sc_order_by=I"
+   ]
+  ]
+ },
+ "A13410010": {
+  "raw": "고속도로관리공단",
+  "units": 731,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "고속도로관리공단",
+  "developer": "SH공사",
+  "basis": "자료 확인",
+  "reason": "강일지구 7단지 고속도로관리공단 시공 보도와 KB의 고속도로관리공단 외 1개사 기록을 대조했다. 731가구는 공동시공으로 한 번 센다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/27479?tab=complex-info"
+   ],
+   [
+    "KB부동산 강일리버파크7단지",
+    "https://kbland.kr/se/c/22035"
+   ],
+   [
+    "강일지구 시공사별 취재",
+    "https://www.whitepaper.co.kr/news/articleView.html?idxno=33284&replyAll=&reply_sc_order_by=I"
+   ]
+  ]
+ },
+ "A13410007": {
+  "raw": "SH공사",
+  "units": 841,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "SH공사",
+  "basis": "자료 확인",
+  "reason": "강일지구 9단지 계룡건설 시공 보도와 KB의 계룡건설산업 외 1개사 기록을 대조했다. 841가구는 공동시공으로 한 번 센다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/27481?tab=complex-info"
+   ],
+   [
+    "KB부동산 강일리버파크9단지",
+    "https://kbland.kr/se/c/22037"
+   ],
+   [
+    "강일지구 시공사별 취재",
+    "https://www.whitepaper.co.kr/news/articleView.html?idxno=33284&replyAll=&reply_sc_order_by=I"
+   ]
+  ]
+ },
+ "A40101001": {
+  "raw": "대한주택공사",
+  "units": 1273,
+  "after": "SK에코플랜트",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/8613?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/7317"
+   ]
+  ]
+ },
+ "A40170201": {
+  "raw": "인천도시공사",
+  "units": 178,
+  "after": "삼미건설",
+  "scope": "공공",
+  "before": "인천도시공사",
+  "developer": "인천도시공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/104072?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/25697"
+   ]
+  ]
+ },
+ "A40102002": {
+  "raw": "대한주택공사",
+  "units": 365,
+  "after": "삼호건설",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "삼호건설",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/11081?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/7320"
+   ]
+  ]
+ },
+ "A40104005": {
+  "raw": "주택공사",
+  "units": 575,
+  "after": "현대산업개발",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/9228?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/7326"
+   ]
+  ]
+ },
+ "A40107004": {
+  "raw": "LH",
+  "units": 863,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "대보건설",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/26365?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/21557"
+   ]
+  ]
+ },
+ "A40072002": {
+  "raw": "LH",
+  "units": 770,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "한일건설",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A40034007": {
+  "raw": "대한주택공사",
+  "units": 295,
+  "after": "세종건설",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/19170?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/18584"
+   ]
+  ]
+ },
+ "A40276005": {
+  "raw": "인천시 종합건설본부",
+  "units": 960,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "인천시종합건설본부",
+  "developer": "인천시종합건설본부",
+  "basis": "보류",
+  "reason": "포털과 K-apt의 단지 구분 또는 가구 수가 다르다. 이 코드의 시공 범위를 특정하지 못했다.",
+  "naver": "가구 수 차이 · 기관 표기",
+  "kb": "일치 조건 미충족 · 기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/14801?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/7159"
+   ]
+  ]
+ },
+ "A40681704": {
+  "raw": "인천시 종합건설본부",
+  "units": 1000,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "인천시종합건설본부",
+  "developer": "인천시 종합건설본부",
+  "basis": "보류",
+  "reason": "단지별 건설사 정보가 부족하거나 서로 달라 업체를 특정하지 못했다.",
+  "naver": "승인일 차이 · 건설사 미기재",
+  "kb": "건설사 미기재",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/100011?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/22103"
+   ]
+  ]
+ },
+ "A40676101": {
+  "raw": "시종합건설본부",
+  "units": 370,
+  "after": "코오롱건설",
+  "scope": "공공",
+  "before": "시종합건설본부",
+  "developer": "시종합건설본부",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2371?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/7673"
+   ]
+  ]
+ },
+ "A40676607": {
+  "raw": "대한주택공사",
+  "units": 960,
+  "after": "성지건설",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2379?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/7679"
+   ]
+  ]
+ },
+ "A40676708": {
+  "raw": "대한주택공사",
+  "units": 1170,
+  "after": "한성",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2380?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/7667"
+   ]
+  ]
+ },
+ "A40683007": {
+  "raw": "인천 직할시 종합건설본부",
+  "units": 500,
+  "after": "한주개발",
+  "scope": "공공",
+  "before": "인천직할시종합건설본부",
+  "developer": "인천 직할시",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2461?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/7689"
+   ]
+  ]
+ },
+ "A40684011": {
+  "raw": "인천도시공사",
+  "units": 980,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "인천도시공사",
+  "developer": "GS건설",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/22522?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/15114"
+   ]
+  ]
+ },
+ "A40574403": {
+  "raw": "대한주택공사",
+  "units": 902,
+  "after": "원홍",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/8844?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/7260"
+   ]
+  ]
+ },
+ "A40577106": {
+  "raw": "대한주택공사",
+  "units": 2220,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2314?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/7259"
+   ]
+  ]
+ },
+ "A40577103": {
+  "raw": "대한주택공사",
+  "units": 800,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2316?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://www.kbland.kr/se/c/7270"
+   ]
+  ]
+ },
+ "A40577305": {
+  "raw": "대한주택공사",
+  "units": 420,
+  "after": "한성",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2310?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/7272"
+   ]
+  ]
+ },
+ "A40577102": {
+  "raw": "대한주택공사",
+  "units": 516,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2311?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/7266"
+   ]
+  ]
+ },
+ "A40577105": {
+  "raw": "대한주택공사",
+  "units": 1920,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "단지별 건설사 정보가 부족하거나 서로 달라 업체를 특정하지 못했다.",
+  "naver": "건설사 미기재",
+  "kb": "건설사 미기재",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2312?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://www.kbland.kr/se/c/7267"
+   ]
+  ]
+ },
+ "A40577101": {
+  "raw": "LH 공사",
+  "units": 510,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH 공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2313?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/7268"
+   ]
+  ]
+ },
+ "A40577104": {
+  "raw": "주택공사",
+  "units": 900,
+  "after": "시공사 미확인",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2315?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/7269"
+   ]
+  ]
+ },
+ "A40577003": {
+  "raw": "대한주택공사",
+  "units": 1440,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "주소·가구 수·승인일 중 일치하지 않는 항목이 있어 시공사를 확정하지 못했다.",
+  "naver": "승인일 차이 · 기관 표기",
+  "kb": "일치 조건 미충족 · 기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2317?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/7271"
+   ]
+  ]
+ },
+ "A40574201": {
+  "raw": "LH공사",
+  "units": 3208,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "서희건설, 진흥건설, 동양건설",
+  "basis": "보류",
+  "reason": "두 포털에는 한 업체가 기재됐지만 이 단지 또는 통합 단지의 K-apt 시행사란에 여러 건설사가 등장한다. 참여 범위가 불명확해 단독 실적으로 배정하지 않았다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/26989?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/16150"
+   ]
+  ]
+ },
+ "A40525001": {
+  "raw": "한국토지주택공사",
+  "units": 795,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "신성건설(주)",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A40578503": {
+  "raw": "대한주택공사",
+  "units": 642,
+  "after": "삼익",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/8471?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/13821"
+   ]
+  ]
+ },
+ "A40530009": {
+  "raw": "도시개발공사",
+  "units": 888,
+  "after": "현대건설",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "현대건설",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/23767?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/15655"
+   ]
+  ]
+ },
+ "A40530017": {
+  "raw": "한국토지주택공사",
+  "units": 1800,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "한국토지주택공사",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A40585008": {
+  "raw": "대한주택공사",
+  "units": 880,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "신일공영외 3사",
+  "basis": "보류",
+  "reason": "두 포털에는 한 업체가 기재됐지만 이 단지 또는 통합 단지의 K-apt 시행사란에 여러 건설사가 등장한다. 참여 범위가 불명확해 단독 실적으로 배정하지 않았다.",
+  "naver": "통합 등재 · 건설사 표기",
+  "kb": "통합 등재 · 건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/8761?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/7311"
+   ]
+  ]
+ },
+ "A40573603": {
+  "raw": "주택공사",
+  "units": 372,
+  "after": "시공사 미확인",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "성지건설(주)",
+  "basis": "보류",
+  "reason": "두 포털에는 한 업체가 기재됐지만 이 단지 또는 통합 단지의 K-apt 시행사란에 여러 건설사가 등장한다. 참여 범위가 불명확해 단독 실적으로 배정하지 않았다.",
+  "naver": "통합 등재 · 건설사 표기",
+  "kb": "통합 등재 · 건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/8761?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/7311"
+   ]
+  ]
+ },
+ "A40530016": {
+  "raw": "한국토지주택공사",
+  "units": 1522,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "남양건설",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A40579607": {
+  "raw": "한국주택공사",
+  "units": 833,
+  "after": "공동시공",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "신성건설외",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/19490?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/14267"
+   ]
+  ]
+ },
+ "A40313104": {
+  "raw": "대한토지주택공사",
+  "units": 920,
+  "after": "효동종합건설",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "대한토지주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/11325?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/13574"
+   ]
+  ]
+ },
+ "A40309005": {
+  "raw": "대한주택공사",
+  "units": 608,
+  "after": "벽산건설",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "벽산건설주식회사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/9253?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://www.kbland.kr/se/c/7438"
+   ]
+  ]
+ },
+ "A40309008": {
+  "raw": "LH공사",
+  "units": 784,
+  "after": "마스타건설",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "부도",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/10414?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/12835"
+   ]
+  ]
+ },
+ "A40309013": {
+  "raw": "대한주택공사",
+  "units": 1314,
+  "after": "남양건설",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/10415?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/12836"
+   ]
+  ]
+ },
+ "A40375111": {
+  "raw": "대한주택공사",
+  "units": 1650,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "두 포털의 회사 표기에 오기 가능성이 있어 다른 회사와 합치지 않았다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2246?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://www.kbland.kr/se/c/7412"
+   ]
+  ]
+ },
+ "A40308002": {
+  "raw": "한국토지주택공사",
+  "units": 1170,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "한국토지주택공사",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A40373209": {
+  "raw": "LH공사",
+  "units": 1240,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "태흥건설(주). 대명종합건설(주).(주)기산",
+  "basis": "보류",
+  "reason": "두 포털에는 한 업체가 기재됐지만 이 단지 또는 통합 단지의 K-apt 시행사란에 여러 건설사가 등장한다. 참여 범위가 불명확해 단독 실적으로 배정하지 않았다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/8351?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/7445"
+   ]
+  ]
+ },
+ "A40372503": {
+  "raw": "대한주택공사",
+  "units": 957,
+  "after": "한보",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/8352?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/7446"
+   ]
+  ]
+ },
+ "A40776316": {
+  "raw": "대한주택공사",
+  "units": 1140,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2251?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/6914"
+   ]
+  ]
+ },
+ "A40772701": {
+  "raw": "한국토지주택공사",
+  "units": 324,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "덕흥건설",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A40772603": {
+  "raw": "주택공사",
+  "units": 478,
+  "after": "공동시공",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "한진중공",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/24201?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/14579"
+   ]
+  ]
+ },
+ "A10023142": {
+  "raw": "LH공사",
+  "units": 1746,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "시티건설",
+  "basis": "자료 확인",
+  "reason": "인천검단 AA34 국민임대 입주 공고 15절에서 시공업체로 시티건설·삼부토건·동화이앤씨·태영종합설비 4사를 확인했다. 독정로 111, 16동 1,746가구를 공동시공으로 한 번 센다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": [
+   [
+    "LH AA34 최초 입주 공고 사본 15절",
+    "https://image.ebunyang.co.kr/files/bunyang/pdf/uploadfile_202112026137275.pdf"
+   ],
+   [
+    "마이홈 단지명·주소 대조",
+    "https://www.myhome.go.kr/hws/com/fms/cvplFileDownload.do?atchFileId=18e3be5d39b20&fileSn=1#page=2"
+   ]
+  ]
+ },
+ "A40473607": {
+  "raw": "한국토지주택공사",
+  "units": 621,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "백일건설",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A44072806": {
+  "raw": "대한주택공사",
+  "units": 805,
+  "after": "삼호",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "삼호",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/3655?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3564"
+   ]
+  ]
+ },
+ "A44072412": {
+  "raw": "LH",
+  "units": 1078,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/9127?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/13680"
+   ]
+  ]
+ },
+ "A44071602": {
+  "raw": "대한주택관리공사",
+  "units": 768,
+  "after": "신성",
+  "scope": "연관",
+  "before": "대한주택관리공사",
+  "developer": "신성건설",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/100282?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://www.kbland.kr/se/c/3566"
+   ]
+  ]
+ },
+ "A44071603": {
+  "raw": "대한주택공사",
+  "units": 1586,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/3645?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/12899"
+   ]
+  ]
+ },
+ "A10027961": {
+  "raw": "한국토지주택공사",
+  "units": 863,
+  "after": "한진중공업",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "한국토지주택공사",
+  "basis": "자료 확인",
+  "reason": "수원세류 1블록 아파트 1공구 수급자는 한진중공업이다. LH 단지 안내의 1블록 863가구가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/107250?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/28342"
+   ],
+   [
+    "LH 하도급계약 현황 19쪽",
+    "https://lh.or.kr/boardDownload.es?bid=0033&list_no=644370&seq=1#page=19"
+   ],
+   [
+    "수원세류 단지 안내서 사본",
+    "https://cityplan.rsun.kr/photo/complex/apt_supply_mst/uploadfile_201308056124537.pdf#page=12"
+   ]
+  ]
+ },
+ "A44170805": {
+  "raw": "LH",
+  "units": 1029,
+  "after": "경남기업",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "경남건설",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/132609?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/25337"
+   ]
+  ]
+ },
+ "A44173512": {
+  "raw": "대한주택공사",
+  "units": 397,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "주소·가구 수·승인일 중 일치하지 않는 항목이 있어 시공사를 확정하지 못했다.",
+  "naver": "상세 주소 차이 · 복수 업체",
+  "kb": "일치 조건 미충족 · 복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/3625?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3635"
+   ]
+  ]
+ },
+ "A44171821": {
+  "raw": "수원시공용개발사업소",
+  "units": 650,
+  "after": "성지건설",
+  "scope": "공공",
+  "before": "수원시공용개발사업소",
+  "developer": "수원시공용개발사업소",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1761?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3627"
+   ]
+  ]
+ },
+ "A10024465": {
+  "raw": "한국주택토지공사",
+  "units": 500,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "경남기업",
+  "basis": "보류",
+  "reason": "주소·가구 수·승인일 중 일치하지 않는 항목이 있어 시공사를 확정하지 못했다.",
+  "naver": "동일 단지 미확인",
+  "kb": "일치 조건 미충족 · 복수 업체",
+  "links": [
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/340462"
+   ]
+  ]
+ },
+ "A44281604": {
+  "raw": "LH공사",
+  "units": 500,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH공사",
+  "basis": "보류",
+  "reason": "단지별 건설사 정보가 부족하거나 서로 달라 업체를 특정하지 못했다.",
+  "naver": "건설사 미기재",
+  "kb": "건설사 미기재",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1819?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3666"
+   ]
+  ]
+ },
+ "A44275305": {
+  "raw": "대한주택공사",
+  "units": 984,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1815?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3670"
+   ]
+  ]
+ },
+ "A44370903": {
+  "raw": "대한주택공사",
+  "units": 1240,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1792?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3681"
+   ]
+  ]
+ },
+ "A44382404": {
+  "raw": "LH",
+  "units": 1835,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/9075?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://www.kbland.kr/se/c/3615"
+   ]
+  ]
+ },
+ "A44382103": {
+  "raw": "대한주택공사",
+  "units": 1320,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1825?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3612"
+   ]
+  ]
+ },
+ "A44376015": {
+  "raw": "LH",
+  "units": 224,
+  "after": "대창기업",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/140889?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/378467"
+   ]
+  ]
+ },
+ "A44376009": {
+  "raw": "경기도시공사",
+  "units": 1764,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "경기주택도시공사",
+  "developer": "현대건설",
+  "basis": "자료 확인",
+  "reason": "광교신도시 에듀타운 A12블록 1,764가구. 경기도가 현대건설 컨소시엄의 선정을 발표했다. 태영건설 반기보고서 수주 내역에 발주처 경기도시공사, 사업명 광교신도시 에듀타운 주택사업(A12블럭)이 기재돼 있다. 현대건설·태영건설 등 참여사의 가구 배분은 확인되지 않는다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/101273?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/22911"
+   ],
+   [
+    "경기도 A12블록 1,764가구 사업자 선정",
+    "https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=S017&number=5875"
+   ],
+   [
+    "태영건설 2010년 반기보고서 수주 내역",
+    "https://kind.krx.co.kr/external/2010/08/16/001129/20100816003038/11012.htm"
+   ],
+   [
+    "한국경제 컨소시엄 참여사 보도",
+    "https://www.hankyung.com/article/2009073179951"
+   ],
+   [
+    "경기도 광교 자연&힐스테이트 공급 발표",
+    "https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=S017&number=6547"
+   ]
+  ]
+ },
+ "A44376001": {
+  "raw": "한국토지주택공사",
+  "units": 2289,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "계룡건설",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A44328001": {
+  "raw": "LH",
+  "units": 375,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A44347008": {
+  "raw": "LH공사",
+  "units": 600,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "미주실업(주)",
+  "basis": "보류",
+  "reason": "두 포털에는 한 업체가 기재됐지만 이 단지 또는 통합 단지의 K-apt 시행사란에 여러 건설사가 등장한다. 참여 범위가 불명확해 단독 실적으로 배정하지 않았다.",
+  "naver": "통합 등재 · 건설사 표기",
+  "kb": "통합 등재 · 건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/3988?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3713"
+   ]
+  ]
+ },
+ "A44347017": {
+  "raw": "대한주택공사",
+  "units": 948,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "미주건설, (주)태영",
+  "basis": "보류",
+  "reason": "두 포털에는 한 업체가 기재됐지만 이 단지 또는 통합 단지의 K-apt 시행사란에 여러 건설사가 등장한다. 참여 범위가 불명확해 단독 실적으로 배정하지 않았다.",
+  "naver": "통합 등재 · 건설사 표기",
+  "kb": "통합 등재 · 건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/3988?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3713"
+   ]
+  ]
+ },
+ "A44347026": {
+  "raw": "대한주택공사 경기지역본부",
+  "units": 3129,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대양건설외6개업체",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1808?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3717"
+   ]
+  ]
+ },
+ "A44347016": {
+  "raw": "대한주택공사",
+  "units": 946,
+  "after": "BS한양",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "(주)한양건설",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1809?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3716"
+   ]
+  ]
+ },
+ "A10024122": {
+  "raw": "한국토지주택공사",
+  "units": 603,
+  "after": "GS건설",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "GS건설",
+  "basis": "자료 확인",
+  "reason": "성남고등 S-3블록 최초 입주 공고의 사업주체는 LH 경기지역본부, 시공업체는 지에스건설이다. LH판교밸리포레자이 603가구와 대조했다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/128970?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://www.kbland.kr/se/c/48056"
+   ],
+   [
+    "마이홈 S-3 입주자모집공고 10쪽",
+    "https://www.myhome.go.kr/hws/com/fms/cvplFileDownload.do?atchFileId=16df65073402&fileSn=1#page=10"
+   ],
+   [
+    "LH 청약플러스 성남고등 S-3",
+    "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=08&ccrCnntSysDsCd=02&mi=1026&panId=0000060704&uppAisTpCd=06"
+   ],
+   [
+    "LH 하도급계약 현황 1쪽 수급자",
+    "https://www.lh.or.kr/boardDownload.es?bid=0033&list_no=644922&seq=1#page=1"
+   ]
+  ]
+ },
+ "A46383325": {
+  "raw": "LH",
+  "units": 1651,
+  "after": "신원",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/7966?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4587"
+   ]
+  ]
+ },
+ "A46383329": {
+  "raw": "대한주택공사",
+  "units": 1156,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2767?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://www.kbland.kr/se/c/4585"
+   ]
+  ]
+ },
+ "A46374428": {
+  "raw": "대한주택공사",
+  "units": 1039,
+  "after": "신태진건설",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2784?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4582"
+   ]
+  ]
+ },
+ "A46383519": {
+  "raw": "대한주택공사",
+  "units": 851,
+  "after": "효성중공업",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2174?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4627"
+   ]
+  ]
+ },
+ "A46391625": {
+  "raw": "공무원연금관리공단",
+  "units": 1185,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "공무원연금관리공단",
+  "developer": "삼익건설, 경남기업",
+  "basis": "보류",
+  "reason": "단지별 건설사 정보가 부족하거나 서로 달라 업체를 특정하지 못했다.",
+  "naver": "건설사 미기재",
+  "kb": "건설사 미기재",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2140?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4628"
+   ]
+  ]
+ },
+ "A46391815": {
+  "raw": "LH공사",
+  "units": 643,
+  "after": "신화건설",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "한국주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/3309?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4630"
+   ]
+  ]
+ },
+ "A46341006": {
+  "raw": "한국토지주택공사",
+  "units": 428,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "현대건설",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/27613?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/22253"
+   ]
+  ]
+ },
+ "A46340009": {
+  "raw": "한국토지주택공사",
+  "units": 1297,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "한국토지주택공사",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A10024607": {
+  "raw": "경기주택도시공사",
+  "units": 300,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "경기주택도시공사",
+  "developer": "이수건설(주)",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A46341010": {
+  "raw": "한국토지주택공사",
+  "units": 584,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "서희건설",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/27578?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/21192"
+   ]
+  ]
+ },
+ "A46374601": {
+  "raw": "대한주택공사",
+  "units": 348,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대림산업주식회사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/27414?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/21195"
+   ]
+  ]
+ },
+ "A46374605": {
+  "raw": "한국토지주택공사",
+  "units": 464,
+  "after": "울트라건설",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "울트라건설",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/27577?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/21193"
+   ]
+  ]
+ },
+ "A46372312": {
+  "raw": "한국토지주택공사",
+  "units": 1250,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "한국토지주택공사",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A46379414": {
+  "raw": "주택공사",
+  "units": 779,
+  "after": "BS한양",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "(주)한양",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2874?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4664"
+   ]
+  ]
+ },
+ "A46374012": {
+  "raw": "대한주택공사",
+  "units": 768,
+  "after": "국제종합건설",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "국제건설",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1382?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4667"
+   ]
+  ]
+ },
+ "A48093803": {
+  "raw": "SH공사",
+  "units": 473,
+  "after": "신일건업",
+  "scope": "공공",
+  "before": "서울주택도시개발공사",
+  "developer": "신일건업",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/27808?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/22135"
+   ]
+  ]
+ },
+ "A48077007": {
+  "raw": "lh대한주택공사",
+  "units": 1661,
+  "after": "공동시공",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "lh대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2122?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4438"
+   ]
+  ]
+ },
+ "A48073504": {
+  "raw": "대한주택공사",
+  "units": 749,
+  "after": "BS한양",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "(주)한양",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/11164?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/12329"
+   ]
+  ]
+ },
+ "A48091107": {
+  "raw": "대한주택공사",
+  "units": 606,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대교.국제",
+  "basis": "보류",
+  "reason": "두 포털에는 한 업체가 기재됐지만 이 단지 또는 통합 단지의 K-apt 시행사란에 여러 건설사가 등장한다. 참여 범위가 불명확해 단독 실적으로 배정하지 않았다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/8301?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/12218"
+   ]
+  ]
+ },
+ "A48007003": {
+  "raw": "주택공사",
+  "units": 1450,
+  "after": "시공사 미확인",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "주택공사",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A48073415": {
+  "raw": "대한주택공사",
+  "units": 1214,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "한국토지공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2103?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4471"
+   ]
+  ]
+ },
+ "A48071910": {
+  "raw": "대한주택공사",
+  "units": 860,
+  "after": "BS한양",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2824?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4476"
+   ]
+  ]
+ },
+ "A48090505": {
+  "raw": "대한주택공사",
+  "units": 220,
+  "after": "BS한양",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/10153?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/13873"
+   ]
+  ]
+ },
+ "A48090703": {
+  "raw": "대한주택공사",
+  "units": 442,
+  "after": "금호건설",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/3720?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4479"
+   ]
+  ]
+ },
+ "A43075306": {
+  "raw": "LH주택공사",
+  "units": 1093,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/9223?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/13032"
+   ]
+  ]
+ },
+ "A43105102": {
+  "raw": "한국토지주택공사",
+  "units": 2044,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "한국토지주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/3080?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4063"
+   ]
+  ]
+ },
+ "A43106007": {
+  "raw": "한국토지주택공사",
+  "units": 970,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "한국토지주택공사",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A43106006": {
+  "raw": "한국토지주택공사",
+  "units": 1042,
+  "after": "한진중공업",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "한진중공업(주)",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/102312?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/24347"
+   ]
+  ]
+ },
+ "A43106005": {
+  "raw": "LH",
+  "units": 711,
+  "after": "롯데건설",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/102625?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/24506"
+   ]
+  ]
+ },
+ "A42084902": {
+  "raw": "대한주택공사",
+  "units": 509,
+  "after": "금강종합건설",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/22144?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3176"
+   ]
+  ]
+ },
+ "A42084905": {
+  "raw": "대한주택공사",
+  "units": 852,
+  "after": "삼환기업",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/22142?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4848"
+   ]
+  ]
+ },
+ "A42084908": {
+  "raw": "한국토지주택공사",
+  "units": 1046,
+  "after": "금강종합건설",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "한국토지주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/22145?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3177"
+   ]
+  ]
+ },
+ "A42084801": {
+  "raw": "주택공사",
+  "units": 420,
+  "after": "삼환기업",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "삼환기업",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/13824?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://www.kbland.kr/se/c/3172"
+   ]
+  ]
+ },
+ "A42084906": {
+  "raw": "대한주택공사",
+  "units": 863,
+  "after": "아남건설",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1436?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4831"
+   ]
+  ]
+ },
+ "A42084707": {
+  "raw": "대한주택공사",
+  "units": 1246,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "포털의 통합 단지 2,171가구와 K-apt 두 코드의 합계가 같다. 두 포털에 같은 시공사가 기재돼 이 코드의 가구 수만 반영했다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "통합 등재 · 복수 업체",
+  "kb": "통합 등재 · 복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/25826?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/439208"
+   ]
+  ]
+ },
+ "A42003023": {
+  "raw": "대한주택공사",
+  "units": 588,
+  "after": "대아건설",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/3608?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3182"
+   ]
+  ]
+ },
+ "A42003030": {
+  "raw": "한국토지주택공사",
+  "units": 955,
+  "after": "신성",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "신성건설",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/3612?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://www.kbland.kr/se/c/3194"
+   ]
+  ]
+ },
+ "A42204002": {
+  "raw": "대한주택공사",
+  "units": 301,
+  "after": "남진건설",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/11144?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/12916"
+   ]
+  ]
+ },
+ "A42117005": {
+  "raw": "LH",
+  "units": 612,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "주공",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/22209?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/14450"
+   ]
+  ]
+ },
+ "A42182801": {
+  "raw": "한국토지주택공사",
+  "units": 781,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "(주)신일건업",
+  "basis": "자료 확인",
+  "reason": "LH 공고는 부천여월 국민임대 A-2 주소를 여월로 65 여월휴먼시아2단지로 명시한다. 신일건업이 2005년 6월 23일 공시한 부천여월 A-2BL 아파트 건설공사 2공구 계약의 당사 지분은 51%다. 회사별 담당 가구 수는 확인되지 않아 781가구를 공동시공으로 한 번만 센다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": [
+   [
+    "신일건업 건설공사 계약 공시 9항",
+    "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20050623800001"
+   ],
+   [
+    "LH 부천여월 A-2 소재지 및 단지명",
+    "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=07&ccrCnntSysDsCd=03&panId=2015122300020652&uppAisTpCd=06"
+   ],
+   [
+    "여월휴먼시아2단지 12개동 781호 모집공고 2쪽",
+    "https://naver-file.ebunyang.co.kr/files/naver_bunyang/pdf/60003/uploadfile_202610225790606.pdf#page=2"
+   ]
+  ]
+ },
+ "A10020299": {
+  "raw": "한국토지주택공사",
+  "units": 591,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "한국토지주택공사",
+  "basis": "자료 확인",
+  "reason": "부천시의회 현장표는 부천원종 B2 591가구의 시공사로 SGC이테크건설을 적었지만, LH 입주 공고 28쪽 시공업체 칸은 SGC이테크건설 외 3개사로 명시한다. 가구 배분이 없어 공동시공으로 한 번 센다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "건설사 표기",
+  "kb": "동일 단지 미확인",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/157340?tab=complex-info"
+   ],
+   [
+    "마이홈 LH 부천원종 B2 공고 28쪽",
+    "https://www.myhome.go.kr/hws/com/fms/cvplFileDownload.do?atchFileId=18557cc114648&fileSn=1#page=28"
+   ],
+   [
+    "부천시의회 답변자료 104쪽",
+    "https://council.bucheon.go.kr/attach/record/BUCHEON/appendix/a09/A0012216.pdf#page=104"
+   ],
+   [
+    "경기일보 591가구 입주 보도",
+    "https://www.kyeonggi.com/article/20251222580484"
+   ]
+  ]
+ },
+ "A10027643": {
+  "raw": "대한주택공사",
+  "units": 2351,
+  "after": "삼익건설",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/182278?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/36201"
+   ]
+  ]
+ },
+ "A42383806": {
+  "raw": "대한주택공사",
+  "units": 1800,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "단지별 건설사 정보가 부족하거나 서로 달라 업체를 특정하지 못했다.",
+  "naver": "건설사 미기재",
+  "kb": "건설사 미기재",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1611?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/2849"
+   ]
+  ]
+ },
+ "A42375506": {
+  "raw": "대한주택공사",
+  "units": 1260,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "단지별 건설사 정보가 부족하거나 서로 달라 업체를 특정하지 못했다.",
+  "naver": "건설사 미기재",
+  "kb": "건설사 미기재",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1631?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/2871"
+   ]
+  ]
+ },
+ "A42385005": {
+  "raw": "LH공사",
+  "units": 2392,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1625?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/2866"
+   ]
+  ]
+ },
+ "A42384503": {
+  "raw": "LH공사",
+  "units": 2032,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH공사",
+  "basis": "보류",
+  "reason": "단지별 건설사 정보가 부족하거나 서로 달라 업체를 특정하지 못했다.",
+  "naver": "건설사 미기재",
+  "kb": "건설사 미기재",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1623?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/2874"
+   ]
+  ]
+ },
+ "A42384501": {
+  "raw": "대한주택공사",
+  "units": 1080,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "단지별 건설사 정보가 부족하거나 서로 달라 업체를 특정하지 못했다.",
+  "naver": "건설사 미기재",
+  "kb": "건설사 미기재",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1624?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/2875"
+   ]
+  ]
+ },
+ "A42306001": {
+  "raw": "LH",
+  "units": 2066,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A42385501": {
+  "raw": "대한주택공사",
+  "units": 866,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "단지별 건설사 정보가 부족하거나 서로 달라 업체를 특정하지 못했다.",
+  "naver": "건설사 미기재",
+  "kb": "건설사 미기재",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1626?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/2868"
+   ]
+  ]
+ },
+ "A42385302": {
+  "raw": "대한주택공사",
+  "units": 1342,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "단지별 건설사 정보가 부족하거나 서로 달라 업체를 특정하지 못했다.",
+  "naver": "건설사 미기재",
+  "kb": "건설사 미기재",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1632?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/2872"
+   ]
+  ]
+ },
+ "A42385203": {
+  "raw": "주택공사",
+  "units": 1680,
+  "after": "시공사 미확인",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "주택공사",
+  "basis": "보류",
+  "reason": "같은 단지의 KB 기록이 서로 달라 업체를 확정하지 못했다.",
+  "naver": "기관 표기",
+  "kb": "KB 기록 간 불일치",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1635?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/36476"
+   ],
+   [
+    "KB 추가 기록",
+    "https://kbland.kr/se/c/388001"
+   ]
+  ]
+ },
+ "A42371503": {
+  "raw": "한국토지주택공사",
+  "units": 407,
+  "after": "진흥기업",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "진흥기업",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/101874?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/23378"
+   ]
+  ]
+ },
+ "A42370105": {
+  "raw": "LH",
+  "units": 701,
+  "after": "경남기업",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "경남",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/27346?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/16221"
+   ]
+  ]
+ },
+ "A45973413": {
+  "raw": "대한주택공사",
+  "units": 1036,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A45974506": {
+  "raw": "대한주택공사",
+  "units": 490,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "단지별 건설사 정보가 부족하거나 서로 달라 업체를 특정하지 못했다.",
+  "naver": "건설사 미기재",
+  "kb": "건설사 미기재",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2871?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/5063"
+   ]
+  ]
+ },
+ "A45903011": {
+  "raw": "LH",
+  "units": 733,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "한국토지주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/19159?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/14719"
+   ]
+  ]
+ },
+ "A45974505": {
+  "raw": "대한주택공사",
+  "units": 489,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/27014?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/15004"
+   ]
+  ]
+ },
+ "A45070601": {
+  "raw": "주택공사",
+  "units": 690,
+  "after": "BS한양",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/23283?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/5000"
+   ]
+  ]
+ },
+ "A45076305": {
+  "raw": "대한주택공사",
+  "units": 684,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "단지별 건설사 정보가 부족하거나 서로 달라 업체를 특정하지 못했다.",
+  "naver": "건설사 미기재",
+  "kb": "건설사 미기재",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/10695?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4983"
+   ]
+  ]
+ },
+ "A45015007": {
+  "raw": "한국토지주택공사",
+  "units": 992,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "대우조선해양건설(주)",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A45074603": {
+  "raw": "대한주택보증공사",
+  "units": 462,
+  "after": "보성",
+  "scope": "공공",
+  "before": "대한주택보증공사",
+  "developer": "대한주택보증공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/10449?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4998"
+   ]
+  ]
+ },
+ "A45180802": {
+  "raw": "(구)대한주택공사",
+  "units": 360,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "(구)대한주택공사",
+  "basis": "보류",
+  "reason": "단지별 건설사 정보가 부족하거나 서로 달라 업체를 특정하지 못했다.",
+  "naver": "건설사 미기재",
+  "kb": "건설사 미기재",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/15207?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/5032"
+   ]
+  ]
+ },
+ "A48375502": {
+  "raw": "LH 공사",
+  "units": 577,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "삼호",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/14003?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/12224"
+   ]
+  ]
+ },
+ "A48375111": {
+  "raw": "대한주택공사",
+  "units": 1862,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "계룡건설, 대동건설, 홍인건설",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/14067?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/18193"
+   ]
+  ]
+ },
+ "A48370501": {
+  "raw": "한국토지주택공사",
+  "units": 269,
+  "after": "삼환까뮤",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "삼환까뮤",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/10673?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4864"
+   ]
+  ]
+ },
+ "A48371103": {
+  "raw": "대한주택공사",
+  "units": 504,
+  "after": "아남건설",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/10527?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4868"
+   ]
+  ]
+ },
+ "A48312001": {
+  "raw": "LH공사",
+  "units": 498,
+  "after": "GS건설",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LG건설",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/11881?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4884"
+   ]
+  ]
+ },
+ "A10020657": {
+  "raw": "lh",
+  "units": 106,
+  "after": "고려개발",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "lh",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/8396?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3917"
+   ]
+  ]
+ },
+ "A42689406": {
+  "raw": "대한주택공사",
+  "units": 1343,
+  "after": "대아건설",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/8398?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3919"
+   ]
+  ]
+ },
+ "A42689401": {
+  "raw": "한국토지주택공사",
+  "units": 231,
+  "after": "고려개발",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "고려개발",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/8395?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3913"
+   ]
+  ]
+ },
+ "A42681501": {
+  "raw": "대한주택공사",
+  "units": 519,
+  "after": "남양진흥기업",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2503?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3984"
+   ]
+  ]
+ },
+ "A42683704": {
+  "raw": "대한주택공사",
+  "units": 1380,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1956?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3950"
+   ]
+  ]
+ },
+ "A42683707": {
+  "raw": "대한주택공사",
+  "units": 1975,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "한보외",
+  "basis": "보류",
+  "reason": "같은 단지의 KB 기록이 서로 달라 업체를 확정하지 못했다.",
+  "naver": "건설사 표기",
+  "kb": "KB 기록 간 불일치",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1957?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/36544"
+   ],
+   [
+    "KB 추가 기록",
+    "https://kbland.kr/se/c/296959"
+   ]
+  ]
+ },
+ "A42683703": {
+  "raw": "주공",
+  "units": 780,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "주공",
+  "basis": "보류",
+  "reason": "주소·가구 수·승인일 중 일치하지 않는 항목이 있어 시공사를 확정하지 못했다.",
+  "naver": "승인일 차이 · 기관 표기",
+  "kb": "일치 조건 미충족 · 기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1959?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3949"
+   ]
+  ]
+ },
+ "A42685304": {
+  "raw": "대한주택공사",
+  "units": 860,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "(주)한보",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1962?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://www.kbland.kr/se/c/3954"
+   ]
+  ]
+ },
+ "A42685305": {
+  "raw": "LH공사",
+  "units": 870,
+  "after": "BS한양",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1963?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3955"
+   ]
+  ]
+ },
+ "A42685302": {
+  "raw": "대한주택공사",
+  "units": 660,
+  "after": "동성종합건설",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1964?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3956"
+   ]
+  ]
+ },
+ "A42620001": {
+  "raw": "한국토지주택공사",
+  "units": 496,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "한국토지주택공사",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A42590612": {
+  "raw": "대한주택공사",
+  "units": 802,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "두산건설(주)",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/3667?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3921"
+   ]
+  ]
+ },
+ "A42580504": {
+  "raw": "대한주택공사",
+  "units": 1020,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1920?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://www.kbland.kr/se/c/3910"
+   ]
+  ]
+ },
+ "A42580507": {
+  "raw": "LH주택공사",
+  "units": 1320,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1921?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3906"
+   ]
+  ]
+ },
+ "A42580506": {
+  "raw": "대한주택공사",
+  "units": 574,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "포털과 K-apt의 단지 구분 또는 가구 수가 다르다. 이 코드의 시공 범위를 특정하지 못했다.",
+  "naver": "가구 수 차이 · 건설사 미기재",
+  "kb": "일치 조건 미충족 · 건설사 미기재",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1918?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://www.kbland.kr/se/c/3908"
+   ]
+  ]
+ },
+ "A42583802": {
+  "raw": "대한주택공사",
+  "units": 470,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A42587507": {
+  "raw": "대한주택공사",
+  "units": 940,
+  "after": "삼능건설",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "삼릉건설",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/15522?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://www.kbland.kr/se/c/3926"
+   ]
+  ]
+ },
+ "A42586606": {
+  "raw": "대한주택공사",
+  "units": 34,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "포털과 K-apt의 단지 구분 또는 가구 수가 다르다. 이 코드의 시공 범위를 특정하지 못했다.",
+  "naver": "가구 수 차이 · 건설사 표기",
+  "kb": "일치 조건 미충족 · 건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/8391?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/12311"
+   ]
+  ]
+ },
+ "A42586608": {
+  "raw": "LH",
+  "units": 975,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "이수건설,동신건설",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/3670?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3925"
+   ]
+  ]
+ },
+ "A42514105": {
+  "raw": "LH공사",
+  "units": 1190,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1945?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3963"
+   ]
+  ]
+ },
+ "A42514106": {
+  "raw": "LH공사",
+  "units": 1620,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH공사",
+  "basis": "보류",
+  "reason": "단지별 건설사 정보가 부족하거나 서로 달라 업체를 특정하지 못했다.",
+  "naver": "건설사 미기재",
+  "kb": "건설사 미기재",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/9052?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3966"
+   ]
+  ]
+ },
+ "A42514103": {
+  "raw": "대한주택공사",
+  "units": 770,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "단지별 건설사 정보가 부족하거나 서로 달라 업체를 특정하지 못했다.",
+  "naver": "건설사 미기재",
+  "kb": "건설사 미기재",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/11772?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://www.kbland.kr/se/c/3964"
+   ]
+  ]
+ },
+ "A42514202": {
+  "raw": "대한주택공사",
+  "units": 1330,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "포털과 K-apt의 단지 구분 또는 가구 수가 다르다. 이 코드의 시공 범위를 특정하지 못했다.",
+  "naver": "분리 등재 · 건설사 미기재 · 건설사 미기재",
+  "kb": "일치 조건 미충족 · 건설사 미기재",
+  "links": [
+   [
+    "네이버페이 군자주공9단지",
+    "https://fin.land.naver.com/complexes/1946?tab=complex-info"
+   ],
+   [
+    "네이버페이 군자주공10단지",
+    "https://fin.land.naver.com/complexes/1944?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3965"
+   ]
+  ]
+ },
+ "A41204005": {
+  "raw": "LH한국토지주택공사",
+  "units": 1578,
+  "after": "고려개발",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "고려개발(주)",
+  "basis": "자료 확인",
+  "reason": "고양원흥 A1블록 입주 안내서에서 고려개발을 시공업체로 명시했다. 영구임대 340가구와 국민임대 1,238가구를 합치면 1,578가구이며 LH 재모집 공고의 도로명주소와 단지명이 일치한다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": [
+   [
+    "고양원흥 A1 국민임대주택 안내서 사본",
+    "https://cityplan.rsun.kr/photo/complex/apt_supply_mst/uploadfile_201209245431454.pdf#page=7"
+   ],
+   [
+    "LH 청약플러스 고양시 공고",
+    "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=07&ccrCnntSysDsCd=03&mi=1026&panId=2015122300019900&uppAisTpCd=06"
+   ],
+   [
+    "고려개발 계약 공시 보도",
+    "https://www.hankyung.com/article/2011122686986"
+   ],
+   [
+    "국토부 입주예정 단지표 전재본",
+    "https://songdonet.tistory.com/m/19510"
+   ]
+  ]
+ },
+ "A10025296": {
+  "raw": "한국토지주택공사",
+  "units": 1372,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "한신공영",
+  "basis": "자료 확인",
+  "reason": "고양삼송 A-12블록 국민임대 최초 입주 공고 10절 시공업체 칸에 한신공영 외라고 명시돼 있다. 원흥1로 11, 1,372가구는 회사별 배분 확인이 되지 않아 공동시공으로 한 번 센다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": [
+   [
+    "LH 최초 모집 공고 사본 10절(인쇄 26쪽)",
+    "https://t1.daumcdn.net/cfile/tistory/99D84F505B2227BC04#page=13"
+   ],
+   [
+    "공고문 첨부 페이지",
+    "https://humansia.tistory.com/56"
+   ],
+   [
+    "LH 청약플러스 A12 공고",
+    "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=24&ccrCnntSysDsCd=03&mi=1069&panId=2015122300020012&uppAisTpCd=22"
+   ]
+  ]
+ },
+ "A41204003": {
+  "raw": "LH한국주택공사",
+  "units": 930,
+  "after": "BS한양",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "(주)한양",
+  "basis": "자료 확인",
+  "reason": "고양삼송 A14블록 4공구 한양 수주 보도와 국토부 입주예정 단지표 전재본의 시공사 한양이 일치한다. 권율대로 726, 930가구, 2014년 입주.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": [
+   [
+    "대한경제 수주 보도",
+    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=201206211455190780407"
+   ],
+   [
+    "국토부 입주예정 단지표 전재본",
+    "https://songdonet.tistory.com/m/19510"
+   ],
+   [
+    "LH 청약플러스 고양시 공고",
+    "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=07&ccrCnntSysDsCd=03&mi=1026&panId=2015122300019900&uppAisTpCd=06"
+   ]
+  ]
+ },
+ "A10024064": {
+  "raw": "LH",
+  "units": 1382,
+  "after": "대보건설",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH",
+  "basis": "자료 확인",
+  "reason": "고양지축 S-1블록 영구임대·국민임대 모집 공고에 시공업체 대보건설이 명시돼 있다. 지축로 163 LH8단지의 국민임대 750가구와 영구임대 632가구가 합계 1,382가구다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": [
+   [
+    "마이홈 S-1 영구임대 모집공고 19쪽",
+    "https://www.myhome.go.kr/hws/com/fms/cvplFileDownload.do?atchFileId=173bbed21f748&fileSn=1#page=19"
+   ],
+   [
+    "마이홈 S-1 국민임대 모집공고 11절",
+    "https://www.myhome.go.kr/hws/com/fms/cvplFileDownload.do?atchFileId=172926d681689&fileSn=1"
+   ],
+   [
+    "LH 청약플러스 지축로 163 확인",
+    "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=09&ccrCnntSysDsCd=03&mi=1026&panId=2015122300018925&uppAisTpCd=06"
+   ],
+   [
+    "LH 하도급계약 현황 6쪽 212번",
+    "https://www.lh.or.kr/boardDownload.es?bid=0033&list_no=644922&seq=1#page=6"
+   ]
+  ]
+ },
+ "A10023591": {
+  "raw": "한국토지주택공사",
+  "units": 750,
+  "after": "계룡건설산업",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "계롱건설",
+  "basis": "자료 확인",
+  "reason": "고양지축 A-1블록 750가구. 입주자모집공고 10절에서 사업주체는 LH 고양사업본부, 시공업체는 계룡건설산업으로 구분했다. LH 단지내상가 공고에서 지축나인포레와 A-1블록이 같은 단지임을 확인했다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/128818?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/47447"
+   ],
+   [
+    "입주자모집공고 10절 사본",
+    "https://cityplan.rsun.kr/photo/complex/apt_supply_mst/uploadfile_201910314920862.pdf#page=24"
+   ],
+   [
+    "LH 청약플러스 분양 공고",
+    "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=39&ccrCnntSysDsCd=02&mi=1027&panId=0000059239&srchUppAisTpCd=39&uppAisTpCd=39"
+   ],
+   [
+    "LH 청약플러스 상가 공고",
+    "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=23&ccrCnntSysDsCd=04&mi=1069&panId=BN-0000981&uppAisTpCd=22"
+   ],
+   [
+    "LH 하도급계약 현황 2쪽 45번",
+    "https://www.lh.or.kr/boardDownload.es?bid=0033&list_no=644845&seq=1#page=2"
+   ]
+  ]
+ },
+ "A41280403": {
+  "raw": "한국토지주택공사",
+  "units": 1192,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "경남기업, 덕호건설",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/8307?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/12383"
+   ]
+  ]
+ },
+ "A41282711": {
+  "raw": "대한주택공사",
+  "units": 1391,
+  "after": "중앙건설",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1567?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/2802"
+   ]
+  ]
+ },
+ "A41282701": {
+  "raw": "LH공사",
+  "units": 514,
+  "after": "용마",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1568?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/2788"
+   ]
+  ]
+ },
+ "A41282706": {
+  "raw": "한국토지주택공사",
+  "units": 1120,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "두산,동부,일신",
+  "basis": "보류",
+  "reason": "두 포털에는 한 업체가 기재됐지만 이 단지 또는 통합 단지의 K-apt 시행사란에 여러 건설사가 등장한다. 참여 범위가 불명확해 단독 실적으로 배정하지 않았다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1569?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/2797"
+   ]
+  ]
+ },
+ "A41222004": {
+  "raw": "LH",
+  "units": 720,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A41222103": {
+  "raw": "한국주택공사",
+  "units": 445,
+  "after": "영풍산업",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "영풍건설",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1550?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/2775"
+   ]
+  ]
+ },
+ "A41271903": {
+  "raw": "LH주공",
+  "units": 696,
+  "after": "효자종합건설",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH주공",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1548?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/2778"
+   ]
+  ]
+ },
+ "A41271901": {
+  "raw": "국민연금관리공단",
+  "units": 840,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "국민연금관리공단",
+  "developer": "코오롱건설",
+  "basis": "보류",
+  "reason": "단지별 건설사 정보가 부족하거나 서로 달라 업체를 특정하지 못했다.",
+  "naver": "건설사 미기재",
+  "kb": "건설사 미기재",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1552?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/2779"
+   ]
+  ]
+ },
+ "A41222113": {
+  "raw": "대한주택공사",
+  "units": 1813,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1551?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/2776"
+   ]
+  ]
+ },
+ "A41072716": {
+  "raw": "lh공사",
+  "units": 410,
+  "after": "계룡건설산업",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "계룡건설",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/101523?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/23118"
+   ]
+  ]
+ },
+ "A41031504": {
+  "raw": "한국토지주택공사",
+  "units": 1150,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "한진건설, 신창건설",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/26001?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/15124"
+   ]
+  ]
+ },
+ "A41036017": {
+  "raw": "한국토지주택공사",
+  "units": 1141,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "한국토지주택공사",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A41078303": {
+  "raw": "토지주택공사",
+  "units": 1034,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "진흥건설",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/103152?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/20489"
+   ]
+  ]
+ },
+ "A41131317": {
+  "raw": "대한주택공사",
+  "units": 1554,
+  "after": "대명주택",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "국민연금관리공단",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/25814?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/296313"
+   ]
+  ]
+ },
+ "A41183811": {
+  "raw": "대한주택공사",
+  "units": 505,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "포털과 K-apt의 단지 구분 또는 가구 수가 다르다. 이 코드의 시공 범위를 특정하지 못했다.",
+  "naver": "통합 등재 · 건설사 표기",
+  "kb": "일치 조건 미충족 · 건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1389?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4711"
+   ]
+  ]
+ },
+ "A41183807": {
+  "raw": "대한주택공사",
+  "units": 416,
+  "after": "신안종합건설",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "포털의 통합 단지 912가구와 K-apt 두 코드의 합계가 같다. 두 포털에 같은 시공사가 기재돼 이 코드의 가구 수만 반영했다.",
+  "naver": "통합 등재 · 건설사 표기",
+  "kb": "통합 등재 · 건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1390?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4731"
+   ]
+  ]
+ },
+ "A41174822": {
+  "raw": "한국토지주택공사",
+  "units": 496,
+  "after": "신안종합건설",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "한국토지주택공사",
+  "basis": "포털 일치",
+  "reason": "포털의 통합 단지 912가구와 K-apt 두 코드의 합계가 같다. 두 포털에 같은 시공사가 기재돼 이 코드의 가구 수만 반영했다.",
+  "naver": "통합 등재 · 건설사 표기",
+  "kb": "통합 등재 · 건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1390?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4731"
+   ]
+  ]
+ },
+ "A10027438": {
+  "raw": "LH",
+  "units": 1546,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "(주)한양",
+  "basis": "보류",
+  "reason": "구리갈매 A1 2공구 한양은 원수급자만 확인. 단독 또는 공동 여부 추가 확인 필요.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": [
+   [
+    "추가 확인 자료",
+    "https://lh.or.kr/boardDownload.es?bid=0033&list_no=644370&seq=1#page=8"
+   ]
+  ]
+ },
+ "A10027574": {
+  "raw": "LH",
+  "units": 1075,
+  "after": "HL디앤아이한라",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "(주)한라",
+  "basis": "자료 확인",
+  "reason": "구리갈매 B1블록 아파트 건설공사 1공구 수급자는 주식회사 한라다. 2013년 공급한 B1 1,075가구와 대조했다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/107679?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/28744"
+   ],
+   [
+    "LH 하도급계약 현황 8쪽 수급자",
+    "https://lh.or.kr/boardDownload.es?bid=0033&list_no=644370&seq=1#page=8"
+   ],
+   [
+    "LH 구리갈매 B1 1,075가구 모집",
+    "https://www.lh.or.kr/gallery.es?act=view&b_list=8&bid=0003&keyField=&list_no=7579&mid=a10502000000&nPage=465&orderby=&vlist_no_npage=744"
+   ]
+  ]
+ },
+ "A47174224": {
+  "raw": "대한주택공사",
+  "units": 1344,
+  "after": "신일건업",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1659?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/2882"
+   ]
+  ]
+ },
+ "A47174523": {
+  "raw": "대한주택공사",
+  "units": 1018,
+  "after": "한성",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1662?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/2877"
+   ]
+  ]
+ },
+ "A10027148": {
+  "raw": "한국토지주택공사",
+  "units": 1058,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "양우건설,효림종합건설,평광건설,혜성산업",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A47274214": {
+  "raw": "한국토지주택공사",
+  "units": 478,
+  "after": "HL디앤아이한라",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "한국토지주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/132781?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/25790"
+   ]
+  ]
+ },
+ "A47272716": {
+  "raw": "대한주택공사",
+  "units": 910,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "흥화,서라벌",
+  "basis": "보류",
+  "reason": "두 포털에는 한 업체가 기재됐지만 이 단지 또는 통합 단지의 K-apt 시행사란에 여러 건설사가 등장한다. 참여 범위가 불명확해 단독 실적으로 배정하지 않았다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/3943?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3146"
+   ]
+  ]
+ },
+ "A47272914": {
+  "raw": "한국토지주택공사",
+  "units": 872,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "한국토지주택공사",
+  "basis": "보류",
+  "reason": "포털과 K-apt의 단지 구분 또는 가구 수가 다르다. 이 코드의 시공 범위를 특정하지 못했다.",
+  "naver": "가구 수 차이 · 건설사 표기",
+  "kb": "일치 조건 미충족 · 건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/3946?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3156"
+   ]
+  ]
+ },
+ "A47271413": {
+  "raw": "lh",
+  "units": 980,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "lh",
+  "basis": "보류",
+  "reason": "포털과 K-apt의 단지 구분 또는 가구 수가 다르다. 이 코드의 시공 범위를 특정하지 못했다.",
+  "naver": "분리 등재 · 건설사 표기 · 건설사 표기",
+  "kb": "일치 조건 미충족 · 건설사 표기",
+  "links": [
+   [
+    "네이버페이 장현주공1단지",
+    "https://fin.land.naver.com/complexes/14506?tab=complex-info"
+   ],
+   [
+    "네이버페이 장현주공2단지",
+    "https://fin.land.naver.com/complexes/14507?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3111"
+   ]
+  ]
+ },
+ "A47277918": {
+  "raw": "대한주택공사",
+  "units": 480,
+  "after": "BS한양",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/3959?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3098"
+   ]
+  ]
+ },
+ "A47283306": {
+  "raw": "대한주택공사",
+  "units": 300,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/8862?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3086"
+   ]
+  ]
+ },
+ "A47274111": {
+  "raw": "LH",
+  "units": 386,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A47272303": {
+  "raw": "대한주택공사",
+  "units": 360,
+  "after": "BS한양",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "(주)한양",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/8737?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3061"
+   ]
+  ]
+ },
+ "A47296705": {
+  "raw": "주택공사",
+  "units": 592,
+  "after": "일신",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/8739?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3067"
+   ]
+  ]
+ },
+ "A47296801": {
+  "raw": "lh공사",
+  "units": 316,
+  "after": "태왕",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/14497?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3066"
+   ]
+  ]
+ },
+ "A44780409": {
+  "raw": "대한주택공사",
+  "units": 532,
+  "after": "BS한양",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "한양",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/8017?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4886"
+   ]
+  ]
+ },
+ "A44771901": {
+  "raw": "LH",
+  "units": 1651,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "덕호, 한양, 서한",
+  "basis": "보류",
+  "reason": "두 포털에는 한 업체가 기재됐지만 이 단지 또는 통합 단지의 K-apt 시행사란에 여러 건설사가 등장한다. 참여 범위가 불명확해 단독 실적으로 배정하지 않았다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/8008?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4892"
+   ]
+  ]
+ },
+ "A44780505": {
+  "raw": "주공",
+  "units": 320,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "한양",
+  "basis": "보류",
+  "reason": "단지별 건설사 정보가 부족하거나 서로 달라 업체를 특정하지 못했다.",
+  "naver": "건설사 미기재",
+  "kb": "건설사 미기재",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/13572?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4900"
+   ]
+  ]
+ },
+ "A44771202": {
+  "raw": "주택공사",
+  "units": 310,
+  "after": "시공사 미확인",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/8012?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4907"
+   ]
+  ]
+ },
+ "A44772803": {
+  "raw": "대한주택공사",
+  "units": 460,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "단지별 건설사 정보가 부족하거나 서로 달라 업체를 특정하지 못했다.",
+  "naver": "건설사 미기재",
+  "kb": "건설사 미기재",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/13678?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4911"
+   ]
+  ]
+ },
+ "A44770401": {
+  "raw": "대한주택공사",
+  "units": 620,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/8001?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4902"
+   ]
+  ]
+ },
+ "A42924010": {
+  "raw": "한국토지주택공사",
+  "units": 556,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "극동건설",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A42924013": {
+  "raw": "LH",
+  "units": 539,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A42924014": {
+  "raw": "LH",
+  "units": 591,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "벽산건설",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A10027539": {
+  "raw": "한국토지주택공사",
+  "units": 756,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "한국토지주택공사",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A10023473": {
+  "raw": "LH한국토지주택공사",
+  "units": 413,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "(주)서한",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/130782?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/47702"
+   ]
+  ]
+ },
+ "A42978613": {
+  "raw": "대한주택공사",
+  "units": 630,
+  "after": "성원건설",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2502?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://www.kbland.kr/se/c/3896"
+   ]
+  ]
+ },
+ "A42975216": {
+  "raw": "대한주택공사",
+  "units": 690,
+  "after": "성원건설",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2768?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3898"
+   ]
+  ]
+ },
+ "A43572302": {
+  "raw": "대한주택공사",
+  "units": 800,
+  "after": "BS한양",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2574?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/2934"
+   ]
+  ]
+ },
+ "A43504003": {
+  "raw": "대한주택관리공사",
+  "units": 927,
+  "after": "시공사 미확인",
+  "scope": "연관",
+  "before": "대한주택관리공사",
+  "developer": "대한주택관리공사",
+  "basis": "보류",
+  "reason": "포털과 K-apt의 단지 구분 또는 가구 수가 다르다. 이 코드의 시공 범위를 특정하지 못했다.",
+  "naver": "통합 등재 · 건설사 표기",
+  "kb": "일치 조건 미충족 · 건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2906?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4813"
+   ]
+  ]
+ },
+ "A43574805": {
+  "raw": "대한주택공사",
+  "units": 1400,
+  "after": "일신진흥건설",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2905?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4802"
+   ]
+  ]
+ },
+ "A43576807": {
+  "raw": "대한주택공사",
+  "units": 1778,
+  "after": "남양건설",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2625?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4803"
+   ]
+  ]
+ },
+ "A43504004": {
+  "raw": "대한주택공사",
+  "units": 949,
+  "after": "신동아건설",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/114454?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://www.kbland.kr/se/c/34697"
+   ]
+  ]
+ },
+ "A43504005": {
+  "raw": "대한주텍공사",
+  "units": 1318,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "신안건설, 일성건설",
+  "basis": "보류",
+  "reason": "두 포털에는 한 업체가 기재됐지만 이 단지 또는 통합 단지의 K-apt 시행사란에 여러 건설사가 등장한다. 참여 범위가 불명확해 단독 실적으로 배정하지 않았다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2626?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4821"
+   ]
+  ]
+ },
+ "A43575201": {
+  "raw": "LH",
+  "units": 267,
+  "after": "삼오종합건설",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2627?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4804"
+   ]
+  ]
+ },
+ "A43573904": {
+  "raw": "LH공사",
+  "units": 507,
+  "after": "형진건설",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2628?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4805"
+   ]
+  ]
+ },
+ "A43504006": {
+  "raw": "대한주택공사",
+  "units": 1827,
+  "after": "성지건설",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/3864?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4814"
+   ]
+  ]
+ },
+ "A43576005": {
+  "raw": "주택공사(경기지역본부)",
+  "units": 1639,
+  "after": "공동시공",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "주택공사(경기지역본부)",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/8960?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/2963"
+   ]
+  ]
+ },
+ "A43575304": {
+  "raw": "대한주택공사",
+  "units": 1471,
+  "after": "일신",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "일신건설",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2630?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4808"
+   ]
+  ]
+ },
+ "A43575706": {
+  "raw": "공무원연금공단",
+  "units": 2042,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "공무원연금공단",
+  "developer": "삼익, 일신, 삼성중국업",
+  "basis": "보류",
+  "reason": "두 포털에는 한 업체가 기재됐지만 이 단지 또는 통합 단지의 K-apt 시행사란에 여러 건설사가 등장한다. 참여 범위가 불명확해 단독 실적으로 배정하지 않았다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/8386?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4829"
+   ]
+  ]
+ },
+ "A43575501": {
+  "raw": "대한주택공사",
+  "units": 829,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "단지별 건설사 정보가 부족하거나 서로 달라 업체를 특정하지 못했다.",
+  "naver": "건설사 미기재",
+  "kb": "건설사 미기재",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2908?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4828"
+   ]
+  ]
+ },
+ "A43576205": {
+  "raw": "LH",
+  "units": 1329,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH",
+  "basis": "보류",
+  "reason": "단지별 건설사 정보가 부족하거나 서로 달라 업체를 특정하지 못했다.",
+  "naver": "건설사 미기재",
+  "kb": "건설사 미기재",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2890?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4823"
+   ]
+  ]
+ },
+ "A43505004": {
+  "raw": "대한주택공사",
+  "units": 2489,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "주소·가구 수·승인일 중 일치하지 않는 항목이 있어 시공사를 확정하지 못했다.",
+  "naver": "승인일 차이 · 복수 업체",
+  "kb": "일치 조건 미충족 · 복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/3865?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/303499"
+   ]
+  ]
+ },
+ "A43575803": {
+  "raw": "대한주택공사",
+  "units": 1011,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "삼익, 동양고속",
+  "basis": "보류",
+  "reason": "두 포털에는 한 업체가 기재됐지만 이 단지 또는 통합 단지의 K-apt 시행사란에 여러 건설사가 등장한다. 참여 범위가 불명확해 단독 실적으로 배정하지 않았다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/7998?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/389097"
+   ]
+  ]
+ },
+ "A43576503": {
+  "raw": "대한주택공사",
+  "units": 476,
+  "after": "신성",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/129842?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/49045"
+   ]
+  ]
+ },
+ "A43704008": {
+  "raw": "LH",
+  "units": 467,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A43708006": {
+  "raw": "한국토지주택공사",
+  "units": 822,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "한국토지주택공사",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A10023727": {
+  "raw": "LH",
+  "units": 487,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A46571502": {
+  "raw": "하남도시개발공사",
+  "units": 525,
+  "after": "현대산업개발",
+  "scope": "공공",
+  "before": "하남도시개발공사",
+  "developer": "현대산업개발",
+  "basis": "포털 일치",
+  "reason": "두 포털에서 주소·가구 수와 건설사가 일치한다. 사용승인일은 K-apt와 3일 차이로 K-apt 날짜를 유지했다.",
+  "naver": "승인일 차이 · 건설사 표기",
+  "kb": "승인일 3일 차이 · 건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/9663?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/12977"
+   ]
+  ]
+ },
+ "A46501004": {
+  "raw": "하남도시공사",
+  "units": 365,
+  "after": "현대산업개발",
+  "scope": "공공",
+  "before": "하남도시공사",
+  "developer": "현대산업개발",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/25271?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://www.kbland.kr/se/c/15676"
+   ]
+  ]
+ },
+ "A10027846": {
+  "raw": "LH",
+  "units": 620,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "서한건설(주)",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/143079?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://www.kbland.kr/se/c/427050"
+   ]
+  ]
+ },
+ "A10024895": {
+  "raw": "LH/현대건설 컨소시엄",
+  "units": 672,
+  "after": "공동시공",
+  "scope": "연관",
+  "before": "공동시공",
+  "developer": "(주)태영건설",
+  "basis": "보류",
+  "reason": "시공업체 칸 현대건소시엄 (㈜태영건설)로 구성 모호. 보류.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": [
+   [
+    "추가 확인 자료",
+    "https://cityplan.rsun.kr/photo/complex/apt_supply_mst/uploadfile_201903296136321.pdf#page=27"
+   ]
+  ]
+ },
+ "A10021846": {
+  "raw": "한국토지주택공사",
+  "units": 138,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "한국토지주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/27889?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/22191"
+   ]
+  ]
+ },
+ "A44671101": {
+  "raw": "LH",
+  "units": 980,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A44691505": {
+  "raw": "LH",
+  "units": 988,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "범양,요진",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/26355?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/15774"
+   ]
+  ]
+ },
+ "A44657507": {
+  "raw": "한국토지주택공사",
+  "units": 398,
+  "after": "남양건설",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "남양건설",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/26805?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/21716"
+   ]
+  ]
+ },
+ "A44691118": {
+  "raw": "한국토지주택공사",
+  "units": 981,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "남양건설,건남건설",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A44674410": {
+  "raw": "LH공사",
+  "units": 488,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "금호건설",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/17644?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/14651"
+   ]
+  ]
+ },
+ "A44816005": {
+  "raw": "대한주택공사",
+  "units": 225,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A44816012": {
+  "raw": "대한주택공사",
+  "units": 388,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A41370505": {
+  "raw": "LH공사",
+  "units": 769,
+  "after": "일신",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/11609?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4517"
+   ]
+  ]
+ },
+ "A41370508": {
+  "raw": "대한토지주택공사",
+  "units": 1638,
+  "after": "마스타건설",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "대한토지주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/9652?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/13009"
+   ]
+  ]
+ },
+ "A41301017": {
+  "raw": "대한주택공사",
+  "units": 1818,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "영남건설. 학산건설",
+  "basis": "보류",
+  "reason": "두 포털에는 한 업체가 기재됐지만 이 단지 또는 통합 단지의 K-apt 시행사란에 여러 건설사가 등장한다. 참여 범위가 불명확해 단독 실적으로 배정하지 않았다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/8372?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/12973"
+   ]
+  ]
+ },
+ "A10020594": {
+  "raw": "한국토지주택공사",
+  "units": 882,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "SG신성건설(주)",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A41319001": {
+  "raw": "한국토지주택공사",
+  "units": 821,
+  "after": "대우조선해양건설",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "대우조선해양건설",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/133444?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/50454"
+   ]
+  ]
+ },
+ "A41390105": {
+  "raw": "LH공사",
+  "units": 300,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH공사",
+  "basis": "보류",
+  "reason": "주소·가구 수·승인일 중 일치하지 않는 항목이 있어 시공사를 확정하지 못했다.",
+  "naver": "승인일 차이 · 기관 표기",
+  "kb": "일치 조건 미충족 · 기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/16252?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4563"
+   ]
+  ]
+ },
+ "A41390207": {
+  "raw": "한국주택공사",
+  "units": 415,
+  "after": "금호건설",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "금호건설",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/16251?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4562"
+   ]
+  ]
+ },
+ "A41390203": {
+  "raw": "한국토지주택공사",
+  "units": 300,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "한국토지주택공사",
+  "basis": "보류",
+  "reason": "단지별 건설사 정보가 부족하거나 서로 달라 업체를 특정하지 못했다.",
+  "naver": "건설사 미기재",
+  "kb": "건설사 미기재",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/19513?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/14340"
+   ]
+  ]
+ },
+ "A46771202": {
+  "raw": "대한주택공사(현: 대한토지주택공사)",
+  "units": 1200,
+  "after": "BS한양",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "한양주택",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/12038?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4942"
+   ]
+  ]
+ },
+ "A10027143": {
+  "raw": "한국토지주택공사",
+  "units": 540,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "한국토지주택공사",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A45670902": {
+  "raw": "한국주택공사",
+  "units": 936,
+  "after": "시공사 미확인",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "한국주택공사",
+  "basis": "보류",
+  "reason": "단지별 건설사 정보가 부족하거나 서로 달라 업체를 특정하지 못했다.",
+  "naver": "건설사 미기재",
+  "kb": "건설사 미기재",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/12480?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/5142"
+   ]
+  ]
+ },
+ "A45671001": {
+  "raw": "대한주택공사",
+  "units": 712,
+  "after": "형진건설",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/13474?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/5143"
+   ]
+  ]
+ },
+ "A45671101": {
+  "raw": "대한주택공사",
+  "units": 440,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/13472?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/5144"
+   ]
+  ]
+ },
+ "A45682101": {
+  "raw": "경기주택도시공사",
+  "units": 1039,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "경기주택도시공사",
+  "developer": "코오롱",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A45682310": {
+  "raw": "경기도시공사",
+  "units": 517,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "경기주택도시공사",
+  "developer": "코오롱건설(주)",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A41590101": {
+  "raw": "공무원연금관리공단",
+  "units": 490,
+  "after": "태영건설",
+  "scope": "공공",
+  "before": "공무원연금관리공단",
+  "developer": "태영건설",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/109641?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/30331"
+   ]
+  ]
+ },
+ "A41576917": {
+  "raw": "경기주택도시공사",
+  "units": 551,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "경기주택도시공사",
+  "developer": "(주)대림건설",
+  "basis": "보류",
+  "reason": "포털과 K-apt의 단지 구분 또는 가구 수가 다르다. 이 코드의 시공 범위를 특정하지 못했다.",
+  "naver": "가구 수 차이 · 건설사 표기",
+  "kb": "일치 조건 미충족 · 건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/135705?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/294564"
+   ]
+  ]
+ },
+ "A44575111": {
+  "raw": "lh",
+  "units": 882,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "lh",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/19158?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/12952"
+   ]
+  ]
+ },
+ "A10024021": {
+  "raw": "LH",
+  "units": 652,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "진흥기업",
+  "basis": "자료 확인",
+  "reason": "화성비봉 A-1블록의 시공업체는 진흥기업·가산건설·대명토공 3사다. 국민임대 449가구와 영구임대 203가구를 합친 652가구는 시공사별 배분이 확인되지 않아 공동시공으로 한 번 센다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": [
+   [
+    "마이홈 A-1 국민임대 공고 29쪽",
+    "https://www.myhome.go.kr/hws/com/fms/cvplFileDownload.do?atchFileId=176ac5d620a0&fileSn=1#page=29"
+   ],
+   [
+    "LH A-1 국민임대 공고",
+    "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=07&ccrCnntSysDsCd=03&panId=2015122300019406&uppAisTpCd=06"
+   ],
+   [
+    "LH A-1 상가 공고 단지현황",
+    "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=24&ccrCnntSysDsCd=03&mi=1069&panId=2015122300018190&uppAisTpCd=22"
+   ]
+  ]
+ },
+ "A44577912": {
+  "raw": "LH",
+  "units": 836,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "경남기업(주), (주)형제건설",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A10023029": {
+  "raw": "lh",
+  "units": 447,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "lh",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/141520?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/381515"
+   ]
+  ]
+ },
+ "A10020218": {
+  "raw": "한국토지주택공사",
+  "units": 688,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "한국토지주택공사",
+  "basis": "자료 확인",
+  "reason": "화성태안3 B-3블록 688가구. 2023년 7월 7일 LH 모집공고 33쪽 10절에 사업주체 한국토지주택공사, 시공업체 태왕이앤씨·삼우가 명시돼 있다. 입찰 지분 88%·12%는 회사별 가구 수를 뜻하지 않으므로 한 번만 센다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "건설사 표기",
+  "kb": "동일 단지 미확인",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/185977?tab=complex-info"
+   ],
+   [
+    "LH 최초 모집공고 첨부 PDF 33쪽",
+    "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=02&mi=1027&panId=0000060428&uppAisTpCd=05"
+   ],
+   [
+    "LH 입주안내문 및 단지명 확인",
+    "https://apply.lh.or.kr/lhapply/apply/noti/an/view.do?bbsSn=9102431289&ccrCnntSysDsCd=02&mi=1079"
+   ],
+   [
+    "대한경제 공동입찰 참여사 보도",
+    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202211071519089290311"
+   ],
+   [
+    "LH 공사추진현황 B3블록 688가구",
+    "https://www.lh.or.kr/boardDownload.es?bid=0007&list_no=654682&seq=7#page=4"
+   ],
+   [
+    "PDF 사본 게시 페이지",
+    "https://sprout-health.tistory.com/167"
+   ]
+  ]
+ },
+ "A44532016": {
+  "raw": "한국토지주택공사",
+  "units": 963,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "한국토지주택공사",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A44578502": {
+  "raw": "LH",
+  "units": 682,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A48271005": {
+  "raw": "LH",
+  "units": 960,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "LH",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/3673?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/5181"
+   ]
+  ]
+ },
+ "A48270703": {
+  "raw": "LH공사",
+  "units": 792,
+  "after": "BS한양",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "한양건설(주)",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/11158?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/13988"
+   ]
+  ]
+ },
+ "A48270804": {
+  "raw": "대한주택공사",
+  "units": 1935,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "'",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/11159?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/13989"
+   ]
+  ]
+ },
+ "A10023328": {
+  "raw": "한국토지주택공사",
+  "units": 957,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "금호건설",
+  "basis": "자료 확인",
+  "reason": "양주회천 A-14 국민임대 입주 공고 11절에서 전기·통신으로 구분된 업체를 제외해도 금호건설·미래도시건설·세종엔지니어링이 함께 기재돼 있다. 회천중앙로 281의 957가구를 공동시공으로 한 번 센다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": [
+   [
+    "마이홈 LH 입주 공고 11절(인쇄 25쪽)",
+    "https://www.myhome.go.kr/hws/com/fms/cvplFileDownload.do?atchFileId=17a41761cc392&fileSn=1#page=14"
+   ],
+   [
+    "LH 청약플러스 임대 공고",
+    "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=07&ccrCnntSysDsCd=03&panId=2015122300019461&uppAisTpCd=06"
+   ],
+   [
+    "LH A-14 957가구 입주 공고",
+    "https://www.lh.or.kr/gallery.es?act=view&bid=0003&list_no=10177&mid=a10502000000"
+   ]
+  ]
+ },
+ "A10022798": {
+  "raw": "한국토지주택공사",
+  "units": 1304,
+  "after": "공동시공",
+  "scope": "공공",
+  "before": "한국토지주택공사",
+  "developer": "신동아건설(주)",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/143361?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/381505"
+   ]
+  ]
+ },
+ "A48782311": {
+  "raw": "대한주택공사",
+  "units": 1803,
+  "after": "시공사 미확인",
+  "scope": "공공",
+  "before": "대한주택공사",
+  "developer": "대한주택공사",
+  "basis": "보류",
+  "reason": "두 포털은 신일건업을 적었지만 포천송우 2공구 수주 공시는 신일건업의 일부 지분만 명시한다. 이 공구와 3단지의 대응 관계 및 1,803가구 전부의 시공 범위를 확인할 때까지 보류했다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/19147?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/19385"
+   ],
+   [
+    "포천송우 공사 공시",
+    "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20011105000038"
+   ],
+   [
+    "사업보고서",
+    "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20030331000153"
+   ]
+  ]
+ },
+ "A47680106": {
+  "raw": "한국주택공사",
+  "units": 490,
+  "after": "공동시공",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "한국주택공사",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다. 회사별 담당 가구 수가 없어 공동시공으로 한 번만 셌다.",
+  "naver": "복수 업체",
+  "kb": "복수 업체",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/16189?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/12099"
+   ]
+  ]
+ },
+ "A10023798": {
+  "raw": "롯데건설(주).서울주택도시공사",
+  "units": 752,
+  "after": "롯데건설",
+  "scope": "연관",
+  "before": "공동시공",
+  "developer": "롯데건설(주)",
+  "basis": "자료 확인",
+  "reason": "원효 루미니 공공임대 공고의 사업주체는 서울특별시, 시공업체는 롯데건설이다. 민간임대 공고의 시공업체도 롯데건설로 두 포털과 일치한다.",
+  "naver": "임대 공고 · 건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이 임대 공고",
+    "https://pre.land.naver.com/complexes/6025924/9050278"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/546083"
+   ],
+   [
+    "공공임대 공고 12쪽",
+    "https://naver-file.ebunyang.co.kr/files/naver_bunyang/pdf/60272/uploadfile_202408025318365.pdf#page=12"
+   ],
+   [
+    "민간임대 공고",
+    "https://www.elyes.co.kr/resources/lotte/yongsan_2.pdf"
+   ]
+  ]
+ },
+ "A15089421": {
+  "raw": "서울특별시",
+  "units": 1584,
+  "after": "시공사 미확인",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "서울특별시",
+  "basis": "보류",
+  "reason": "공공기관 명의만으로 발주·시행과 시공을 구분할 수 없다. 해당 기관의 직접 시공을 확인할 근거가 부족하다.",
+  "naver": "기관 표기",
+  "kb": "기관 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/749?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/2171"
+   ]
+  ]
+ },
+ "A13522007": {
+  "raw": "서울도시개발, 진흥기업",
+  "units": 1403,
+  "after": "진흥기업",
+  "scope": "연관",
+  "before": "공동시공",
+  "developer": ".",
+  "basis": "자료 확인",
+  "reason": "수서동 746, 1993년 9월 8일 승인일이 일치한다. KB와 부동산뱅크 모두 건설사를 진흥기업으로 표기하며 K-apt 시공사에도 진흥기업이 포함된다. 세대수는 KB 1,404가구와 K-apt 1,403가구가 한 가구 다르다.",
+  "naver": "가구 수 차이 · 건설사 표기",
+  "kb": "일치 조건 미충족 · 건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/641?tab=complex-info"
+   ],
+   [
+    "KB부동산 수서동 까치마을 기본정보",
+    "https://kbland.kr/se/c/118"
+   ],
+   [
+    "서울특별시 강남구 수서동 까치마을",
+    "https://www5.neonet.co.kr/novo-rebank/view/danjibank/DanjiBankHome.neo?act=detail&apt_cd=A0000085&menu_gbn=news&seq=35921"
+   ]
+  ]
+ },
+ "A40675710": {
+  "raw": "인천직할시",
+  "units": 1300,
+  "after": "시공사 미확인",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "한보철강공업(주)",
+  "basis": "보류",
+  "reason": "두 포털에서 동일한 단지의 건설사 정보를 확인하지 못했다. 임대 단지 여부와 무관하게 실제 시공사를 입증할 자료가 더 필요하다.",
+  "naver": "동일 단지 미확인",
+  "kb": "동일 단지 미확인",
+  "links": []
+ },
+ "A41780101": {
+  "raw": "대한주택보증(주)",
+  "units": 179,
+  "after": "성호이엔씨",
+  "scope": "연관",
+  "before": "대한주택보증",
+  "developer": "재우건설(주)",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/17455?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/13149"
+   ]
+  ]
+ },
+ "A44371706": {
+  "raw": "수원시",
+  "units": 850,
+  "after": "성일건설",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "수원시",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1795?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3679"
+   ]
+  ]
+ },
+ "A46273103": {
+  "raw": "성남시",
+  "units": 360,
+  "after": "형진건설",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "성남시",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/2660?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/3409"
+   ]
+  ]
+ },
+ "A46340005": {
+  "raw": "동양,LH",
+  "units": 585,
+  "after": "시공사 미확인",
+  "scope": "연관",
+  "before": "공동시공",
+  "developer": "동양생명,LH",
+  "basis": "보류",
+  "reason": "단지별 건설사 정보가 부족하거나 서로 달라 업체를 특정하지 못했다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/27570?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/21188"
+   ]
+  ]
+ },
+ "A43181605": {
+  "raw": "안양시",
+  "units": 790,
+  "after": "성원건설",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "안양시",
+  "basis": "포털 일치",
+  "reason": "주소·가구 수·승인일을 대조했고 두 포털의 건설사 표기가 일치한다.",
+  "naver": "건설사 표기",
+  "kb": "건설사 표기",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/1985?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/4752"
+   ]
+  ]
+ },
+ "A45072201": {
+  "raw": "평택시청",
+  "units": 300,
+  "after": "시공사 미확인",
+  "scope": "연관",
+  "before": "시공사 미확인",
+  "developer": "평택시",
+  "basis": "보류",
+  "reason": "단지별 건설사 정보가 부족하거나 서로 달라 업체를 특정하지 못했다.",
+  "naver": "건설사 미기재",
+  "kb": "건설사 미기재",
+  "links": [
+   [
+    "네이버페이",
+    "https://fin.land.naver.com/complexes/10292?tab=complex-info"
+   ],
+   [
+    "KB부동산",
+    "https://kbland.kr/se/c/5019"
+   ]
+  ]
+ }
+}

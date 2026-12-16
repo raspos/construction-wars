@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#faf9f6">
+  <title>공공기관 시공사 대조 · 건설삼국지 | databrew</title>
+  <meta name="description" content="수도권 아파트의 시공사 표기를 대조해 시군구별 1위 변화와 단지별 근거를 살펴봅니다.">
+  <link rel="icon" href="mark.svg">
+  <link rel="preload" href="./data/apartments.json" as="fetch" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="audit.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Noto+Serif+KR:wght@900&family=Outfit:wght@800&display=swap" media="print" onload="this.media='all'">
+  <script type="module" src="audit.mjs"></script>
+</head>
+<body class="audit">
+  <header id="top"><div class="wrap mast">
+    <a class="wordmark" href="https://databrew.co.kr/" aria-label="데이터브루 홈">databrew<span>.</span></a>
+    <nav><a class="return" href="./">← 건설삼국지 지도</a></nav>
+  </div></header>
+  <main class="wrap">
+    <div class="report-title">
+      <div>
+        <p class="eyebrow">건설삼국지 <span>建設三國志</span></p>
+        <h1>공공기관 시공사 대조</h1>
+      </div>
+      <div class="time">
+        <div id="period" role="group" aria-label="사용승인일 기준">
+          <button aria-pressed="true" disabled>전체</button><button aria-pressed="false" disabled>최근 10년 준공</button>
+        </div>
+        <span id="range"></span>
+      </div>
+    </div>
+    <div id="status" role="status">단지별 조사 결과를 불러오고 있습니다.</div>
+    <div id="report" hidden>
+      <section class="lead" aria-label="대조 결과 요약">
+        <div>
+          <h2 id="finding" aria-live="polite"></h2>
+          <p id="coverage"></p>
+        </div>
+        <dl id="outcomes"></dl>
+      </section>
+      <div class="assumption">
+        <label><input type="checkbox" id="retain"> 보류 단지는 기존 순위에 포함해 비교</label>
+        <p id="explain"></p>
+      </div>
+      <div class="agency-links" aria-label="기관별 대조 결과">
+        <button data-query="SH">SH</button>
+        <button data-query="LH">LH</button>
+        <button data-query="주공">대한주택공사</button>
+      </div>
+      <p id="agency-summary" hidden></p>
+      <details class="method">
+        <summary>조사 범위와 집계 방법</summary>
+        <p id="universe"></p>
+        <p>공공기관 333곳 중 네이버페이에서 265곳, KB에서 261곳의 후보 단지나 임대 공고를 찾았습니다. 두 서비스 모두에서 후보를 찾은 260곳에는 시공사 칸이 비었거나 단지 구분이 달라 보류한 경우도 포함됩니다.</p>
+        <p>2026.12.16에 네이버페이 부동산과 KB부동산에서 주소·가구 수·사용승인일을 대조했습니다. 임대는 모집공고도 살폈습니다. ‘동일 단지 미확인’은 검색으로 연결할 수 없었다는 뜻으로 해당 포털에 자료가 없다는 뜻은 아닙니다.</p>
+        <p>‘자료 확인’은 모집공고·공시·계약·당시 보도 등을 추가 대조했습니다. ‘포털 일치’는 두 포털의 건설사 표기가 같고 다른 근거와 충돌이 드러나지 않은 경우에 적용한 잠정 분류입니다. 포털끼리 같은 자료를 쓸 수 있으며 단독 시공이 입증된 것은 아닙니다.</p>
+        <p>‘보류’는 실제 건설사를 가리기 어려운 상태입니다. 지도에서는 기관의 직접 시공이 확인되지 않은 가구를 시공사 미확인에 넣습니다. 위 선택란을 켜면 이 표에 한해 보류 단지를 종전대로 집계합니다. ‘공동시공’으로 확인된 건은 유지합니다.</p>
+        <p>시행사와 시공사는 다른 역할입니다. SH 등 기관명이나 시행사 칸의 건설사명만으로 시공사를 정하지 않았습니다. SH가 발주한 공사의 <a href="https://biz.chosun.com/real_estate/real_estate_general/2024/02/13/PNST6LGSZJFMXO5TSISHVWFTNI/" target="_blank" rel="noopener">직접시공제</a>는 원도급사의 직접 시공 비율에 관한 제도입니다.</p>
+        <p>선택한 기간의 수도권 아파트 전체를 같은 기준으로 두 번 집계했습니다. 보정 전에는 K-apt 시공사명을 정리한 값을, 보정 후에는 단지별 검토 결과를 적용했습니다. 가구 수는 두 집계 모두 K-apt 기준입니다.</p>
+        <p>회사별 담당 가구 수를 확인할 수 없는 공동시공과 시공사 미확인은 각각 한 번만 집계하고 회사 순위에서 제외합니다. 동률은 공동 1위로 표시합니다. 1위 회사의 구성이 달라졌을 때만 1위 변동으로 셉니다.</p>
+      </details>
+      <section aria-labelledby="district-heading">
+        <div class="report-tools">
+          <div>
+            <h2 id="district-heading">시군구별 1위 비교</h2>
+            <p>지역을 펼치면 단지별 근거와 출처가 나옵니다.</p>
+          </div>
+          <label class="field">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg>
+            <input type="search" id="lookup" aria-label="지역 또는 조사 단지 검색" placeholder="지역·단지·기관 검색 (SH, LH 등)" autocomplete="off">
+          </label>
+        </div>
+        <div class="report-filters">
+          <div id="view" role="group" aria-label="시군구 필터">
+            <button aria-pressed="true">전체</button><button aria-pressed="false">1위 변동</button>
+          </div>
+          <span id="found" role="status"></span>
+        </div>
+        <div class="table-head compare-grid" aria-hidden="true">
+          <span>시군구</span><span>보정 전 1위</span><span></span><span>보정 후 1위</span><span>조사 단지</span><span></span>
+        </div>
+        <div id="comparisons"></div>
+      </section>
+      <footer>
+        <span>자료 <a href="https://www.data.go.kr/data/15073271/fileData.do" target="_blank" rel="noopener">국토교통부 K-apt</a> · <span id="as-of"></span> 기준</span>
+        <a href="#top">맨 위로 ↑</a>
+      </footer>
+    </div>
+  </main>
+  <noscript>대조 결과를 보려면 자바스크립트를 켜 주세요.</noscript>
+</body>
+</html>

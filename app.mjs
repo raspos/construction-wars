@@ -30,6 +30,7 @@ $('theme').onclick=()=>{
   localStorage.setItem('cw-theme',document.documentElement.dataset.theme)
 }
 function syncURL(){
+  $('audit').href=recent?'./audit.html?years=10':'./audit.html'
   const u=new URL(location.href)
   u.search=''
   if(scope.key)u.searchParams.set('region',scope.key)
@@ -154,13 +155,23 @@ function detail(code){
   popup(r.name,`<p>${html(node.label)}</p>${!inPeriod(r,recent)?'<div class="alert">최근 10년 준공 집계에 포함되지 않은 단지입니다.</div>':''}
     <dl>${lines.map(([k,v])=>`<dt>${k}</dt><dd>${html(v)}</dd>`).join('')}</dl>
     ${r.builder===JOINT?'<p>회사별 담당 가구 수를 확인할 수 없어 공동시공으로 한 번만 합산했습니다.</p>':''}
-    ${r.builder===UNKNOWN?'<p>원자료만으로 시공사를 특정하기 어려워 미확인으로 분류했습니다.</p>':''}
+    ${r.audit?auditDetail(r):r.builder===UNKNOWN?'<p>원자료만으로 시공사를 특정하기 어려워 미확인으로 분류했습니다.</p>':''}
     ${!r.units?'<p>원자료에 0가구로 기재된 단지입니다.</p>':''}
     <p class="source">출처 · ${sourceLink}<br>해당 파일에서 단지코드로 원문을 대조할 수 있습니다.</p>
     <div class="actions"><button data-region="${node.key}">${html(node.label.split(' ').at(-1))} 순위</button>
     <button data-region="${base.key}">${html(districts.get(r.area).name)} 순위</button>
     <button id="aptShare">${icon('share')} 링크</button></div>`)
   $('aptShare').onclick=share
+}
+function auditDetail(r){
+  const a=r.audit
+  return `<section class="audit-note">
+    <h3>시공사 대조 · ${html(a.basis)}</h3>
+    <p>시행사 원문 · ${html(a.developer||'미기재')}<br>보정 전 집계 · ${html(a.before)}</p>
+    <p>${html(a.reason)}</p>
+    <p>네이버페이 · ${html(a.naver)}<br>KB부동산 · ${html(a.kb)}</p>
+    <p>${a.links.map(([name,url])=>`<a href="${html(url)}" target="_blank" rel="noopener noreferrer">${html(name)} ↗</a>`).join(' · ')}</p>
+    <a href="./audit.html?q=${encodeURIComponent(r.district)}${recent?'&years=10':''}">이 지역의 보정 전후 1위 보기 →</a></section>`
 }
 document.addEventListener('click',e=>{
   const b=e.target.closest('button')
