@@ -223,14 +223,6 @@ dt{color:var(--muted)}
 /* Housing type and overlapping regions */
 .include{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--muted);cursor:pointer}
 .include input{width:17px;height:17px;accent-color:var(--navy);margin:0}
-#sets,#sets>div{display:flex;align-items:center}
-#sets{border-top:1px solid var(--line);padding:9px 0 12px;gap:24px}
-#sets>div{gap:4px;flex:1}
-#sets strong{font-weight:500;font-size:13px;color:var(--muted);white-space:nowrap;padding:0 9px}
-#sets>div+div{border-left:1px solid var(--line);padding-left:18px}
-#sets button{flex:1;min-height:32px;font-size:14px;color:var(--fg);white-space:nowrap;border:1px solid var(--line);border-radius:4px;background:var(--white)}
-#sets button:hover{border-color:var(--muted)}
-#sets button[aria-pressed=true]{color:var(--active);background:var(--dark);border-color:var(--dark)}
 .membership,.area-row{display:flex;font-size:13px;align-items:center;justify-content:space-between;gap:8px;color:var(--muted);margin:6px 0 9px}
 .membership button{color:var(--blue);flex-shrink:0}
 .membership svg,.split-note svg{width:14px;height:14px}
@@ -251,8 +243,6 @@ dt{color:var(--muted)}
   .include{font-size:13px}
   #regions button{padding-inline:10px}
   #period button{padding-inline:9px}
-  #sets{gap:6px}#sets>div+div{padding-left:6px}
-  #sets strong{padding-inline:4px}#sets button{font-size:13px}
 }
 @media(max-width:900px){
   .filters{display:grid;grid-template-columns:1fr auto;gap:6px 12px}
@@ -260,11 +250,6 @@ dt{color:var(--muted)}
   .time{grid-column:1/-1;justify-content:space-between}
 }
 @media(max-width:800px){
-  #sets{display:grid;gap:5px;padding:8px 0}
-  #sets>div{display:grid;grid-template-columns:50px repeat(5,1fr)}
-  #sets>div+div{border-left:0;padding-left:0}
-  #sets strong{padding:0;font-size:12px}
-  #sets button{font-size:clamp(12px,3.3vw,14px);min-height:35px}
   .include{font-size:12px;gap:4px}
   .include input{height:15px;width:15px}
   #regions button{height:34px;font-size:13px}
@@ -276,8 +261,6 @@ dt{color:var(--muted)}
   .mapHead h2{font-size:15px}
 }
 @media(max-width:370px){
-  #sets>div{grid-template-columns:44px repeat(5,1fr);gap:2px}
-  #sets button,#sets strong{font-size:11px}
   .entry{gap:5px}
   .entry b{font-size:12px}
   .cols,.line{grid-template-columns:21px minmax(0,1fr) 78px 41px 11px;gap:3px}
@@ -300,3 +283,43 @@ dt{color:var(--muted)}
 .check-links{display:flex;flex-wrap:wrap;justify-content:space-between;column-gap:8px}
 .check-links .split-note{font-size:12.5px}
 #unit-note{color:var(--muted)}
+
+#sets{border-top:1px solid var(--line);padding:0 0 13px}
+.group-menu,#choices,.related{display:flex;align-items:center}
+.group-menu{gap:24px;margin:0 0 9px;border-bottom:1px solid var(--line)}
+.group-menu button{display:block;white-space:nowrap;font-size:14px;font-weight:500;min-height:39px;color:var(--muted);border-bottom:2px solid transparent;margin-bottom:-1px}
+.group-menu button[aria-pressed=true]{color:var(--fg);font-weight:700;border-color:var(--accent)}
+.group-menu button:hover,#compare-groups:hover{color:var(--accent)}
+#compare-groups{margin-left:auto;color:var(--blue);font-size:13px}
+#compare-groups svg{width:14px}
+#choices,.related{gap:6px}
+#choices button,.related button{flex:1;min-height:34px;font-size:14px;color:var(--fg);white-space:nowrap;border:1px solid var(--line);border-radius:4px;background:var(--white)}
+#choices button:hover,.related button:hover{border-color:var(--muted)}
+#choices button[aria-pressed=true],.related button[aria-pressed=true]{color:var(--active);background:var(--dark);border-color:var(--dark)}
+.related{margin-bottom:10px}
+.related button{font-size:13px;min-height:30px}
+.group-row{display:grid;width:100%;grid-template-columns:22% 39% 39%;align-items:center;gap:0;padding:11px 0;text-align:left;border-bottom:1px solid var(--thin);font-size:14px}
+.group-row span{padding-left:9px;overflow-wrap:anywhere}
+.group-row small{display:block;margin-top:2px;color:var(--muted);font-weight:400;font-size:13px}
+.group-row b{color:var(--blue)}
+button.group-row:hover,.group-total{background:var(--wash)}
+.group-labels{color:var(--muted);font-size:13px;border-color:var(--line)}
+.membership button{flex-shrink:0}
+@media(max-width:800px){
+  .group-menu{gap:14px}
+  #sets{padding-bottom:8px}
+  #choices{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:4px}
+  #choices button{font-size:13px;min-height:35px}
+}
+@media(max-width:570px){
+  .group-menu{gap:0;justify-content:space-between;margin-bottom:6px}
+  .group-menu button,#compare-groups{font-size:13px;min-height:37px}
+  .group-menu button span,#compare-groups svg{display:none}
+  #compare-groups{margin-left:0}
+  .group-row,.group-row small{font-size:12px}
+  .unit-checks td,.unit-checks th{padding-inline:3px;font-size:12px}
+}
+@media(max-width:370px){
+  #choices button,.group-menu button,#compare-groups{font-size:12px}
+  #choices{gap:3px}
+}

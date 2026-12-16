@@ -23,7 +23,7 @@ test('주상복합 필터를 바꿔도 단지와 수도권 가구 수가 중복�
   assert.equal(summarize(all.get('ilsan').rows).leaders[0].name,'요진건설')
 })
 
-test('서울 5권역은 지정한 구만, 5개 신도시는 검토한 단지코드만 포함한다',()=>{
+test('기존 서울 5권역과 5개 신도시의 코드 구성과 검색을 유지한다',()=>{
   const idx=indexAreas(rows,districts,groups),search=createSearch(idx)
   const towns=data('towns.geojson').features
   const expected={mayongseong:338,gangnam3:542,hangang:860,nodogang:386,geumgwanggu:292,
@@ -69,7 +69,7 @@ test('균등 추정은 1/n로 보존하며 반올림 전 동률을 유지한다'
   assert.equal(tied.units,404)
   assert.throws(()=>summarize([{...joint,equal:['가','가']}]))
   const totals=coverage(rows).at(-1)
-  assert.deepEqual([totals.equal,totals.equalUnits,totals.joint,totals.jointUnits],[469,617006,146,144833])
+  assert.deepEqual([totals.equal,totals.equalUnits,totals.joint,totals.jointUnits],[469,617006,147,145384])
   for(const row of rows.filter(r=>r.builder===JOINT)){
     if(!row.equal)assert.ok(row.jointNote)
     else assert.ok(!row.parts&&row.equal.length===new Set(row.equal).size&&row.equal.length>=2)
@@ -108,7 +108,7 @@ test('단독 시공사·공동시공·명단 미완성의 판정 근거와 원�
 
 test('신도시 추가 대조 74곳은 기존 344곳과 겹치지 않고 근거 링크가 있다',()=>{
   const codes=new Set()
-  for(const g of Object.values(groups).filter(g=>g.codes)){
+  for(const g of [groups.pangyo,groups.ilsan,groups.dongtan,groups.gimpo,groups.gwanggyo]){
     assert.deepEqual(new Set(g.codes.filter(c=>!g.checked.includes(c))),new Set(Object.keys(g.additional)))
     for(const [code,d] of Object.entries(g.additional)){
       assert.ok(d.method&&d.note&&d.links.length&&d.links.every(([t,u])=>t&&/^https?:/.test(u)))
@@ -127,14 +127,28 @@ test('관리비 표 대조 결과는 기본정보의 가구 수를 바꾸지 않
   assert.deepEqual([x.units,x.monthlyUnits],[25,1358])
 })
 
-test('지도와 시공사 대조 화면은 검증된 24곳만 보정하고 이전 수치를 보존한다',()=>{
+test('79곳의 판정과 55곳 추가 자료를 원래 가구 수와 함께 보존한다',()=>{
   const all=reviewedRows(rows),reviewed=all.filter(r=>r.unitReview)
-  assert.equal(reviewed.length,24)
+  assert.equal(reviewed.length,79)
+  const last=reviewed.filter(x=>x.unitReview.kb)
+  assert.equal(last.length,55)
+  assert.equal(last.filter(x=>x.unitReview.kb.units!=null).length,52)
+  assert.equal(last.filter(x=>x.unitReview.naver.units!=null).length,45)
+  assert.equal(last.filter(x=>x.units!==x.originalUnits).length,42)
+  assert.equal(sum(last),26230)
+  assert.equal(last.reduce((s,r)=>s+r.originalUnits,0),26905)
+  for(const [code,other,total] of [['A12009304','A12009001',704],['A15005402','A15005401',1213],['A13402304','A13402002',649]]){
+    assert.equal(sum(all.filter(r=>r.code===code||r.code===other)),total)
+    assert.equal(all.find(r=>r.code===code).unitReview.kb.units,total)
+  }
+  assert.equal(all.find(r=>r.code==='A10024408').units,306)
+  const tower=all.find(r=>r.code==='A13528005')
+  assert.deepEqual([tower.originalUnits,tower.unitReview.kb.units,tower.units],[408,371,372])
   assert.deepEqual(coverage(all),data('coverage-reviewed.json'))
-  assert.deepEqual(coverage(all).map(r=>r.units),[1746115,3550874,764444,6061433])
-  assert.equal(sum(all.filter(r=>r.category==='주상복합')),242617)
+  assert.deepEqual(coverage(all).map(r=>r.units),[1745849,3550486,764423,6060758])
+  assert.equal(sum(all.filter(r=>r.category==='주상복합')),242099)
   for(const r of reviewed){
-    assert.equal(r.units,r.monthlyUnits)
+    assert.ok([r.originalUnits,r.monthlyUnits].includes(r.units))
     assert.equal(r.originalUnits,rows.find(x=>x.code===r.code).units)
     assert.ok(r.unitReview.links.length>=2 && r.unitReview.note && !r.parts)
   }
@@ -142,10 +156,47 @@ test('지도와 시공사 대조 화면은 검증된 24곳만 보정하고 이�
   assert.deepEqual(winner(rows,'28155'),[['화성개발',4990]])
   assert.deepEqual(winner(all,'28155'),[['대우건설',3049]])
   assert.deepEqual(winner(all,'28177'),[['풍림산업',6047]])
-  assert.deepEqual([summarize(all).equal.units,summarize(all).joint.units],[618547,144833])
+  assert.deepEqual([summarize(all).equal.units,summarize(all).joint.units],[618547,145394])
   assert.deepEqual([false,true].map(recent=>[...districts.keys()].filter(id=>{
     const period=all.filter(r=>r.area===id&&inPeriod(r,recent))
     const leader=estimate=>summarize(period,{estimate}).leaders.map(g=>g.name).join('|')
     return leader(false)!==leader(true)
   }).length),[11,8])
+})
+
+test('1기 5곳과 2기 10곳의 사업지구별 명단·도형·검색·합계가 일치한다',()=>{
+  const all=reviewedRows(rows),geo=data('towns.geojson').features
+  const main=Object.entries(groups).filter(([,g])=>g.codes&&!g.local&&!g.nested)
+  assert.deepEqual(['1기 신도시','2기 신도시'].map(v=>main.filter(([,g])=>g.section===v).length),[5,10])
+  const codes=main.flatMap(([,g])=>g.codes)
+  assert.deepEqual([codes.length,new Set(codes).size],[956,956])
+  for(const [whole,a,b] of [['dongtan','dongtan1','dongtan2'],['yangju','okjeong','hoecheon']]){
+    const parts=[...groups[a].codes,...groups[b].codes]
+    assert.deepEqual(new Set(groups[whole].codes),new Set(parts))
+    assert.equal(groups[whole].codes.length,parts.length)
+  }
+  const idx=indexAreas(all,districts,groups),search=createSearch(idx)
+  for(const [id,g] of Object.entries(groups)){
+    const node=idx.regions.get(id)
+    assert.ok(node.rows.length,id)
+    assert.equal(new Set(node.rows.map(r=>r.code)).size,node.rows.length,id)
+    if(g.codes){
+      assert.equal(node.rows.length,g.codes.length,id)
+      assert.equal(geo.filter(f=>f.properties.key===id).length,1,id)
+      assert.equal(search(g.label)[0].node?.key,id,id)
+    }else assert.deepEqual(new Set(node.rows.map(r=>r.district)),new Set(g.districts))
+    for(const recent of [false,true])for(const mixed of [false,true]){
+      const selected=node.rows.filter(r=>inPeriod(r,recent)&&(mixed||r.category==='아파트'))
+      const s=summarize(selected)
+      assert.ok(Math.abs(sum(s.ranked)+s.unknown.units+s.joint.units-sum(selected))<1e-7,id)
+    }
+  }
+  assert.deepEqual(new Set(idx.regions.get('wirye').rows.map(r=>r.district)),new Set(['송파구','성남수정구','하남시']))
+  assert.equal(sum(idx.regions.get('wirye').rows),37781)
+  assert.ok(!groups.unjeong.codes.includes('A41383514'))
+  for(const [term,id] of [['운정','unjeong'],['검단','geomdan'],['평택고덕','godeok'],['동탄2','dongtan2'],['옥정','okjeong'],['강남4구','southeast'],['수용성','suyongseong'],['송도','songdo']])
+    assert.equal(search(term)[0].node.key,id,term)
+  const seoul=['central','northeast','northwest','southwest','southeast'].flatMap(id=>idx.regions.get(id).rows)
+  assert.equal(seoul.length,3110)
+  assert.equal(new Set(seoul.map(r=>r.code)).size,3110)
 })

@@ -9,12 +9,12 @@ export const sourceLink = `국토교통부 ${link('https://www.k-apt.go.kr/web/b
 export function about(rows) {
   const areas = coverage(rows.map(r=>r.unitReview?{...r,units:r.originalUnits}:r))
   const total = coverage(rows).at(-1)
-  const reviewed = rows.filter(r => r.unitReview)
+  const reviewed = rows.filter(r => r.unitReview && r.units !== r.originalUnits)
   const difference = r => Math.abs(r.monthlyUnits - (r.originalUnits??r.units))
   const conflicts = rows.filter(r => r.monthlyUnits != null).sort((a,b) => difference(b)-difference(a))
   return `
     <h3>어떤 아파트를 셌나요?</h3>
-    <p>${date(AS_OF)} 기준 K-apt 관리비 공개 의무단지 중 서울·경기·인천에서 ‘아파트’ 8,905곳과 ‘주상복합’ 729곳을 셌습니다. 주상복합은 K-apt의 세대수만 더했습니다. ‘주상복합 포함’을 끄면 아파트만 남습니다. 도시형 생활주택(주상복합) 등 다른 분류와 미등록 단지는 빠집니다. 기준일의 등록 현황을 이용했고 철거 여부를 따로 조사하지는 않았습니다.</p>
+    <p>${date(AS_OF)} 기준 K-apt 관리비 공개 의무단지 중 서울·경기·인천에서 ‘아파트’ 8,905곳과 ‘주상복합’ 729곳을 셌습니다. 주상복합은 주거 가구 수를 기준으로 삼고, 상가·오피스텔을 구분할 수 있으면 제외했습니다. ‘주상복합 포함’을 끄면 아파트만 남습니다. 도시형 생활주택(주상복합) 등 다른 분류와 미등록 단지는 빠집니다. 기준일의 등록 현황을 이용했고 철거 여부를 따로 조사하지는 않았습니다.</p>
     <p>아래 표는 주상복합을 포함한 전체 기간 기본정보 원본입니다. 지도와 순위는 ${reviewed.length}곳의 가구 수를 보정한 ${number(total.units)}가구 기준입니다.</p>
     <table aria-label="수도권 전체 기간 수집 규모와 단지별 시공사 확인율">
       <thead><tr><th scope="col">지역</th><th scope="col">단지 수</th><th scope="col">가구 수</th><th scope="col">확인율</th></tr></thead>
@@ -25,18 +25,21 @@ export function about(rows) {
     <p>확인율은 전체 단지 중 ‘시공사 미확인’을 뺀 비율입니다. 공동시공으로만 확인된 단지도 포함합니다. 보정 후에도 0가구로 남은 ${total.zeroUnits}곳은 단지 수에만 반영했습니다.</p>
     <details class="unit-checks">
       <summary>관리비 공개표와 가구 수가 다른 ${conflicts.length}곳 보기</summary>
-      <p>2026년 10월 K-apt 관리비 공개표와 이름·사용승인일·시군구·동리가 일치하는 9,609단지를 대조했습니다. 차이가 큰 순서입니다. 차이가 200가구 이상이거나 원본이 0가구인 단지 중 주소·사용승인일과 추가 자료로 확인된 곳만 보정했습니다. 별표(＊)는 보정한 곳이고 나머지는 기본정보 값입니다.</p>
-      <table aria-label="자료별 가구 수 차이"><thead><tr><th>단지명</th><th>기본정보</th><th>관리비 표</th></tr></thead>
-      <tbody>${conflicts.map(r=>`<tr><th scope="row"><a href="./?apt=${encodeURIComponent(r.code)}">${r.name.replaceAll('&','&amp;').replaceAll('<','&lt;')}${r.unitReview?'＊':''}</a></th><td>${number(r.originalUnits??r.units)}</td><td>${number(r.monthlyUnits)}</td></tr>`).join('')}</tbody></table>
+      <p>2026년 10월 K-apt 관리비 공개표와 이름·사용승인일·시군구·동리가 일치하는 9,609단지를 대조했습니다. 차이가 큰 순서입니다. 주소·사용승인일과 주택 유형을 대조하고, 같은 단지가 여러 코드로 나뉜 경우 해당 코드의 가구 수만 셌습니다. 먼저 24곳을 고쳤고, 추가 검토한 55곳 중 42곳을 고치고 13곳을 유지했습니다. 단지명을 누르면 자료별 수치와 판단 근거가 나옵니다.</p>
+      <p>추가 55곳 중 KB부동산에서 52곳을 확인했고, 나머지 3곳은 공공임대 자료를 확인했습니다. 네이버페이 부동산 원문 접속이 제한돼 단지번호와 연결된 색인·과거 자료 등으로 45곳의 가구 수를 대조했습니다. 나머지 10곳은 네이버 수치를 확인하지 못했습니다.</p>
+      <table aria-label="자료별 가구 수 차이"><thead><tr><th>단지명</th><th>기본정보</th><th>관리비</th><th>집계</th></tr></thead>
+      <tbody>${conflicts.map(r=>`<tr><th scope="row"><a href="./?apt=${encodeURIComponent(r.code)}">${r.name.replaceAll('&','&amp;').replaceAll('<','&lt;')}</a></th><td>${number(r.originalUnits??r.units)}</td><td>${number(r.monthlyUnits)}</td><td><b>${number(r.units)}</b></td></tr>`).join('')}</tbody></table>
+      <a download href="./data/unit-comparison.csv">추가 대조 55개 단지와 출처 내려받기 (CSV)</a>
     </details>
     <h3>순위와 점유율은 어떻게 계산하나요?</h3>
     <p>‘전체’는 기준일에 등록된 모든 대상 단지, ‘최근 10년 준공’은 사용승인일이 ${date(SINCE)}부터 ${date(AS_OF)}까지인 단지입니다.</p>
     <p>선택한 지역과 기간에서 시공사별 가구 수를 더해 순위를 매깁니다. 가구 수가 같으면 공동 순위입니다. 대표 단지는 각 회사가 가장 많은 가구를 지은 곳입니다.</p>
     <p>점유율은 업체별 집계 가구 수를 지역 전체 가구 수로 나눈 값입니다. 미배분 공동시공과 시공사 미확인도 분모에 포함합니다.</p>
     <p>지도 색은 시·군·구별 1위 시공사를 나타냅니다. 동네를 검색해 선택하면 순위만 해당 동네 기준으로 바뀝니다.</p>
-    <h3>서울 권역과 신도시의 범위</h3>
-    <p>서울 권역은 선택한 구의 합계입니다. 서로 겹치는 구도 수도권 합계에는 한 번만 들어갑니다. 한강라인은 마포·용산·성동·동작·광진·양천·영등포 7개 구입니다.</p>
-    <p>신도시 지도는 ${link('https://www.data.go.kr/data/15072165/fileData.do','국토교통부 택지정보 지구경계')}의 2026년 10월 고시 범위를 그리고, 해당 신도시 1위 업체의 색을 입혔습니다. 동탄은 1·2지구를 합쳤습니다. 단지 목록은 지번과 사업 자료를 대조해 정했고, 418곳 중 344곳은 주소와 가구 수가 일치하는 단지 좌표를, 74곳은 주소 대표점과 분리관리 자료 등을 경계와 대조했습니다. 같은 위치에 별도 관리되는 단지는 단지코드별 가구 수를 합산했습니다. 권역별 ‘범위 보기’에서 근거를 확인할 수 있습니다.</p>
+    <h3>수도권 권역과 신도시의 범위</h3>
+    <p>서울은 마용성 등 5개 묶음과 ${link('https://urban.seoul.go.kr/view/html/PMNU3040000001','서울시 생활권계획')}의 5대 권역을 보여줍니다. 한강라인은 마포·용산·성동·동작·광진·양천·영등포 7개 구입니다. 경기는 수용성과 ${link('https://www.reb.or.kr/reb/cm/cntnts/cntntsView.do?cntntsId=1033&amp;mi=10333&amp;statId=S234820263','한국부동산원')}의 7개 권역, 인천은 송도동·청라동·영종구를 기준으로 삼았습니다. 여러 권역에 속하는 단지는 수도권 합계에 한 번만 들어갑니다.</p>
+    <p>수도권 1기 5곳과 2기 10곳의 신도시는 ${link('https://www.data.go.kr/data/15072165/fileData.do','국토교통부 택지정보 지구경계')}의 2026년 10월 고시 범위를 사용했습니다. 956단지 중 725곳은 단지 좌표, 나머지 231곳은 주소·지번·분리관리 자료 등을 대조했습니다. 위례처럼 시군구를 넘는 신도시는 경계 안 단지를 함께 셌습니다. ‘범위 보기’에서 지역별 근거를 확인할 수 있습니다.</p>
+    <p>‘1위 비교’의 신도시 합계는 개별 지구의 가구 수를 건설사별로 모두 더한 순위입니다. 동탄1·2는 별도 지구로, 옥정과 회천은 양주 한 곳으로 셌습니다. 동탄 합산과 양주 세부 지구는 비교 합계에 중복해서 넣지 않았습니다.</p>
     <h3>시공사는 어떻게 확인했나요?</h3>
     <p>2026.12.16 공공기관 명의 아파트 333곳과 관련 단지 52곳의 시공사·시행사 원문을 검토했습니다. 공공기관 명의 333곳 중 네이버페이 부동산과 KB부동산에서 모두 후보를 찾은 곳은 260곳입니다. 가구 수나 주소가 달라 제외한 후보도 포함합니다. 단지명·브랜드·시행사명만으로 추정하지 않았습니다.</p>
     <p>공고문·공시·보도 등 추가 자료가 있으면 함께 검토했습니다. 동일 단지에서 두 포털의 건설사가 일치해 반영한 경우는 잠정 집계입니다. 두 포털은 같은 자료를 사용할 수 있으며, 공동시공사가 누락될 수 있습니다. 공공기관의 직접 시공 여부와 실제 업체를 가리지 못한 가구는 시공사 미확인으로 처리합니다.</p>

@@ -28,11 +28,16 @@ for (const r of input) {
     assert(base===r.units && Number.isSafeInteger(monthly) && monthly>=0 && base!==monthly,r.code)
     r.monthlyUnits=monthly
     const doc=unitReviews[r.code]
-    if(doc){
-      assert(doc.base===base && doc.units===monthly && doc.note && doc.links.length>=2,r.code)
-      assert(doc.links.every(([t,u])=>t && /^https?:\/\//.test(u)),r.code)
-      r.unitReview=doc
-    }
+    assert(doc?.base===base && [base,monthly].includes(doc.units) && doc.note && doc.links.length>=2,r.code)
+    assert(doc.links.every(([t,u])=>t && /^https?:\/\//.test(u)),r.code)
+    if(doc.kb){
+      assert(doc.monthly===monthly && doc.naver?.method,r.code)
+      for(const source of [doc.naver,doc.kb])
+        assert(source.units===null || (Number.isSafeInteger(source.units) && source.units>0),r.code)
+      assert(doc.kb.units===doc.units || doc.officialUnits===doc.units ||
+        (doc.kb.units===doc.naver.units && doc.units===monthly && doc.kb.units>doc.units),r.code)
+    }else assert(doc.units===monthly,r.code)
+    r.unitReview=doc
   }
   if(r.raw.startsWith('대책위원회장')) r.raw='대책위원회장 [개인명 비공개]'
   if(r.raw==='동원건설(248세대)/두산건설(248세대)'){
@@ -112,11 +117,12 @@ for(const [region,check] of Object.entries(unitChecks)){
 }
 assert.equal(used.size,Object.keys(byCode).length,'공동시공 추가 근거의 단지코드 확인 필요')
 assert(Object.keys(reviews).every(id=>seen.has(id)),'대조 목록에서 원자료에 없는 단지 발견')
+const effective=reviewedRows(input)
 const totals=coverage(input)
 console.table(totals)
 for (const recent of [false,true]) {
   for(const area of ['수도권',...provinces]){
-    const stats=summarize(input.filter(r=>inPeriod(r,recent) && (area==='수도권'||area===r.province)))
+    const stats=summarize(effective.filter(r=>inPeriod(r,recent) && (area==='수도권'||area===r.province)))
     const {units,ranked,joint,unknown}=stats
     assert(Math.abs(units-ranked.reduce((v,r)=>v+r.units,0)-unknown.units-joint.units)<1e-7)
     console.log(recent?'최근':'전체',area,units,ranked.slice(0,5).map(g=>g.name+' '+g.units).join(' / '))
@@ -124,4 +130,15 @@ for (const recent of [false,true]) {
 }
 writeFileSync('data/apartments.json',JSON.stringify(input))
 writeFileSync('data/coverage.json',JSON.stringify(totals,null,2)+'\n')
-writeFileSync('data/coverage-reviewed.json',JSON.stringify(coverage(reviewedRows(input)),null,2)+'\n')
+writeFileSync('data/coverage-reviewed.json',JSON.stringify(coverage(effective),null,2)+'\n')
+
+const columns=['코드','단지명','시도','시군구','주택유형','기본정보','관리비 표','네이버 단지번호','네이버 연계 가구 수','네이버 확인 경로','KB 가구 수','KB 단지명','KB 지번','KB 사용승인일','집계 가구 수','변동','판정','판정 근거','출처','지도']
+const crosscheck=effective.filter(r=>r.unitReview?.kb).map(r=>{
+  const {naver,kb,links,note}=r.unitReview
+  return [r.code,r.name,r.province,r.district,r.category,r.originalUnits,r.monthlyUnits,
+    naver.ids.join(' / '),naver.units??'미확인',naver.method,kb.units??'미확인',kb.name,kb.address,kb.date,
+    r.units,r.units-r.originalUnits,r.units===r.originalUnits?'유지':'보정',note,links.map(([,url])=>url).join(' | '),
+    'https://raspos.github.io/construction-wars/?apt='+r.code]
+})
+const quote=v=>'"'+String(v).replaceAll('"','""')+'"'
+writeFileSync('data/unit-comparison.csv','\uFEFF'+[columns,...crosscheck].map(row=>row.map(quote).join(',')).join('\r\n')+'\r\n')

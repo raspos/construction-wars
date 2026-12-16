@@ -33,10 +33,10 @@ function checkLeaders(actual,expected){
 
 test('시공사 원문·시행사·근거·검토 결과가 코드별 검토 목록과 일치한다',()=>{
   assert.deepEqual([targets.length,sum(targets),core.length,sum(core)],[385,387060,333,335163])
-  assert.deepEqual(['자료 확인','포털 일치','보류'].map(b=>core.filter(r=>r.audit.basis===b).length),[40,146,147])
+  assert.deepEqual(['자료 확인','포털 일치','보류'].map(b=>core.filter(r=>r.audit.basis===b).length),[41,147,145])
   assert.equal(core.filter(r=>r.audit.naver!=='동일 단지 미확인'&&r.audit.kb!=='동일 단지 미확인').length,260)
   const {joint,equal,unknown}=summarize(core)
-  assert.deepEqual([joint.units+equal.units,unknown.units],[66509,170670])
+  assert.deepEqual([joint.units+equal.units,unknown.units],[67060,169247])
   assert.equal(equal.units,sum(core.filter(r=>r.builder===JOINT&&r.equal&&!r.parts)))
   const green=byCode('A42586606')
   assert.deepEqual([green.units,green.unitReview.units,green.builder],[34,876,'제이알종합건설'])

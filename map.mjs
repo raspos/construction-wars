@@ -128,7 +128,7 @@ export function atlas(features,onSelect,towns=[]){
     el('scale').textContent=km<1?'500 m':km+' km';el('scale').style.width=km*scale+'px'
     el('plus').disabled=zoom>=20;el('minus').disabled=zoom<=1
   }
-  function update(data,scope,focus,leader){
+  function update(data,scope,focus,leaders){
     current=data;selected=scope.area;province=scope.province
     group=scope.areas
     outline=scope.group?.codes?outlines.filter(t=>t.key===scope.key):null
@@ -137,8 +137,9 @@ export function atlas(features,onSelect,towns=[]){
     overlay.replaceChildren()
     stripes.replaceChildren()
     svg.classList.toggle('town-view',!!outline)
+    const fill=outline?districtFill({code:'zone',fill:color(leaders[0]?.name)},leaders):null
     if(outline)for(const item of outline){
-      const shape=make('path',{d:item.path,'fill-rule':'evenodd',fill:color(leader),'aria-label':scope.label},overlay)
+      const shape=make('path',{d:item.path,'fill-rule':'evenodd',fill,'aria-label':scope.label},overlay)
       shape.addEventListener('click',()=>{if(!moved)el('leaders').click()})
       shape.addEventListener('pointermove',hide)
     }

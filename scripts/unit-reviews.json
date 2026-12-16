@@ -386,5 +386,2150 @@
     "https://zip.statnorth.kr/apt/%EC%9D%B8%EC%B2%9C/%EC%97%B0%EC%88%98%EA%B5%AC/%EC%86%A1%EB%8F%84%EB%8F%99-%EC%86%A1%EB%8F%84%EC%BD%94%EC%98%A4%EB%A1%B1%EB%8D%94%ED%94%84%EB%9D%BC%EC%9A%B03%EB%8B%A8%EC%A7%80-2b7d8f4c96b8"
    ]
   ]
+ },
+ "A14319012": {
+  "base": 1310,
+  "units": 1177,
+  "monthly": 1177,
+  "naver": {
+   "ids": [
+    "13457"
+   ],
+   "units": 1177,
+   "method": "단지번호 색인",
+   "name": "더샵스타시티(주상복합)",
+   "address": "서울시 광진구 자양동 227-7",
+   "date": "2007-01-22"
+  },
+  "kb": {
+   "units": 1177,
+   "name": "더샵스타시티",
+   "address": "서울특별시 광진구 자양동 227-7",
+   "date": "2007-01-22"
+  },
+  "officialUnits": 1177,
+  "note": "KB가 같은 지번·사용승인일의 아파트 1,177가구와 오피스텔 133실을 나눠 기재한다. 두 수의 합은 기본정보 1,310과 같고 아파트만 집계하면 서울시 4개 동 1,177가구와 일치한다.",
+  "links": [
+   [
+    "KB부동산 · 더샵스타시티",
+    "https://www.kbland.kr/se/c/14694"
+   ],
+   [
+    "서울시 공동주택 통합정보마당 · 자양더샵스타시티",
+    "https://openapt.seoul.go.kr/commonPortal/programLink.do?aptCode=A14319012&jspNm=%2FopenApt%2FdMenu%2FdangiInfo%2FdangiInfo.open"
+   ],
+   [
+    "KB부동산 · 더샵스타시티 오피스텔",
+    "https://www.kbland.kr/se/c/16424"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/1121500000_Seoul_Gwangjin.json"
+   ],
+   [
+    "네이버페이 단지 13457",
+    "https://fin.land.naver.com/complexes/13457?tab=complex-info"
+   ]
+  ]
+ },
+ "A13009206": {
+  "base": 454,
+  "units": 445,
+  "monthly": 445,
+  "naver": {
+   "ids": [
+    "22508"
+   ],
+   "units": 445,
+   "method": "단지번호 색인",
+   "name": "동일스위트리버",
+   "address": "서울시 동대문구 휘경동 366",
+   "date": "2007-05-18"
+  },
+  "kb": {
+   "units": 445,
+   "name": "동일스위트리버",
+   "address": "서울특별시 동대문구 휘경동 366",
+   "date": "2007-05-18"
+  },
+  "officialUnits": 445,
+  "note": "휘경동 366의 지번·사용승인일이 일치한다. KB와 서울시가 모두 9개 동 445가구로 기재해 K-apt 관리비 표와 같다.",
+  "links": [
+   [
+    "KB부동산 · 동일스위트리버",
+    "https://kbland.kr/se/c/14932"
+   ],
+   [
+    "서울시 공동주택 통합정보마당 · 휘경동일스위트리버",
+    "https://openapt.seoul.go.kr/commonPortal/programLink.do?aptCode=A13009206&jspNm=%2FopenApt%2FdMenu%2FdangiInfo%2FdangiInfo.open"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/1123000000_Seoul_Dongdaemun.json"
+   ],
+   [
+    "네이버페이 단지 22508",
+    "https://fin.land.naver.com/complexes/22508?tab=complex-info"
+   ]
+  ]
+ },
+ "A13276417": {
+  "base": 490,
+  "units": 489,
+  "monthly": 489,
+  "naver": {
+   "ids": [
+    "270"
+   ],
+   "units": 489,
+   "method": "단지번호 색인",
+   "name": "벽산1차",
+   "address": "서울시 도봉구 방학동 275",
+   "date": "1991-09-02"
+  },
+  "kb": {
+   "units": 489,
+   "name": "벽산(1차)",
+   "address": "서울특별시 도봉구 방학동 275",
+   "date": "1991-09-02"
+  },
+  "officialUnits": 489,
+  "note": "방학동 275의 지번·사용승인일이 일치한다. KB와 서울시가 모두 4개 동 489가구로 기재해 K-apt 관리비 표와 같다.",
+  "links": [
+   [
+    "KB부동산 · 벽산(1차)",
+    "https://kbland.kr/se/c/1132"
+   ],
+   [
+    "서울시 공동주택 통합정보마당 · 벽산1",
+    "https://openapt.seoul.go.kr/openApt/index.do?aptCode=A13276417"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/1132000000_Seoul_Dobong.json"
+   ],
+   [
+    "네이버페이 단지 270",
+    "https://fin.land.naver.com/complexes/270?tab=complex-info"
+   ]
+  ]
+ },
+ "A10026856": {
+  "base": 2,
+  "units": 104,
+  "monthly": 104,
+  "naver": {
+   "ids": [
+    "1121"
+   ],
+   "units": 104,
+   "method": "단지번호 색인",
+   "name": "신동아타워(주상복합)",
+   "address": "서울시 도봉구 방학동 736",
+   "date": "1997-08-25"
+  },
+  "kb": {
+   "units": 104,
+   "name": "신동아타워",
+   "address": "서울특별시 도봉구 방학동 736",
+   "date": "1997-08-25"
+  },
+  "note": "방학동 736, 1997년 8월 25일 사용승인인 KB의 1개 동 104가구가 관리비 표와 같다. 기본정보 2가구와 다르다.",
+  "links": [
+   [
+    "KB부동산 · 신동아타워",
+    "https://kbland.kr/se/c/1137"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/1132000000_Seoul_Dobong.json"
+   ],
+   [
+    "네이버페이 단지 1121",
+    "https://fin.land.naver.com/complexes/1121?tab=complex-info"
+   ]
+  ]
+ },
+ "A13924003": {
+  "base": 561,
+  "units": 561,
+  "monthly": 562,
+  "naver": {
+   "ids": [
+    "177"
+   ],
+   "units": 561,
+   "method": "단지번호 색인",
+   "name": "공릉한보에센시티",
+   "address": "서울시 노원구 공릉동 743",
+   "date": "2000-10-20"
+  },
+  "kb": {
+   "units": 561,
+   "name": "공릉동한보",
+   "address": "서울특별시 노원구 공릉동 743",
+   "date": "2000-10-20"
+  },
+  "officialUnits": 561,
+  "note": "공릉동 743의 지번·사용승인일이 일치한다. KB와 서울시가 모두 7개 동 561가구로 기재해 K-apt 기본정보와 같다.",
+  "links": [
+   [
+    "KB부동산 · 공릉동한보",
+    "https://www.kbland.kr/se/c/1084"
+   ],
+   [
+    "서울시 공동주택 통합정보마당 · 공릉한보아파트",
+    "https://openapt.seoul.go.kr/openApt/index.do?aptCode=A13924003"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/1135000000_Seoul_Nowon.json"
+   ],
+   [
+    "네이버페이 단지 177",
+    "https://fin.land.naver.com/complexes/177?tab=complex-info"
+   ]
+  ]
+ },
+ "A10023478": {
+  "base": 181,
+  "units": 164,
+  "monthly": 164,
+  "naver": {
+   "ids": [
+    "104682"
+   ],
+   "units": 164,
+   "method": "과거 단지번호 자료"
+  },
+  "kb": {
+   "units": 164,
+   "name": "한일휴니스빌(도)",
+   "address": "서울특별시 노원구 공릉동 683-14",
+   "date": "2013-09-24"
+  },
+  "officialUnits": 164,
+  "note": "KB가 주상복합으로 분류한 단지다. 공릉동 683-14의 지번·사용승인일이 일치한다. KB와 서울시가 모두 1개 동 164가구로 기재해 K-apt 관리비 표와 같다.",
+  "links": [
+   [
+    "KB부동산 · 한일휴니스빌(도)",
+    "https://kbland.kr/se/c/26314"
+   ],
+   [
+    "서울시 공동주택 통합정보마당 · 한일휴니스빌",
+    "https://openapt.seoul.go.kr/commonPortal/programLink.do?aptCode=A10023478&jspNm=%2FopenApt%2FdMenu%2FdangiInfo%2FdangiInfo.open"
+   ],
+   [
+    "단지번호별 과거 기록",
+    "https://github.com/Dormarble/House-Price-Predictor/blob/f5bbbbb53963260d274c78186fefcc652fe58a8e/source/modules/csv.zip"
+   ],
+   [
+    "네이버페이 단지 104682",
+    "https://fin.land.naver.com/complexes/104682?tab=complex-info"
+   ]
+  ]
+ },
+ "A10027851": {
+  "base": 952,
+  "units": 940,
+  "monthly": 940,
+  "naver": {
+   "ids": [
+    "110092"
+   ],
+   "units": 940,
+   "method": "단지번호 색인",
+   "name": "신촌푸르지오",
+   "address": "서울시 서대문구 북아현동 1011",
+   "date": "2015-10-23"
+  },
+  "kb": {
+   "units": 940,
+   "name": "신촌푸르지오",
+   "address": "서울특별시 서대문구 북아현동 1011",
+   "date": "2015-10-23"
+  },
+  "officialUnits": 940,
+  "note": "KB 지번은 북아현동 1011, K-apt는 174로 다르지만 북아현로1길 50과 사용승인일이 같다. KB 16개 동 940가구(임대 163가구 포함)가 서울시와 관리비 표에 일치한다.",
+  "links": [
+   [
+    "KB부동산 · 신촌푸르지오",
+    "https://kbland.kr/se/c/30737"
+   ],
+   [
+    "서울시 공동주택 통합정보마당 · 신촌푸르지오 아파트",
+    "https://openapt.seoul.go.kr/openApt/index.do?aptCode=A10027851"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/1141000000_Seoul_Seodaemun.json"
+   ],
+   [
+    "네이버페이 단지 110092",
+    "https://fin.land.naver.com/complexes/110092?tab=complex-info"
+   ]
+  ]
+ },
+ "A12009304": {
+  "base": 704,
+  "units": 554,
+  "monthly": 554,
+  "naver": {
+   "ids": [
+    "439"
+   ],
+   "units": 704,
+   "method": "단지번호 색인",
+   "name": "유원하나",
+   "address": "서울시 서대문구 홍제동 454",
+   "date": "1996-08-07"
+  },
+  "kb": {
+   "units": 704,
+   "name": "유원하나",
+   "address": "서울특별시 서대문구 홍제동 454",
+   "date": "1996-08-07"
+  },
+  "officialUnits": 554,
+  "note": "KB의 704가구는 임대 150가구를 포함한 6개 동 전체다. 서울시가 같은 주소의 유원하나 5개 동 554가구와 유원하나제2(A12009001) 1개 동 150가구를 구분한다. 이 코드에는 554가구만 반영한다.",
+  "links": [
+   [
+    "KB부동산 · 유원하나",
+    "https://www.kbland.kr/se/c/1439"
+   ],
+   [
+    "서울시 공동주택 통합정보마당 · 홍제유원하나",
+    "https://openapt.seoul.go.kr/commonPortal/programLink.do?aptCode=A12009304&jspNm=%2FopenApt%2FdMenu%2FdangiInfo%2FdangiInfo.open&tr_code=sweb"
+   ],
+   [
+    "서울시 · 홍제유원하나제2",
+    "https://openapt.seoul.go.kr/openApt/index.do?aptCode=A12009001"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/1141000000_Seoul_Seodaemun.json"
+   ],
+   [
+    "네이버페이 단지 439",
+    "https://fin.land.naver.com/complexes/439?tab=complex-info"
+   ]
+  ]
+ },
+ "A10024408": {
+  "base": 298,
+  "units": 306,
+  "monthly": 306,
+  "naver": {
+   "ids": [
+    "118741"
+   ],
+   "units": 472,
+   "method": "단지번호 색인",
+   "name": "공덕SK리더스뷰(주상복합)",
+   "address": "서울시 마포구 공덕동 479",
+   "date": "2021-11-18"
+  },
+  "kb": {
+   "units": 472,
+   "name": "공덕SK리더스뷰",
+   "address": "서울특별시 마포구 공덕동 479",
+   "date": "2021-11-18"
+  },
+  "officialUnits": 306,
+  "note": "KB는 임대 152가구를 포함한 5개 동 472가구를 한 단지로 기재한다. 서울시는 백범로31길 7의 1단지 3개 동 306가구와 백범로31길 8의 2단지(A10024626) 2개 동 166가구로 구분한다. 두 단지 합계가 KB와 같아 이 코드에는 306가구를 적용한다.",
+  "links": [
+   [
+    "KB부동산 · 공덕SK리더스뷰",
+    "https://kbland.kr/se/c/38720"
+   ],
+   [
+    "서울시 공동주택 통합정보마당 · 공덕SK리더스뷰 1단지",
+    "https://openapt.seoul.go.kr/openApt/index.do?aptCode=A10024408"
+   ],
+   [
+    "서울시 · 공덕SK리더스뷰 2단지",
+    "https://openapt.seoul.go.kr/openApt/index.do?aptCode=A10024626"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/1144000000_Seoul_Mapo.json"
+   ],
+   [
+    "네이버페이 단지 118741",
+    "https://fin.land.naver.com/complexes/118741?tab=complex-info"
+   ]
+  ]
+ },
+ "A10021018": {
+  "base": 136,
+  "units": 136,
+  "monthly": 2,
+  "naver": {
+   "ids": [
+    "1205"
+   ],
+   "units": 136,
+   "method": "단지번호 색인",
+   "name": "동방(주상복합)",
+   "address": "서울시 양천구 신월동 607-1",
+   "date": "1999-07-23"
+  },
+  "kb": {
+   "units": 136,
+   "name": "동방",
+   "address": "서울특별시 양천구 신월동 607-1",
+   "date": "1999-07-23"
+  },
+  "note": "신월동 607-1의 지번과 사용승인일이 일치한다. KB 1개 동 136가구는 기본정보와 같고 관리비 표의 2가구와 다르다.",
+  "links": [
+   [
+    "KB부동산 · 동방",
+    "https://kbland.kr/se/c/2147"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/1147000000_Seoul_Yangcheon.json"
+   ],
+   [
+    "네이버페이 단지 1205",
+    "https://fin.land.naver.com/complexes/1205?tab=complex-info"
+   ]
+  ]
+ },
+ "A15282405": {
+  "base": 342,
+  "units": 342,
+  "monthly": 330,
+  "naver": {
+   "ids": [
+    "1066"
+   ],
+   "units": 342,
+   "method": "단지번호 색인",
+   "name": "산업인",
+   "address": "서울시 구로구 고척동 57-9",
+   "date": "1976-07-09"
+  },
+  "kb": {
+   "units": 342,
+   "name": "산업인",
+   "address": "서울특별시 구로구 고척동 57-9",
+   "date": "1976-07-09"
+  },
+  "officialUnits": 342,
+  "note": "고척동 57-9의 지번·사용승인일이 일치한다. KB와 서울시가 모두 10개 동 342가구로 기재해 K-apt 기본정보와 같다.",
+  "links": [
+   [
+    "KB부동산 · 산업인",
+    "https://kbland.kr/se/c/824"
+   ],
+   [
+    "서울시 공동주택 통합정보마당 · 산업인",
+    "https://openapt.seoul.go.kr/openApt/index.do?aptCode=A15282405"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/1153000000_Seoul_Guro.json"
+   ],
+   [
+    "네이버페이 단지 1066",
+    "https://fin.land.naver.com/complexes/1066?tab=complex-info"
+   ]
+  ]
+ },
+ "A15210105": {
+  "base": 152,
+  "units": 252,
+  "monthly": 252,
+  "naver": {
+   "ids": [
+    "157"
+   ],
+   "units": 252,
+   "method": "단지번호 색인",
+   "name": "동부1차",
+   "address": "서울시 구로구 오류동 336",
+   "date": "1998-07-11"
+  },
+  "kb": {
+   "units": 252,
+   "name": "동부(1차)",
+   "address": "서울특별시 구로구 오류동 336",
+   "date": "1998-07-11"
+  },
+  "officialUnits": 252,
+  "note": "오류동 336의 지번·사용승인일이 일치한다. KB와 서울시가 모두 3개 동 252가구로 기재해 K-apt 관리비 표와 같다.",
+  "links": [
+   [
+    "KB부동산 · 동부(1차)",
+    "https://kbland.kr/se/c/865"
+   ],
+   [
+    "서울시 공동주택 통합정보마당 · 오류동부덕고개",
+    "https://openapt.seoul.go.kr/commonPortal/programLink.do?aptCode=A15210105&codParams=&jspNm=%2FopenApt%2FdMenu%2FdangiInfo%2FdangiInfo.open&tr_code=sweb"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/1153000000_Seoul_Guro.json"
+   ],
+   [
+    "네이버페이 단지 157",
+    "https://fin.land.naver.com/complexes/157?tab=complex-info"
+   ]
+  ]
+ },
+ "A15383702": {
+  "base": 768,
+  "units": 786,
+  "monthly": 786,
+  "naver": {
+   "ids": [
+    "3235"
+   ],
+   "units": 786,
+   "method": "단지번호 색인",
+   "name": "삼익",
+   "address": "서울시 금천구 시흥동 5-13",
+   "date": "1999-09-20"
+  },
+  "kb": {
+   "units": 786,
+   "name": "삼익",
+   "address": "서울특별시 금천구 시흥동 5-13",
+   "date": "1999-09-20"
+  },
+  "officialUnits": 786,
+  "note": "시흥동 5-13의 지번·사용승인일이 일치한다. KB와 서울시가 모두 13개 동 786가구로 기재해 K-apt 관리비 표와 같다.",
+  "links": [
+   [
+    "KB부동산 · 삼익",
+    "https://kbland.kr/se/c/927"
+   ],
+   [
+    "서울시 공동주택 통합정보마당 · 시흥삼익",
+    "https://openapt.seoul.go.kr/openApt/index.do?aptCode=A15383702"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/1154500000_Seoul_Geumcheon.json"
+   ],
+   [
+    "네이버페이 단지 3235",
+    "https://fin.land.naver.com/complexes/3235?tab=complex-info"
+   ]
+  ]
+ },
+ "A15005402": {
+  "base": 823,
+  "units": 826,
+  "monthly": 826,
+  "naver": {
+   "ids": [
+    "3793"
+   ],
+   "units": 1213,
+   "method": "단지번호 색인",
+   "name": "삼성래미안",
+   "address": "서울시 영등포구 신길동 4934",
+   "date": "2001-06-15"
+  },
+  "kb": {
+   "units": 1213,
+   "name": "삼성래미안",
+   "address": "서울특별시 영등포구 신길동 4934",
+   "date": "2001-06-15"
+  },
+  "officialUnits": 826,
+  "note": "KB는 신길동 4934 일대 13개 동 총 1,213가구 중 임대 387가구를 표시한다. 임대는 같은 날 사용승인된 신길삼성제2(A15005401)에 별도 등록돼 있다. 서울시의 신길삼성래미안 12개 동 826가구와 KB에서 임대를 뺀 수가 같다.",
+  "links": [
+   [
+    "KB부동산 · 삼성래미안",
+    "https://kbland.kr/se/c/2239"
+   ],
+   [
+    "서울시 공동주택 통합정보마당 · 신길삼성래미안",
+    "https://openapt.seoul.go.kr/openApt/index.do?aptCode=A15005402"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/1156000000_Seoul_Yeongdeungpo.json"
+   ],
+   [
+    "네이버페이 단지 3793",
+    "https://fin.land.naver.com/complexes/3793?tab=complex-info"
+   ]
+  ]
+ },
+ "A15679103": {
+  "base": 200,
+  "units": 206,
+  "monthly": 206,
+  "naver": {
+   "ids": [
+    "11286"
+   ],
+   "units": 206,
+   "method": "단지번호 색인",
+   "name": "우리유앤미",
+   "address": "서울시 동작구 흑석동 329",
+   "date": "2003-12-26"
+  },
+  "kb": {
+   "units": 206,
+   "name": "우리유앤미",
+   "address": "서울특별시 동작구 흑석동 329",
+   "date": "2003-12-26"
+  },
+  "officialUnits": 206,
+  "note": "흑석동 329의 지번·사용승인일이 일치한다. KB와 서울시가 모두 2개 동 206가구로 기재해 K-apt 관리비 표와 같다.",
+  "links": [
+   [
+    "KB부동산 · 우리유앤미",
+    "https://kbland.kr/se/c/13277"
+   ],
+   [
+    "서울시 공동주택 통합정보마당 · 우리유앤미",
+    "https://openapt.seoul.go.kr/openApt/index.do?aptCode=A15679103"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/1159000000_Seoul_Dongjak.json"
+   ],
+   [
+    "네이버페이 단지 11286",
+    "https://fin.land.naver.com/complexes/11286?tab=complex-info"
+   ]
+  ]
+ },
+ "A10026710": {
+  "base": 252,
+  "units": 208,
+  "monthly": 208,
+  "naver": {
+   "ids": [
+    "104829"
+   ],
+   "units": 208,
+   "method": "과거 단지번호 자료"
+  },
+  "kb": {
+   "units": 208,
+   "name": "프라비다2(도시형)",
+   "address": "서울특별시 관악구 봉천동 867-12",
+   "date": "2013-02-27"
+  },
+  "note": "KB는 같은 지번과 사용승인일의 주상복합 208가구와 오피스텔 42실을 구분한다. 주상복합 가구 수가 관리비 표와 일치한다. 두 수의 합도 기본정보 252보다 2 작아 나머지 차이의 원인은 확인되지 않았다.",
+  "links": [
+   [
+    "KB부동산 · 프라비다2(도시형)",
+    "https://kbland.kr/se/c/26449"
+   ],
+   [
+    "KB부동산 · 프라비다2 오피스텔",
+    "https://kbland.kr/se/c/26466"
+   ],
+   [
+    "단지번호별 과거 기록",
+    "https://github.com/Dormarble/House-Price-Predictor/blob/f5bbbbb53963260d274c78186fefcc652fe58a8e/source/modules/csv.zip"
+   ],
+   [
+    "네이버페이 단지 104829",
+    "https://fin.land.naver.com/complexes/104829?tab=complex-info"
+   ]
+  ]
+ },
+ "A10025927": {
+  "base": 353,
+  "units": 353,
+  "monthly": 357,
+  "naver": {
+   "ids": [
+    "115037"
+   ],
+   "units": 353,
+   "method": "단지번호 색인",
+   "name": "방배아트자이",
+   "address": "서울시 서초구 방배동 3278",
+   "date": "2018-10-29"
+  },
+  "kb": {
+   "units": 353,
+   "name": "방배아트자이",
+   "address": "서울특별시 서초구 방배동 3278",
+   "date": "2018-10-29"
+  },
+  "officialUnits": 353,
+  "note": "KB 총가구에는 임대 41가구가 포함된다. 방배동 3278의 지번·사용승인일이 일치한다. KB와 서울시가 모두 5개 동 353가구로 기재해 K-apt 기본정보와 같다.",
+  "links": [
+   [
+    "KB부동산 · 방배아트자이",
+    "https://kbland.kr/se/c/35419"
+   ],
+   [
+    "서울시 공동주택 통합정보마당 · 방배아트자이",
+    "https://openapt.seoul.go.kr/openApt/index.do?aptCode=A10025927"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/1165000000_Seoul_Seocho.json"
+   ],
+   [
+    "네이버페이 단지 115037",
+    "https://fin.land.naver.com/complexes/115037?tab=complex-info"
+   ]
+  ]
+ },
+ "A13707006": {
+  "base": 326,
+  "units": 293,
+  "monthly": 293,
+  "naver": {
+   "ids": [
+    "9059"
+   ],
+   "units": 293,
+   "method": "단지번호 색인",
+   "name": "서초리시온(주상복합)",
+   "address": "서울시 서초구 서초동 1671-5",
+   "date": "2003-04-22"
+  },
+  "kb": {
+   "units": 293,
+   "name": "서초리시온(대림)",
+   "address": "서울특별시 서초구 서초동 1671-5",
+   "date": "2003-04-22"
+  },
+  "officialUnits": 293,
+  "note": "KB가 주상복합으로 분류한 단지다. 서초동 1671-5의 지번·사용승인일이 일치한다. KB와 서울시가 모두 1개 동 293가구로 기재해 K-apt 관리비 표와 같다.",
+  "links": [
+   [
+    "KB부동산 · 서초리시온(대림)",
+    "https://kbland.kr/se/c/12019"
+   ],
+   [
+    "서울시 공동주택 통합정보마당 · 대림서초리시온",
+    "https://openapt.seoul.go.kr/commonPortal/programLink.do?aptCode=A13707006&codParams=&jspNm=%2FopenApt%2FdMenu%2FdangiInfo%2FdangiInfo.open&tr_code=m_sweb"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/1165000000_Seoul_Seocho.json"
+   ],
+   [
+    "네이버페이 단지 9059",
+    "https://fin.land.naver.com/complexes/9059?tab=complex-info"
+   ]
+  ]
+ },
+ "A10022623": {
+  "base": 261,
+  "units": 112,
+  "monthly": 112,
+  "naver": {
+   "ids": [
+    "17384"
+   ],
+   "units": 112,
+   "method": "단지번호 색인",
+   "name": "서초대우디오빌프라임(주상복합)",
+   "address": "서울시 서초구 서초동 1337-22",
+   "date": "2005-10-21"
+  },
+  "kb": {
+   "units": 112,
+   "name": "대우디오빌프라임",
+   "address": "서울특별시 서초구 서초동 1337-22",
+   "date": "2005-10-21"
+  },
+  "note": "KB는 서초동 1337-22의 주상복합 112가구와 오피스텔 100실을 별도 기재한다. 주상복합 수가 관리비 표와 일치하며 기본정보 261의 나머지 차이는 확인되지 않았다.",
+  "links": [
+   [
+    "KB부동산 · 대우디오빌프라임",
+    "https://kbland.kr/se/c/13825"
+   ],
+   [
+    "KB부동산 · 대우디오빌프라임 오피스텔",
+    "https://kbland.kr/se/c/17419"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/1165000000_Seoul_Seocho.json"
+   ],
+   [
+    "네이버페이 단지 17384",
+    "https://fin.land.naver.com/complexes/17384?tab=complex-info"
+   ]
+  ]
+ },
+ "A10021563": {
+  "base": 9,
+  "units": 114,
+  "monthly": 114,
+  "naver": {
+   "ids": [
+    "112472"
+   ],
+   "units": 114,
+   "method": "단지번호 색인",
+   "name": "청담린든그로브",
+   "address": "서울시 강남구 청담동 67-1",
+   "date": "2017-08-29"
+  },
+  "kb": {
+   "units": 114,
+   "name": "청담린든그로브",
+   "address": "서울특별시 강남구 청담동 67-1",
+   "date": "2017-08-29"
+  },
+  "note": "청담동 67-1의 지번과 사용승인일이 일치한다. KB 5개 동 114가구는 관리비 표와 같고 기본정보 9가구와 다르다.",
+  "links": [
+   [
+    "KB부동산 · 청담린든그로브",
+    "https://kbland.kr/se/c/31711"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/1168000000_Seoul_Gangnam.json"
+   ],
+   [
+    "네이버페이 단지 112472",
+    "https://fin.land.naver.com/complexes/112472?tab=complex-info"
+   ]
+  ]
+ },
+ "A13528005": {
+  "base": 408,
+  "units": 372,
+  "monthly": 372,
+  "naver": {
+   "ids": [
+    "9579"
+   ],
+   "units": 371,
+   "method": "단지번호 색인",
+   "name": "테헤란로대우아이빌(주상복합)",
+   "address": "서울시 강남구 대치동 891-6",
+   "date": "2004-04-29"
+  },
+  "kb": {
+   "units": 371,
+   "name": "테헤란로대우아이빌(주상복합)",
+   "address": "서울특별시 강남구 대치동 891-6",
+   "date": "2004-04-29"
+  },
+  "officialUnits": 372,
+  "note": "KB는 주상복합 371가구와 오피스텔 20실을 따로 기재한다. 서울시와 관리비 표는 372가구로 KB 주상복합과 1가구 차이가 있다. 기본정보 408은 세 자료와 다르다. 주거 가구 수는 건축물대장 기반 자료, 서울시 및 관리비 표가 일치하는 372가구를 적용했다.",
+  "links": [
+   [
+    "KB부동산 · 테헤란로대우아이빌(주상복합)",
+    "https://kbland.kr/se/c/12523"
+   ],
+   [
+    "서울시 공동주택 통합정보마당 · 테헤란로대우아이빌",
+    "https://openapt.seoul.go.kr/commonPortal/programLink.do?aptCode=A13528005&codParams=&jspNm=%2FopenApt%2FdMenu%2FdangiInfo%2FdangiInfo.open&tr_code=sweb"
+   ],
+   [
+    "KB부동산 · 테헤란로대우아이빌 오피스텔",
+    "https://kbland.kr/se/c/16311"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/1168000000_Seoul_Gangnam.json"
+   ],
+   [
+    "네이버페이 단지 9579",
+    "https://fin.land.naver.com/complexes/9579?tab=complex-info"
+   ],
+   [
+    "건축물대장 대조표",
+    "https://land.wardenstone.com/%EB%8B%A8%EC%A7%80/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C/%EA%B0%95%EB%82%A8%EA%B5%AC/55e8ed8d9c6af170b3d9"
+   ]
+  ]
+ },
+ "A10028172": {
+  "base": 711,
+  "units": 716,
+  "monthly": 716,
+  "naver": {
+   "ids": [
+    "113680"
+   ],
+   "units": 716,
+   "method": "단지번호 색인",
+   "name": "강남자곡아이파크",
+   "address": "서울시 강남구 자곡동 602",
+   "date": "2014-10-02"
+  },
+  "kb": {
+   "units": 716,
+   "name": "강남자곡아이파크",
+   "address": "서울특별시 강남구 자곡동 602",
+   "date": "2014-10-02"
+  },
+  "officialUnits": 716,
+  "note": "KB 총가구에는 임대 28가구가 포함된다. 자곡동 602의 지번·사용승인일이 일치한다. KB와 서울시가 모두 10개 동 716가구로 기재해 K-apt 관리비 표와 같다.",
+  "links": [
+   [
+    "KB부동산 · 강남자곡아이파크",
+    "https://www.kbland.kr/se/c/31944"
+   ],
+   [
+    "서울시 공동주택 통합정보마당 · 강남자곡아이파크",
+    "https://openapt.seoul.go.kr/openApt/index.do?aptCode=A10028172"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/1168000000_Seoul_Gangnam.json"
+   ],
+   [
+    "네이버페이 단지 113680",
+    "https://fin.land.naver.com/complexes/113680?tab=complex-info"
+   ]
+  ]
+ },
+ "A13879102": {
+  "base": 3960,
+  "units": 3930,
+  "monthly": 3930,
+  "naver": {
+   "ids": [
+    "639"
+   ],
+   "units": 3930,
+   "method": "기존 네이버페이 대조 기록",
+   "name": "잠실주공5단지",
+   "address": "서울시 송파구 잠실동 27",
+   "date": "1978-04-15"
+  },
+  "kb": {
+   "units": 3930,
+   "name": "잠실주공(5단지)",
+   "address": "서울특별시 송파구 잠실동 27",
+   "date": "1978-04-15"
+  },
+  "officialUnits": 3930,
+  "note": "잠실동 27의 지번·사용승인일이 일치한다. KB와 서울시가 모두 30개 동 3,930가구로 기재해 K-apt 관리비 표와 같다.",
+  "links": [
+   [
+    "KB부동산 · 잠실주공(5단지)",
+    "https://www.kbland.kr/se/c/2000"
+   ],
+   [
+    "서울시 공동주택 통합정보마당 · 잠실5단지아파트",
+    "https://openapt.seoul.go.kr/openApt/index.do?aptCode=A13879102"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/1171000000_Seoul_Songpa.json"
+   ],
+   [
+    "네이버페이 단지 639",
+    "https://fin.land.naver.com/complexes/639?tab=complex-info"
+   ]
+  ]
+ },
+ "A10021157": {
+  "base": 120,
+  "units": 120,
+  "monthly": 1,
+  "naver": {
+   "ids": [
+    "3562"
+   ],
+   "units": 120,
+   "method": "단지번호 색인",
+   "name": "현대",
+   "address": "서울시 송파구 삼전동 39",
+   "date": "1989-11-22"
+  },
+  "kb": {
+   "units": 120,
+   "name": "현대",
+   "address": "서울특별시 송파구 삼전동 39",
+   "date": "1989-11-22"
+  },
+  "note": "삼전동 39, 백제고분로22길 39의 사용승인일이 같다. KB 1개 동 120가구가 기본정보와 같다. 관리비 표의 1은 KB 동수와 같지만 오류 원인은 미확인이다.",
+  "links": [
+   [
+    "KB부동산 · 현대",
+    "https://kbland.kr/se/c/1983"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/1171000000_Seoul_Songpa.json"
+   ],
+   [
+    "네이버페이 단지 3562",
+    "https://fin.land.naver.com/complexes/3562?tab=complex-info"
+   ]
+  ]
+ },
+ "A13402304": {
+  "base": 263,
+  "units": 264,
+  "monthly": 264,
+  "naver": {
+   "ids": [
+    "1004"
+   ],
+   "units": 649,
+   "method": "단지번호 색인",
+   "name": "천호태영",
+   "address": "서울시 강동구 천호동 566",
+   "date": "1999-11-20"
+  },
+  "kb": {
+   "units": 649,
+   "name": "천호태영",
+   "address": "서울특별시 강동구 천호동 566",
+   "date": "1999-11-20"
+  },
+  "officialUnits": 0,
+  "note": "KB의 천호동 566 총 649가구 중 임대는 264가구다. 서울시 일반 단지(A13402002)는 385가구, 임대 단지 표제는 0가구로 표시된다. KB 임대 수와 관리비 표가 일치한다. KB 사용승인일은 서울시 및 K-apt보다 하루 이르다.",
+  "links": [
+   [
+    "KB부동산 · 천호태영",
+    "https://kbland.kr/se/c/238"
+   ],
+   [
+    "서울시 공동주택 통합정보마당 · 천호태영임대",
+    "https://openapt.seoul.go.kr/commonPortal/programLink.do?aptCode=A13402304&codParams=&jspNm=%2FopenApt%2FdMenu%2FdangiInfo%2FdangiInfo.open&tr_code=sweb"
+   ],
+   [
+    "서울시 · 천호태영 일반 단지",
+    "https://openapt.seoul.go.kr/openApt/index.do?aptCode=A13402002"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/1174000000_Seoul_Gangdong.json"
+   ],
+   [
+    "네이버페이 단지 1004",
+    "https://fin.land.naver.com/complexes/1004?tab=complex-info"
+   ]
+  ]
+ },
+ "A40170601": {
+  "base": 432,
+  "units": 432,
+  "monthly": 433,
+  "naver": {
+   "ids": [
+    "9568"
+   ],
+   "units": 432,
+   "method": "단지번호 색인",
+   "name": "삼두2차",
+   "address": "인천시 제물포구 송현동 66-24",
+   "date": "1987-10-17"
+  },
+  "kb": {
+   "units": 432,
+   "name": "삼두(2차)",
+   "address": "인천광역시 제물포구 송현동 66-24",
+   "date": "1987-10-17"
+  },
+  "note": "KB의 송현동 66-24 삼두2차는 3개 동 432가구로 기본정보와 일치한다. 66-51 삼두1차와 별도 단지이며 관리비 표의 433가구와 1가구 차이의 원인은 확인되지 않았다.",
+  "links": [
+   [
+    "KB부동산 · 삼두(2차)",
+    "https://kbland.kr/se/c/7327"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/2812500000_Incheon_Jemulpo.json"
+   ],
+   [
+    "네이버페이 단지 9568",
+    "https://fin.land.naver.com/complexes/9568?tab=complex-info"
+   ]
+  ]
+ },
+ "A10025745": {
+  "base": 830,
+  "units": 830,
+  "monthly": 869,
+  "naver": {
+   "ids": [
+    "115791"
+   ],
+   "units": 830,
+   "method": "단지번호 색인",
+   "name": "송도아메리칸타운아이파크(주상복합)",
+   "address": "인천시 연수구 송도동 155",
+   "date": "2018-10-26"
+  },
+  "kb": {
+   "units": 830,
+   "name": "송도아메리칸타운IPARK",
+   "address": "인천광역시 연수구 송도동 155",
+   "date": "2018-10-26"
+  },
+  "officialUnits": 830,
+  "note": "KB가 구분한 아파트 3개 동 830가구와 인천경제자유구역청의 아파트 830가구가 기본정보와 일치한다. 같은 지번 오피스텔 125실은 별도이며 관리비 표의 869가구와 차이 원인은 확인되지 않았다.",
+  "links": [
+   [
+    "KB부동산 · 송도아메리칸타운IPARK",
+    "https://kbland.kr/se/c/36018"
+   ],
+   [
+    "KB부동산 · 같은 주소 오피스텔",
+    "https://kbland.kr/se/c/39688"
+   ],
+   [
+    "인천경제자유구역청 · 아파트 분양 가구 수",
+    "https://www.ifez.go.kr/main/pst/view.do?pst_id=noti03&pst_sn=266511"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/2818500000_Incheon_Yeonsu.json"
+   ],
+   [
+    "네이버페이 단지 115791",
+    "https://fin.land.naver.com/complexes/115791?tab=complex-info"
+   ]
+  ]
+ },
+ "A10021815": {
+  "base": 143,
+  "units": 124,
+  "monthly": 124,
+  "naver": {
+   "ids": [
+    "109167"
+   ],
+   "units": null,
+   "method": "단지번호만 확인"
+  },
+  "kb": {
+   "units": 124,
+   "name": "동암비버리씨티(도시형)",
+   "address": "인천광역시 부평구 십정동 406-3",
+   "date": "2014-09-19"
+  },
+  "note": "KB의 십정동 406-3 동암비버리씨티(도시형)는 1개 동 124가구로 관리비 표와 일치한다. 십정동 406-3, 사용승인일 2014-09-19의 국토교통부 건축HUB 건축물대장 재게시 자료(2026.10.14 기준)를 확인했다. 주택 124가구는 K-apt 관리비 표와 일치한다. 네이버페이의 현재 세대수는 확인하지 못했다.",
+  "links": [
+   [
+    "KB부동산 · 동암비버리씨티(도시형)",
+    "https://kbland.kr/se/c/29931"
+   ],
+   [
+    "네이버페이 단지 109167",
+    "https://fin.land.naver.com/complexes/109167?tab=complex-info"
+   ],
+   [
+    "스탯노스 · 동암비버리씨티 건축물대장",
+    "https://zip.statnorth.kr/apt/%EC%9D%B8%EC%B2%9C/%EB%B6%80%ED%8F%89%EA%B5%AC/%EC%8B%AD%EC%A0%95%EB%8F%99-%EB%8F%99%EC%95%94%EB%B9%84%EB%B2%84%EB%A6%AC%EC%94%A8%ED%8B%B0-b0f3477928df"
+   ]
+  ]
+ },
+ "A40378202": {
+  "base": 692,
+  "units": 690,
+  "monthly": 690,
+  "naver": {
+   "ids": [
+    "2335"
+   ],
+   "units": 690,
+   "method": "단지번호 색인",
+   "name": "경남2차",
+   "address": "인천시 부평구 산곡동 274",
+   "date": "1991-07-12"
+  },
+  "kb": {
+   "units": 690,
+   "name": "경남(2차)",
+   "address": "인천광역시 부평구 산곡동 274",
+   "date": "1991-07-12"
+  },
+  "note": "KB의 산곡동 274 경남2차는 8개 동 690가구로 관리비 표와 일치한다.",
+  "links": [
+   [
+    "KB부동산 · 경남(2차)",
+    "https://www.kbland.kr/se/c/7358"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/2823700000_Incheon_Bupyeong.json"
+   ],
+   [
+    "네이버페이 단지 2335",
+    "https://fin.land.naver.com/complexes/2335?tab=complex-info"
+   ]
+  ]
+ },
+ "A10022596": {
+  "base": 183,
+  "units": 183,
+  "monthly": 181,
+  "naver": {
+   "ids": [
+    "14765"
+   ],
+   "units": 183,
+   "method": "단지번호 색인",
+   "name": "웅비",
+   "address": "경기도 수원시 권선구 입북동 150-1",
+   "date": "1985-12-19"
+  },
+  "kb": {
+   "units": 183,
+   "name": "입북동 웅비",
+   "address": "경기도 수원시 권선구 입북동 150-1",
+   "date": "1985-12-19"
+  },
+  "note": "입북동 150-1, 사용승인일이 일치한다. KB 183가구는 기본정보와 같다. 관리비 표의 2가구 차이는 원인이 확인되지 않았다.",
+  "links": [
+   [
+    "KB부동산 · 입북동 웅비",
+    "https://kbland.kr/se/c/3662"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/4111300000_Gyeonggi_Suwon_Gwonseon.json"
+   ],
+   [
+    "네이버페이 단지 14765",
+    "https://fin.land.naver.com/complexes/14765?tab=complex-info"
+   ]
+  ]
+ },
+ "A10021790": {
+  "base": 245,
+  "units": 130,
+  "monthly": 130,
+  "naver": {
+   "ids": [
+    "138705"
+   ],
+   "units": 130,
+   "method": "단지번호 색인",
+   "name": "판교밸리자이2단지(주상복합)",
+   "address": "경기도 성남시 수정구 고등동 585",
+   "date": "2023-02-27"
+  },
+  "kb": {
+   "units": 130,
+   "name": "고등동 판교밸리자이2단지",
+   "address": "경기도 성남시 수정구 고등동 585",
+   "date": "2023-02-27"
+  },
+  "note": "같은 지번과 사용승인일로 KB가 아파트 130가구와 오피스텔 112실을 따로 등재한다. 아파트만 집계한다. 두 수의 합도 기본정보 245와 달라 나머지 3호의 용도는 단정하지 않았다.",
+  "links": [
+   [
+    "KB부동산 · 고등동 판교밸리자이2단지",
+    "https://kbland.kr/se/c/342639"
+   ],
+   [
+    "KB부동산 · 같은 주소 오피스텔 112실",
+    "https://kbland.kr/se/c/342642"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/4113100000_Gyeonggi_Seongnam_Sujeong.json"
+   ],
+   [
+    "네이버페이 단지 138705",
+    "https://fin.land.naver.com/complexes/138705?tab=complex-info"
+   ]
+  ]
+ },
+ "A46384716": {
+  "base": 653,
+  "units": 566,
+  "monthly": 566,
+  "naver": {
+   "ids": [
+    "12914"
+   ],
+   "units": 566,
+   "method": "단지번호 색인",
+   "name": "로얄팰리스(주상복합)",
+   "address": "경기도 성남시 분당구 정자동 28-1",
+   "date": "2003-02-07"
+  },
+  "kb": {
+   "units": 566,
+   "name": "정자동 로얄팰리스",
+   "address": "경기도 성남시 분당구 정자동 28-1",
+   "date": "2003-02-07"
+  },
+  "note": "같은 지번과 사용승인일의 주거 566가구와 오피스텔 58실이 따로 등재돼 있다. 관리비 표는 주거 566가구와 같다. 기본정보와의 차이 전부가 오피스텔인지는 확인되지 않았다.",
+  "links": [
+   [
+    "KB부동산 · 정자동 로얄팰리스",
+    "https://kbland.kr/se/c/3425"
+   ],
+   [
+    "KB부동산 · 같은 주소 오피스텔 58실",
+    "https://kbland.kr/se/c/16971"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/4113500000_Gyeonggi_Seongnam_Bundang.json"
+   ],
+   [
+    "네이버페이 단지 12914",
+    "https://fin.land.naver.com/complexes/12914?tab=complex-info"
+   ]
+  ]
+ },
+ "A10027088": {
+  "base": 1460,
+  "units": 1460,
+  "monthly": 1494,
+  "naver": {
+   "ids": [],
+   "units": null,
+   "method": "단지 미확인"
+  },
+  "kb": {
+   "units": null,
+   "name": "",
+   "address": "",
+   "date": ""
+  },
+  "officialUnits": 1460,
+  "note": "주택관리공단의 1,460가구는 LH 공고에 나오는 기존 1,240가구와 주거복지동 220가구를 합한 수와 일치한다. 관리비 표 1,494가구와의 차이 34호는 주택임을 확인하지 못했다.",
+  "links": [
+   [
+    "주택관리공단 · 분당목련1 관리소",
+    "https://www.kohom.or.kr/moffice/0215001/MM001001.do?menuCode=MM001"
+   ],
+   [
+    "마이홈 · 성남시 영구임대주택 공고",
+    "https://www.myhome.go.kr/hws/com/fms/cvplFileDownload.do?atchFileId=16d8a08362373&fileSn=1#page=1"
+   ],
+   [
+    "K-apt · 야탑분당목련1 관리비 공개",
+    "https://www.k-apt.go.kr/cmmn/introMmentPop.do?bjdCode=41135107&searchOccuDate=201802&upYn=Y"
+   ],
+   [
+    "LH · 1,240가구",
+    "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=09&ccrCnntSysDsCd=03&mi=1026&panId=2015122300001744&srchUppAisTpCd=06&uppAisTpCd=06"
+   ],
+   [
+    "LH · 220가구",
+    "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=09&ccrCnntSysDsCd=03&mi=1026&panId=2015122300000694&srchUppAisTpCd=06&uppAisTpCd=06"
+   ]
+  ]
+ },
+ "A10024129": {
+  "base": 196,
+  "units": 170,
+  "monthly": 170,
+  "naver": {
+   "ids": [
+    "143059"
+   ],
+   "units": 170,
+   "method": "단지번호 색인",
+   "name": "이안더메트로(주상복합)",
+   "address": "경기도 의정부시 의정부동 208-2",
+   "date": "2021-06-25"
+  },
+  "kb": {
+   "units": 170,
+   "name": "의정부동 이안더메트로",
+   "address": "경기도 의정부시 의정부동 208-2",
+   "date": "2021-06-25"
+  },
+  "note": "같은 지번과 사용승인일의 아파트 170가구, 오피스텔 20실이 별도 등록됐다. 기본정보 196과의 나머지 차이 6호는 용도 미확인이다.",
+  "links": [
+   [
+    "KB부동산 · 의정부동 이안더메트로",
+    "https://kbland.kr/se/c/424665"
+   ],
+   [
+    "KB부동산 · 같은 주소 오피스텔 20실",
+    "https://kbland.kr/se/c/428443"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/4115000000_Gyeonggi_Uijeongbu.json"
+   ],
+   [
+    "네이버페이 단지 143059",
+    "https://fin.land.naver.com/complexes/143059?tab=complex-info"
+   ]
+  ]
+ },
+ "A10025436": {
+  "base": 230,
+  "units": 201,
+  "monthly": 201,
+  "naver": {
+   "ids": [
+    "121801",
+    "121802"
+   ],
+   "units": null,
+   "method": "단지번호만 확인"
+  },
+  "kb": {
+   "units": 201,
+   "name": "용현동 베르우스M·베르우스M(도)",
+   "address": "경기도 의정부시 용현동 10-6",
+   "date": "2019-04-16"
+  },
+  "note": "용현동 10-6, 2019년 4월 16일 사용승인인 두 주상복합 기록이 18가구와 183가구로 합계 201가구다. 같은 주소의 오피스텔 17실은 제외했다. 기본정보 230과의 나머지 차이 12호는 용도 미확인이다. 용현동 10-6, 사용승인일 2019-04-16의 국토교통부 건축HUB 건축물대장 재게시 자료(2026.10.11 기준)를 확인했다. 주택 201가구는 K-apt 관리비 표와 일치한다. 네이버페이의 현재 세대수는 확인하지 못했다.",
+  "links": [
+   [
+    "KB부동산 · 용현동 베르우스M 18가구",
+    "https://kbland.kr/se/c/42028"
+   ],
+   [
+    "KB부동산 · 용현동 베르우스M(도) 183가구",
+    "https://kbland.kr/se/c/42029"
+   ],
+   [
+    "KB부동산 · 같은 주소 오피스텔 17실",
+    "https://kbland.kr/se/c/42030"
+   ],
+   [
+    "네이버페이 단지 121801",
+    "https://fin.land.naver.com/complexes/121801?tab=complex-info"
+   ],
+   [
+    "네이버페이 단지 121802",
+    "https://fin.land.naver.com/complexes/121802?tab=complex-info"
+   ],
+   [
+    "스탯노스 · 베르우스M 건축물대장",
+    "https://zip.statnorth.kr/apt/%EA%B2%BD%EA%B8%B0/%EC%9D%98%EC%A0%95%EB%B6%80%EC%8B%9C/%EC%9A%A9%ED%98%84%EB%8F%99-%EB%B2%A0%EB%A5%B4%EC%9A%B0%EC%8A%A4M-72f0059e1908"
+   ]
+  ]
+ },
+ "A10022436": {
+  "base": 118,
+  "units": 118,
+  "monthly": 119,
+  "naver": {
+   "ids": [
+    "128612"
+   ],
+   "units": 118,
+   "method": "단지번호 색인",
+   "name": "소새울역신일해피트리",
+   "address": "경기도 부천시 소사구 소사본동 427",
+   "date": "2021-11-19"
+  },
+  "kb": {
+   "units": 118,
+   "name": "소사본동 소새울역신일해피트리",
+   "address": "경기도 부천시 소사구 소사본동 427",
+   "date": "2021-11-19"
+  },
+  "note": "소사본동 427 및 사용승인일이 일치한다. KB 118가구가 기본정보와 같다. 관리비 표의 추가 1가구는 확인되지 않았다.",
+  "links": [
+   [
+    "KB부동산 · 소사본동 소새울역신일해피트리",
+    "https://kbland.kr/se/c/48083"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/4119400000_Gyeonggi_Bucheon_Sosa.json"
+   ],
+   [
+    "네이버페이 단지 128612",
+    "https://fin.land.naver.com/complexes/128612?tab=complex-info"
+   ]
+  ]
+ },
+ "A10021406": {
+  "base": 149,
+  "units": 149,
+  "monthly": 1,
+  "naver": {
+   "ids": [
+    "8632"
+   ],
+   "units": 149,
+   "method": "단지번호 색인",
+   "name": "현대(산15)",
+   "address": "경기도 부천시 소사구 괴안동 산15",
+   "date": "1988-06-27"
+  },
+  "kb": {
+   "units": 149,
+   "name": "괴안동 현대(허니문)",
+   "address": "경기도 부천시 소사구 괴안동 산15",
+   "date": "1988-06-27"
+  },
+  "note": "KB 현대(허니문)는 괴안동 산15, 안곡로30번길 27로 표기해 K-apt의 괴안동 15, 안곡로30번길 29와 차이가 있다. 단지명과 사용승인일, 149가구가 기본정보와 일치한다.",
+  "links": [
+   [
+    "KB부동산 · 괴안동 현대(허니문)",
+    "https://kbland.kr/se/c/3370"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/4119400000_Gyeonggi_Bucheon_Sosa.json"
+   ],
+   [
+    "네이버페이 단지 8632",
+    "https://fin.land.naver.com/complexes/8632?tab=complex-info"
+   ]
+  ]
+ },
+ "A10022251": {
+  "base": 116,
+  "units": 110,
+  "monthly": 110,
+  "naver": {
+   "ids": [
+    "155185"
+   ],
+   "units": 110,
+   "method": "단지번호 색인",
+   "name": "더원루미에르",
+   "address": "경기도 부천시 오정구 원종동 476",
+   "date": "2023-01-01"
+  },
+  "kb": {
+   "units": 110,
+   "name": "원종동 더원루미에르",
+   "address": "경기도 부천시 오정구 원종동 476",
+   "date": "2023-01-01"
+  },
+  "note": "KB의 원종동 476, 성오로 74, 시공사가 기본정보와 일치하며 110가구는 관리비 표와 같다. KB 사용승인일 2023년 1월 1일은 K-apt의 2022년 11월 14일과 다르다. 차이 6호의 용도는 미확인이다.",
+  "links": [
+   [
+    "KB부동산 · 원종동 더원루미에르",
+    "https://kbland.kr/se/c/730330"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/4119600000_Gyeonggi_Bucheon_Ojeong.json"
+   ],
+   [
+    "네이버페이 단지 155185",
+    "https://fin.land.naver.com/complexes/155185?tab=complex-info"
+   ]
+  ]
+ },
+ "A10026698": {
+  "base": 202,
+  "units": 180,
+  "monthly": 180,
+  "naver": {
+   "ids": [
+    "114000"
+   ],
+   "units": null,
+   "method": "단지번호만 확인"
+  },
+  "kb": {
+   "units": 180,
+   "name": "서정동 서정트인자리애2차(도)",
+   "address": "경기도 평택시 서정동 304-1",
+   "date": "2017-09-28"
+  },
+  "note": "서정동 304-1, 사용승인일이 같은 KB 주거 180가구 및 오피스텔 22실의 합이 기본정보 202와 일치한다. 오피스텔을 제외한 180가구가 관리비 표와 같다. 서정동 304-1, 사용승인일 2017-09-28의 국토교통부 건축HUB 건축물대장 재게시 자료(2026.10.10 기준)를 확인했다. 주택 180가구는 K-apt 관리비 표와 일치한다. 네이버페이의 현재 세대수는 확인하지 못했다.",
+  "links": [
+   [
+    "KB부동산 · 서정동 서정트인자리애2차(도)",
+    "https://kbland.kr/se/c/34488"
+   ],
+   [
+    "KB부동산 · 같은 주소 오피스텔 22실",
+    "https://kbland.kr/se/c/34489"
+   ],
+   [
+    "네이버페이 단지 114000",
+    "https://fin.land.naver.com/complexes/114000?tab=complex-info"
+   ],
+   [
+    "스탯노스 · 서정트인자리애2차 건축물대장",
+    "https://zip.statnorth.kr/apt/%EA%B2%BD%EA%B8%B0/%ED%8F%89%ED%83%9D%EC%8B%9C/%EC%84%9C%EC%A0%95%EB%8F%99-%EC%84%9C%EC%A0%95%ED%8A%B8%EC%9D%B8%EC%9E%90%EB%A6%AC%EC%95%A02%EC%B0%A8-5edb7c10baf6"
+   ]
+  ]
+ },
+ "A45170203": {
+  "base": 367,
+  "units": 364,
+  "monthly": 364,
+  "naver": {
+   "ids": [
+    "13070"
+   ],
+   "units": 364,
+   "method": "단지번호 색인",
+   "name": "송화마을현대홈타운",
+   "address": "경기도 평택시 팽성읍 송화리 785-1",
+   "date": "2005-01-13"
+  },
+  "kb": {
+   "units": 364,
+   "name": "팽성읍 송화마을현대홈타운",
+   "address": "경기도 평택시 팽성읍 송화리 785-1",
+   "date": "2005-01-13"
+  },
+  "note": "송화리 785-1, 사용승인일이 일치한다. KB 364가구가 관리비 표와 같다. 기본정보와 다른 3가구의 용도는 확인되지 않았다.",
+  "links": [
+   [
+    "KB부동산 · 팽성읍 송화마을현대홈타운",
+    "https://kbland.kr/se/c/13266"
+   ],
+   [
+    "K-apt · 2026년 10월 관리비 공개",
+    "https://www.k-apt.go.kr/cmmn/introMmentPop.do?bjdCode=41&searchOccuDate=202610&upYn=Y"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/4122000000_Gyeonggi_Pyeongtaek.json"
+   ],
+   [
+    "네이버페이 단지 13070",
+    "https://fin.land.naver.com/complexes/13070?tab=complex-info"
+   ]
+  ]
+ },
+ "A47280903": {
+  "base": 181,
+  "units": 182,
+  "monthly": 182,
+  "naver": {
+   "ids": [
+    "26543"
+   ],
+   "units": 182,
+   "method": "단지번호 색인",
+   "name": "이화신도브래뉴",
+   "address": "경기도 남양주시 금곡동 776",
+   "date": "2008-12-19"
+  },
+  "kb": {
+   "units": 182,
+   "name": "금곡동 이화신도브래뉴",
+   "address": "경기도 남양주시 금곡동 776",
+   "date": "2008-12-19"
+  },
+  "note": "금곡동 776 및 사용승인일이 일치한다. KB 182가구에는 임대 1가구가 포함된다. 임대를 뺀 181가구가 기본정보와 같다.",
+  "links": [
+   [
+    "KB부동산 · 금곡동 이화신도브래뉴",
+    "https://kbland.kr/se/c/21604"
+   ],
+   [
+    "K-apt · 2026년 10월 관리비 공개",
+    "https://www.k-apt.go.kr/cmmn/introMmentPop.do?bjdCode=41&searchOccuDate=202610&upYn=Y"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/4136000000_Gyeonggi_Namyangju.json"
+   ],
+   [
+    "네이버페이 단지 26543",
+    "https://fin.land.naver.com/complexes/26543?tab=complex-info"
+   ]
+  ]
+ },
+ "A47272914": {
+  "base": 872,
+  "units": 782,
+  "monthly": 782,
+  "naver": {
+   "ids": [
+    "3946"
+   ],
+   "units": 782,
+   "method": "기존 네이버페이 대조 기록",
+   "name": "덕소주공3단지",
+   "address": "경기도 남양주시 와부읍 덕소리 606-1",
+   "date": "1998-08-13"
+  },
+  "kb": {
+   "units": 782,
+   "name": "와부읍 덕소주공3단지",
+   "address": "경기도 남양주시 와부읍 덕소리 606-1",
+   "date": "1998-08-13"
+  },
+  "note": "덕소리 606-1, 덕소로 33, 사용승인일이 일치한다. KB 10개 동 782가구는 관리비 표와 같고 건설사란은 한일합섬이다.",
+  "links": [
+   [
+    "KB부동산 · 와부읍 덕소주공3단지",
+    "https://kbland.kr/se/c/3156"
+   ],
+   [
+    "K-apt · 2026년 10월 관리비 공개",
+    "https://www.k-apt.go.kr/cmmn/introMmentPop.do?bjdCode=41&searchOccuDate=202610&upYn=Y"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/4136000000_Gyeonggi_Namyangju.json"
+   ],
+   [
+    "네이버페이 단지 3946",
+    "https://fin.land.naver.com/complexes/3946?tab=complex-info"
+   ]
+  ]
+ },
+ "A44770906": {
+  "base": 168,
+  "units": 168,
+  "monthly": 172,
+  "naver": {
+   "ids": [
+    "109705"
+   ],
+   "units": null,
+   "method": "단지번호만 확인"
+  },
+  "kb": {
+   "units": 168,
+   "name": "궐동 랜드마크1(도시형)",
+   "address": "경기도 오산시 궐동 609-2",
+   "date": "2012-09-21"
+  },
+  "note": "궐동 609-2 및 사용승인일이 일치한다. KB가 랜드마크1(도시형)을 168가구로 집계해 기본정보와 같다. 관리비 표의 추가 4가구는 확인되지 않았다. 궐동 609-2, 사용승인일 2012-09-21의 국토교통부 건축HUB 건축물대장 재게시 자료(2026.10.11 기준)를 확인했다. 주택 168가구는 K-apt 기본정보와 일치한다. 네이버페이의 현재 세대수는 확인하지 못했다.",
+  "links": [
+   [
+    "KB부동산 · 궐동 랜드마크1(도시형)",
+    "https://kbland.kr/se/c/30394"
+   ],
+   [
+    "네이버페이 단지 109705",
+    "https://fin.land.naver.com/complexes/109705?tab=complex-info"
+   ],
+   [
+    "스탯노스 · 오산랜드마크1 건축물대장",
+    "https://zip.statnorth.kr/apt/%EA%B2%BD%EA%B8%B0/%EC%98%A4%EC%82%B0%EC%8B%9C/%EA%B6%90%EB%8F%99-%EB%9E%9C%EB%93%9C%EB%A7%88%ED%81%AC1-265b3df0def0"
+   ],
+   [
+    "WardenStone · 오산랜드마크1 지번 및 건축물대장",
+    "https://land.wardenstone.com/%EB%8B%A8%EC%A7%80/%EA%B2%BD%EA%B8%B0%EB%8F%84/%EC%98%A4%EC%82%B0%EC%8B%9C/e0f441eb3b2a58cc64f7"
+   ]
+  ]
+ },
+ "A42981805": {
+  "base": 258,
+  "units": 285,
+  "monthly": 285,
+  "naver": {
+   "ids": [
+    "11819"
+   ],
+   "units": 285,
+   "method": "단지번호 색인",
+   "name": "매화마을홍익",
+   "address": "경기도 시흥시 매화동 367",
+   "date": "2000-12-29"
+  },
+  "kb": {
+   "units": 285,
+   "name": "매화마을홍익",
+   "address": "경기도 시흥시 매화동 367",
+   "date": "2000-12-29"
+  },
+  "note": "KB의 매화동 367 매화마을홍익 2개 동 285가구가 관리비 표와 일치한다.",
+  "links": [
+   [
+    "KB부동산 · 매화마을홍익",
+    "https://kbland.kr/se/c/3800"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/4139000000_Gyeonggi_Siheung.json"
+   ],
+   [
+    "네이버페이 단지 11819",
+    "https://fin.land.naver.com/complexes/11819?tab=complex-info"
+   ]
+  ]
+ },
+ "A10024619": {
+  "base": 675,
+  "units": 671,
+  "monthly": 671,
+  "naver": {
+   "ids": [],
+   "units": null,
+   "method": "단지 미확인"
+  },
+  "kb": {
+   "units": null,
+   "name": "",
+   "address": "",
+   "date": ""
+  },
+  "officialUnits": 671,
+  "note": "KB에서 동일 단지를 확인하지 못했다. LH 공고와 마이홈 모집 자료에 동서장곡길 55의 시흥장현 19단지(A-1블록)는 671가구로 명시돼 있다. 모집 물량이 아닌 단지 전체 가구 수다.",
+  "links": [
+   [
+    "LH청약플러스 · 단지별 총 세대수",
+    "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=09&ccrCnntSysDsCd=03&mi=1026&panId=2015122300018103&uppAisTpCd=06"
+   ],
+   [
+    "마이홈 · 모집 공고 2쪽",
+    "https://www.myhome.go.kr/hws/com/fms/cvplFileDownload.do?atchFileId=189911455c42&fileSn=1#page=2"
+   ]
+  ]
+ },
+ "A42977302": {
+  "base": 320,
+  "units": 330,
+  "monthly": 330,
+  "naver": {
+   "ids": [
+    "1898"
+   ],
+   "units": 330,
+   "method": "단지번호 색인",
+   "name": "세종2차",
+   "address": "경기도 시흥시 정왕동 1877-2",
+   "date": "1997-08-29"
+  },
+  "kb": {
+   "units": 330,
+   "name": "세종(2차)",
+   "address": "경기도 시흥시 정왕동 1877-2",
+   "date": "1997-08-29"
+  },
+  "note": "KB의 정왕동 1877-2 세종2차는 11개 동 330가구로 관리비 표와 일치한다.",
+  "links": [
+   [
+    "KB부동산 · 세종(2차)",
+    "https://kbland.kr/se/c/3882"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/4139000000_Gyeonggi_Siheung.json"
+   ],
+   [
+    "네이버페이 단지 1898",
+    "https://fin.land.naver.com/complexes/1898?tab=complex-info"
+   ]
+  ]
+ },
+ "A46501306": {
+  "base": 638,
+  "units": 748,
+  "monthly": 748,
+  "naver": {
+   "ids": [],
+   "units": null,
+   "method": "단지 미확인"
+  },
+  "kb": {
+   "units": 748,
+   "name": "꽃뫼마을휴먼시아1단지",
+   "address": "경기도 하남시 덕풍동 775",
+   "date": "2008-12-01"
+  },
+  "officialUnits": 748,
+  "note": "KB에 11개 동 전체가 임대 748가구로 나온다. 마이홈 모집 공고에도 하남풍산1단지(덕풍동 775)가 11개 동 748호로 명시돼 있다.",
+  "links": [
+   [
+    "KB부동산 · 꽃뫼마을휴먼시아1단지",
+    "https://kbland.kr/se/c/354746"
+   ],
+   [
+    "마이홈 · 모집 공고 2쪽",
+    "https://www.myhome.go.kr/hws/com/fms/cvplFileDownload.do?atchFileId=178244d147615&fileSn=1#page=2"
+   ],
+   [
+    "LH청약플러스 · 하남풍산1단지",
+    "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=07&ccrCnntSysDsCd=03&mi=1026&panId=2015122300020288&uppAisTpCd=06"
+   ]
+  ]
+ },
+ "A10025935": {
+  "base": 189,
+  "units": 168,
+  "monthly": 168,
+  "naver": {
+   "ids": [
+    "116026"
+   ],
+   "units": null,
+   "method": "단지번호만 확인"
+  },
+  "kb": {
+   "units": 168,
+   "name": "스위트홈(도시형)",
+   "address": "경기도 용인시 처인구 김량장동 329-2",
+   "date": "2016-12-26"
+  },
+  "note": "KB는 같은 지번의 스위트홈을 도시형 주택 168가구와 오피스텔 14실로 구분한다. 관리비 표와 일치하는 주택 수만 반영하고, 기본정보 189가구의 차이 원인은 확인되지 않았다. 김량장동 329-2, 사용승인일 2016-12-26의 국토교통부 건축HUB 건축물대장 재게시 자료(2026.10.11 기준)를 확인했다. 주택 168가구는 K-apt 관리비 표와 일치한다. 네이버페이의 현재 세대수는 확인하지 못했다.",
+  "links": [
+   [
+    "KB부동산 · 스위트홈(도시형)",
+    "https://kbland.kr/se/c/36180"
+   ],
+   [
+    "KB부동산 · 같은 주소 오피스텔",
+    "https://kbland.kr/se/c/36184"
+   ],
+   [
+    "네이버페이 단지 116026",
+    "https://fin.land.naver.com/complexes/116026?tab=complex-info"
+   ],
+   [
+    "스탯노스 · 용인스위트홈 건축물대장",
+    "https://zip.statnorth.kr/apt/%EA%B2%BD%EA%B8%B0/%EC%9A%A9%EC%9D%B8%EC%8B%9C-%EC%B2%98%EC%9D%B8%EA%B5%AC/%EA%B9%80%EB%9F%89%EC%9E%A5%EB%8F%99-%EC%8A%A4%EC%9C%84%ED%8A%B8%ED%99%88%EC%95%84%ED%8C%8C%ED%8A%B8-49484f5a148f"
+   ],
+   [
+    "WardenStone · 용인스위트홈 지번 및 건축물대장",
+    "https://land.wardenstone.com/%EB%8B%A8%EC%A7%80/%EA%B2%BD%EA%B8%B0%EB%8F%84/%EC%9A%A9%EC%9D%B8%EC%8B%9C%20%EC%B2%98%EC%9D%B8%EA%B5%AC/A10025935"
+   ]
+  ]
+ },
+ "A44695802": {
+  "base": 861,
+  "units": 681,
+  "monthly": 681,
+  "naver": {
+   "ids": [
+    "3684"
+   ],
+   "units": 681,
+   "method": "단지번호 색인",
+   "name": "금화마을5단지주공그린빌",
+   "address": "경기도 용인시 기흥구 상갈동 454",
+   "date": "2001-10-16"
+  },
+  "kb": {
+   "units": 681,
+   "name": "금화마을주공그린빌(5단지)",
+   "address": "경기도 용인시 기흥구 상갈동 454",
+   "date": "2001-10-16"
+  },
+  "note": "KB의 상갈동 454 금화마을주공그린빌 5단지는 10개 동 681가구로 관리비 표와 일치한다.",
+  "links": [
+   [
+    "KB부동산 · 금화마을주공그린빌(5단지)",
+    "https://kbland.kr/se/c/4302"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/4146300000_Gyeonggi_Yongin_Giheung.json"
+   ],
+   [
+    "네이버페이 단지 3684",
+    "https://fin.land.naver.com/complexes/3684?tab=complex-info"
+   ]
+  ]
+ },
+ "A10025592": {
+  "base": 212,
+  "units": 188,
+  "monthly": 188,
+  "naver": {
+   "ids": [
+    "113670"
+   ],
+   "units": 188,
+   "method": "단지번호 색인",
+   "name": "성복역KCC스위첸(주상복합)",
+   "address": "경기도 용인시 수지구 성복동 167",
+   "date": "2019-03-22"
+  },
+  "kb": {
+   "units": 188,
+   "name": "성복역KCC스위첸",
+   "address": "경기도 용인시 수지구 성복동 167",
+   "date": "2019-03-22"
+  },
+  "note": "KB가 같은 도로명과 승인일로 구분한 아파트 188가구와 오피스텔 24실의 합이 기본정보의 212와 같다. 관리비 표와 일치하는 아파트 188가구만 집계한다.",
+  "links": [
+   [
+    "KB부동산 · 성복역KCC스위첸",
+    "https://kbland.kr/se/c/34158"
+   ],
+   [
+    "KB부동산 · 같은 주소 오피스텔",
+    "https://kbland.kr/se/c/34159"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/4146500000_Gyeonggi_Yongin_Suji.json"
+   ],
+   [
+    "네이버페이 단지 113670",
+    "https://fin.land.naver.com/complexes/113670?tab=complex-info"
+   ]
+  ]
+ },
+ "A10022764": {
+  "base": 435,
+  "units": 406,
+  "monthly": 406,
+  "naver": {
+   "ids": [
+    "167877"
+   ],
+   "units": 406,
+   "method": "단지번호 색인",
+   "name": "엘리프이천하이시티(민간임대)",
+   "address": "경기도 이천시 부발읍 아미리 1259",
+   "date": "2024-02-20"
+  },
+  "kb": {
+   "units": 406,
+   "name": "엘리프이천하이시티(민간임대)",
+   "address": "경기도 이천시 부발읍 아미리 1259",
+   "date": "2024-02-20"
+  },
+  "note": "KB 지번은 아미리 1259로 K-apt의 696-2와 다르다. 단지명·도로명(경충대로 2040)·사용승인일이 일치하고 KB의 6개 동 민간임대 406가구가 관리비 표와 일치한다.",
+  "links": [
+   [
+    "KB부동산 · 엘리프이천하이시티(민간임대)",
+    "https://kbland.kr/se/c/1073119"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/4150000000_Gyeonggi_Icheon.json"
+   ],
+   [
+    "네이버페이 단지 167877",
+    "https://fin.land.naver.com/complexes/167877?tab=complex-info"
+   ],
+   [
+    "경충대로 2040 현행 주소",
+    "https://findby.co.kr/details/17332-415002012002-st-6592f2ba5104b6a40c1b8fac"
+   ]
+  ]
+ },
+ "A45670503": {
+  "base": 672,
+  "units": 762,
+  "monthly": 762,
+  "naver": {
+   "ids": [
+    "11649"
+   ],
+   "units": 762,
+   "method": "단지번호 색인",
+   "name": "대우1차",
+   "address": "경기도 안성시 당왕동 534",
+   "date": "1993-11-10"
+  },
+  "kb": {
+   "units": 762,
+   "name": "대우",
+   "address": "경기도 안성시 당왕동 534",
+   "date": "1993-11-10"
+  },
+  "note": "KB의 당왕동 534 대우아파트는 8개 동 762가구로 관리비 표와 일치한다.",
+  "links": [
+   [
+    "KB부동산 · 대우",
+    "https://kbland.kr/se/c/5149"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/4155000000_Gyeonggi_Anseong.json"
+   ],
+   [
+    "네이버페이 단지 11649",
+    "https://fin.land.naver.com/complexes/11649?tab=complex-info"
+   ]
+  ]
+ },
+ "A41576917": {
+  "base": 551,
+  "units": 559,
+  "monthly": 559,
+  "naver": {
+   "ids": [
+    "135705"
+   ],
+   "units": 559,
+   "method": "기존 네이버페이 대조 기록",
+   "name": "호수마을e편한세상3단지",
+   "address": "경기도 김포시 구래동 6874-6",
+   "date": "2014-02-25"
+  },
+  "kb": {
+   "units": 559,
+   "name": "호수마을이편한세상(3단지)",
+   "address": "경기도 김포시 구래동 6874-6",
+   "date": "2014-02-25"
+  },
+  "note": "KB는 구래동 6874-6의 호수마을이편한세상 3단지를 임대 30가구 포함 5개 동 총 559가구로 기재한다. 관리비 표와 같은 값이며 임대분을 따로 더하지 않는다. 경기주택도시공사 사업편람에도 분양 529가구, 임대 30가구로 기재돼 있다.",
+  "links": [
+   [
+    "KB부동산 · 호수마을이편한세상(3단지)",
+    "https://kbland.kr/se/c/294564"
+   ],
+   [
+    "2026.12 단지번호 색인",
+    "https://github.com/APT-Rank/realrankus_241023/blob/237eb628e59587a17ca0a3867e69c66ee600bf69/theme/202612/4157000000_Gyeonggi_Gimpo.json"
+   ],
+   [
+    "네이버페이 단지 135705",
+    "https://fin.land.naver.com/complexes/135705?tab=complex-info"
+   ],
+   [
+    "경기주택도시공사 사업편람 · 김포한강 Ab2BL",
+    "https://fliphtml5.com/drpiw/iwgm/%EA%B2%BD%EA%B8%B0%EC%A3%BC%ED%83%9D%EB%8F%84%EC%8B%9C%EA%B3%B5%EC%82%AC_%EC%82%AC%EC%97%85%ED%8E%B8%EB%9E%8C/"
+   ]
+  ]
+ },
+ "A44592107": {
+  "base": 702,
+  "units": 704,
+  "monthly": 704,
+  "naver": {
+   "ids": [],
+   "units": null,
+   "method": "단지 미확인"
+  },
+  "kb": {
+   "units": null,
+   "name": "",
+   "address": "",
+   "date": ""
+  },
+  "officialUnits": 704,
+  "note": "KB에서 동일 단지를 확인하지 못했다. LH 국민임대 공고에 상신하길로356번길 29-16의 서봉마을2단지는 총 704가구로 기재돼 있다. 모집 물량이 아닌 단지 전체 가구 수다.",
+  "links": [
+   [
+    "LH청약플러스 · 단지별 총 세대수",
+    "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=07&ccrCnntSysDsCd=03&panId=2015122300019406&uppAisTpCd=06"
+   ],
+   [
+    "K-apt 화성시 관리비 표",
+    "https://www.k-apt.go.kr/cmmn/introMmentPop.do?bjdCode=4159&searchOccuDate=202610&upYn=Y"
+   ]
+  ]
+ },
+ "A10021475": {
+  "base": 119,
+  "units": 119,
+  "monthly": 120,
+  "naver": {
+   "ids": [
+    "125398"
+   ],
+   "units": null,
+   "method": "단지번호만 확인"
+  },
+  "kb": {
+   "units": 119,
+   "name": "월드타워(도시형)",
+   "address": "경기도 여주시 천송동 515-1",
+   "date": "2017-10-20"
+  },
+  "note": "KB의 천송동 515-1 월드타워(도시형)는 1개 동 119가구로 기본정보와 일치한다. 관리비 표의 120가구와 1가구 차이의 원인은 확인되지 않았다. 천송동 515-1, 사용승인일 2017-10-20의 국토교통부 건축HUB 건축물대장 재게시 자료(2026.10.11 기준)를 확인했다. 주택 119가구는 K-apt 기본정보와 일치한다. 네이버페이의 현재 세대수는 확인하지 못했다.",
+  "links": [
+   [
+    "KB부동산 · 월드타워(도시형)",
+    "https://kbland.kr/se/c/45349"
+   ],
+   [
+    "네이버페이 단지 125398",
+    "https://fin.land.naver.com/complexes/125398?tab=complex-info"
+   ],
+   [
+    "스탯노스 · 여주월드타워 건축물대장",
+    "https://zip.statnorth.kr/apt/%EA%B2%BD%EA%B8%B0/%EC%97%AC%EC%A3%BC%EC%8B%9C/%EC%B2%9C%EC%86%A1%EB%8F%99-%EC%9B%94%EB%93%9C%ED%83%80%EC%9B%8C-3f9230d2d71f"
+   ],
+   [
+    "WardenStone · 여주월드타워 지번 및 건축물대장",
+    "https://land.wardenstone.com/%EB%8B%A8%EC%A7%80/%EA%B2%BD%EA%B8%B0%EB%8F%84/%EC%97%AC%EC%A3%BC%EC%8B%9C/2705ceeee257e7ce5be8"
+   ]
+  ]
  }
 }
