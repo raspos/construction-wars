@@ -12,13 +12,13 @@ export const formatUnits=value=>value.toLocaleString('ko-KR',{maximumFractionDig
 export const allocationLabel=r=>r.equal
   ? `${r.equal.length}사 균등 추정 · 각 1/${r.equal.length} (${formatUnits(100/r.equal.length)}%) · 각 ${formatUnits(r.units/r.equal.length)}가구`
   : ''
-export function summarize(rows){
+export function summarize(rows,{estimate=true}={}){
   const groups=new Map()
   const equal={name:'공동시공 균등 배분',rows:[],units:0}
   let units=0,assigned=0
   for(const r of rows){
     units+=r.units
-    const companies=r.builder===JOINT && !r.parts && r.equal
+    const companies=estimate && r.builder===JOINT && !r.parts && r.equal
     if(companies){
       if(companies.length<2 || scale%companies.length || new Set(companies).size!==companies.length)
         throw new Error('잘못된 공동시공 명단 '+r.code)
@@ -55,6 +55,11 @@ export function summarize(rows){
   return {count:rows.length,units,unknown,joint,equal,ranked,leaders,
     identified:rows.length-unknown.rows.length,
     rate:rows.length ? 100*(1-unknown.rows.length/rows.length) : null}
+}
+// The stored snapshot and source coverage retain the published K-apt counts.
+// Both interactive pages use this same, separately documented set of corrections.
+export function reviewedRows(rows){
+  return rows.map(r=>r.unitReview ? {...r,units:r.unitReview.units,originalUnits:r.unitReview.base} : r)
 }
 export function coverage(rows) {
   return [...provinces,'수도권'].map(area=>{

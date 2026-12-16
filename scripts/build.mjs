@@ -1,5 +1,5 @@
 import {readFileSync,writeFileSync} from 'node:fs'
-import {AS_OF,coverage,summarize,inPeriod,provinces,JOINT,UNKNOWN} from '../stats.mjs'
+import {AS_OF,coverage,reviewedRows,summarize,inPeriod,provinces,JOINT,UNKNOWN} from '../stats.mjs'
 import {normalize} from './normalize.mjs'
 import assert from 'node:assert/strict'
 
@@ -8,6 +8,8 @@ const reviews=JSON.parse(readFileSync(new URL('./contractors.json',import.meta.u
 const rawList=JSON.parse(readFileSync(new URL('./joint-raw.json',import.meta.url),'utf8'))
 const byCode=JSON.parse(readFileSync(new URL('./joint-sources.json',import.meta.url),'utf8'))
 const mixedReviews=JSON.parse(readFileSync(new URL('./mixed-reviews.json',import.meta.url),'utf8'))
+const unitReviews=JSON.parse(readFileSync(new URL('./unit-reviews.json',import.meta.url),'utf8'))
+const unitChecks=JSON.parse(readFileSync(new URL('./unit-checks.json',import.meta.url),'utf8'))
 const used=new Set()
 const districts=JSON.parse(readFileSync('data/districts.geojson','utf8')).features.map(f=>f.properties)
 const key=s=>s.replace(/시 (?=.+구$)/,'').replace(/\s/g,'')
@@ -20,6 +22,18 @@ for (const r of input) {
   const district=districts.find(d=>r.province===d.sido && key(r.district)===key(d.name))
   assert(district,r.province+' '+r.district+' '+r.code)
   r.area=district.code
+  const discrepancy=unitChecks[r.area.slice(0,2)].conflicts[r.code]
+  if(discrepancy){
+    const [base,monthly]=discrepancy
+    assert(base===r.units && Number.isSafeInteger(monthly) && monthly>=0 && base!==monthly,r.code)
+    r.monthlyUnits=monthly
+    const doc=unitReviews[r.code]
+    if(doc){
+      assert(doc.base===base && doc.units===monthly && doc.note && doc.links.length>=2,r.code)
+      assert(doc.links.every(([t,u])=>t && /^https?:\/\//.test(u)),r.code)
+      r.unitReview=doc
+    }
+  }
   if(r.raw.startsWith('대책위원회장')) r.raw='대책위원회장 [개인명 비공개]'
   if(r.raw==='동원건설(248세대)/두산건설(248세대)'){
     r.parts=[['동원건설',248],['두산건설',248]]
@@ -54,6 +68,11 @@ for (const r of input) {
     r.audit=audit
     r.builder=after
   }
+  const alias=r.unitReview?.alias
+  if(alias){
+    assert(alias[0]===r.raw && alias[1]===normalize(alias[1]) && !r.audit && !r.parts,r.code)
+    r.builder=alias[1]
+  }
   if(r.builder===JOINT){
     const doc=byCode[r.code]
     assert(doc || !r.audit && Object.hasOwn(rawList,r.raw), '공동시공 검토 누락 '+r.code)
@@ -70,8 +89,12 @@ for (const r of input) {
       assert.notEqual(r.audit?.basis,'보류',r.code)
       const list=names.map(name=>name.startsWith('㈜')?name:normalize(name))
       assert(list.every(name=>name && ![JOINT,UNKNOWN].includes(name)),r.code+' '+names)
-      assert(new Set(list).size===list.length && list.length>=2,r.code)
-      if(doc?.units){
+      assert(new Set(list).size===list.length,r.code)
+      if(list.length===1){
+        assert(doc?.single && doc.links?.length && !doc.units && !r.audit && /조합/.test(r.raw),r.code)
+        r.jointBefore=r.builder
+        r.builder=list[0]
+      }else if(doc?.units){
         assert(doc.units.length===list.length&&doc.units.every(n=>Number.isSafeInteger(n)&&n>0),r.code)
         assert.equal(doc.units.reduce((a,b)=>a+b,0),r.units,r.code)
         r.parts=list.map((name,i)=>[name,doc.units[i]])
@@ -79,6 +102,13 @@ for (const r of input) {
       }else r.equal=list
     }
   }
+}
+assert.equal(input.filter(r=>r.unitReview).length,Object.keys(unitReviews).length)
+assert(!input.some(r=>r.unitReview && r.parts))
+for(const [region,check] of Object.entries(unitChecks)){
+  const areaRows=input.filter(r=>r.area.startsWith(region))
+  assert.equal(check.matched+check.unmatched,areaRows.length,region)
+  assert.equal(areaRows.filter(r=>r.monthlyUnits!=null).length,Object.keys(check.conflicts).length,region)
 }
 assert.equal(used.size,Object.keys(byCode).length,'공동시공 추가 근거의 단지코드 확인 필요')
 assert(Object.keys(reviews).every(id=>seen.has(id)),'대조 목록에서 원자료에 없는 단지 발견')
@@ -94,3 +124,4 @@ for (const recent of [false,true]) {
 }
 writeFileSync('data/apartments.json',JSON.stringify(input))
 writeFileSync('data/coverage.json',JSON.stringify(totals,null,2)+'\n')
+writeFileSync('data/coverage-reviewed.json',JSON.stringify(coverage(reviewedRows(input)),null,2)+'\n')

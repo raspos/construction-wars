@@ -1,0 +1,390 @@
+{
+ "A13580002": {
+  "base": 2610,
+  "units": 261,
+  "note": "개포동 179, 사용승인일 1987-09-21인 KB 단지의 가구 수와 서울시 공동주택 통합정보마당의 3개 동 261가구가 일치한다. K-apt 기본정보 2,610가구를 관리비 표와 같은 261가구로 보정했다.",
+  "links": [
+   [
+    "KB부동산 · 개포우성8차",
+    "https://kbland.kr/se/c/142"
+   ],
+   [
+    "서울시 공동주택 통합정보마당 · 개포우성8차",
+    "https://openapt.seoul.go.kr/openApt/index.do?aptCode=A13580002"
+   ]
+  ]
+ },
+ "A13812005": {
+  "base": 13,
+  "units": 889,
+  "note": "마천동 607, 사용승인일 2011-01-27인 KB 단지의 가구 수와 서울시 공동주택 통합정보마당의 13개 동 889가구가 일치한다. K-apt 기본정보 13가구를 관리비 표와 같은 889가구로 보정했다.",
+  "links": [
+   [
+    "KB부동산 · 송파파크데일2단지",
+    "https://kbland.kr/se/c/24336"
+   ],
+   [
+    "서울시 공동주택 통합정보마당 · 송파파크데일2단지",
+    "https://openapt.seoul.go.kr/openApt/index.do?aptCode=A13812005"
+   ]
+  ]
+ },
+ "A13003406": {
+  "base": 18,
+  "units": 741,
+  "note": "답십리동 10, 사용승인일 2001-11-23인 KB 단지의 가구 수와 서울시 공동주택 통합정보마당의 7개 동 741가구가 일치한다. K-apt 기본정보 18가구를 관리비 표와 같은 741가구로 보정했다.",
+  "links": [
+   [
+    "KB부동산 · 답십리동아",
+    "https://kbland.kr/se/c/1230"
+   ],
+   [
+    "서울시 공동주택 통합정보마당 · 답십리동아",
+    "https://openapt.seoul.go.kr/openApt/index.do?aptCode=A13003406"
+   ]
+  ]
+ },
+ "A13203408": {
+  "base": 7,
+  "units": 690,
+  "note": "쌍문동 199-1, 사용승인일 1990-09-24인 KB 단지의 가구 수와 서울시 공동주택 통합정보마당의 7개 동 690가구가 일치한다. K-apt 기본정보 7가구를 관리비 표와 같은 690가구로 보정했다.",
+  "links": [
+   [
+    "KB부동산 · 쌍문금호1차아파트",
+    "https://kbland.kr/se/c/1151"
+   ],
+   [
+    "서울시 공동주택 통합정보마당 · 쌍문금호1차아파트",
+    "https://openapt.seoul.go.kr/openApt/index.do?aptCode=A13203408"
+   ]
+  ]
+ },
+ "A14085002": {
+  "base": 9,
+  "units": 554,
+  "note": "원효로4가 118-16, 사용승인일 1977-04-04인 KB 단지의 가구 수와 서울시 공동주택 통합정보마당의 6개 동 554가구가 일치한다. K-apt 기본정보 9가구를 관리비 표와 같은 554가구로 보정했다.",
+  "links": [
+   [
+    "KB부동산 · 원효산호",
+    "https://kbland.kr/se/c/2348"
+   ],
+   [
+    "서울시 공동주택 통합정보마당 · 원효산호",
+    "https://openapt.seoul.go.kr/commonPortal/programLink.do?aptCode=A14085002&jspNm=%2FopenApt%2FdMenu%2FdangiInfo%2FdangiInfo.open"
+   ]
+  ]
+ },
+ "A13307002": {
+  "base": 919,
+  "units": 457,
+  "note": "행당동 376, 사용승인일 2011-05-02인 KB 단지의 가구 수와 서울시 공동주택 통합정보마당의 9개 동 457가구가 일치한다. K-apt 기본정보 919가구를 관리비 표와 같은 457가구로 보정했다.",
+  "links": [
+   [
+    "KB부동산 · 서울숲행당푸르지오",
+    "https://www.kbland.kr/se/c/16151"
+   ],
+   [
+    "서울시 공동주택 통합정보마당 · 서울숲행당푸르지오",
+    "https://openapt.seoul.go.kr/openApt/index.do?aptCode=A13307002"
+   ]
+  ]
+ },
+ "A13615002": {
+  "base": 10,
+  "units": 453,
+  "note": "석관동 405, 사용승인일 1999-06-12인 KB 단지의 가구 수와 서울시 공동주택 통합정보마당의 6개 동 453가구가 일치한다. K-apt 기본정보 10가구를 관리비 표와 같은 453가구로 보정했다.",
+  "links": [
+   [
+    "KB부동산 · 석관코오롱",
+    "https://kbland.kr/se/c/1862"
+   ],
+   [
+    "서울시 공동주택 통합정보마당 · 석관코오롱",
+    "https://openapt.seoul.go.kr/openApt/index.do?aptCode=A13615002"
+   ]
+  ]
+ },
+ "A13822902": {
+  "base": 170,
+  "units": 555,
+  "note": "잠실동 320, 사용승인일 1983-08-31인 KB 단지의 가구 수와 서울시 공동주택 통합정보마당의 7개 동 555가구가 일치한다. K-apt 기본정보 170가구를 관리비 표와 같은 555가구로 보정했다.",
+  "links": [
+   [
+    "KB부동산 · 잠실우성4차",
+    "https://kbland.kr/se/c/2002"
+   ],
+   [
+    "서울시 공동주택 통합정보마당 · 잠실우성4차",
+    "https://openapt.seoul.go.kr/commonPortal/programLink.do?aptCode=A13822902&codParams=&jspNm=%2FopenApt%2FdMenu%2FdangiInfo%2FdangiInfo.open&tr_code=sweb"
+   ]
+  ]
+ },
+ "A10026534": {
+  "base": 25,
+  "units": 1358,
+  "note": "KB부동산의 배곧동 155, 사용승인일 2018-01-19 기록에서 16개 동 1,358가구를 확인했다. 리치고와 K-apt 관리비 표의 가구 수도 같다.",
+  "links": [
+   [
+    "KB부동산 · 배곧동 시흥배곧한신더휴",
+    "https://kbland.kr/se/c/30738"
+   ],
+   [
+    "리치고 · 배곧동 시흥배곧한신더휴",
+    "https://m.richgo.ai/realty/danji/a0TAUBD?priceType=meme&pyeongType=30"
+   ]
+  ]
+ },
+ "A44183728": {
+  "base": 38,
+  "units": 1200,
+  "note": "KB부동산의 권선동 1265, 사용승인일 1996-02-28 기록에서 16개 동 1,200가구를 확인했다. 리치고와 K-apt 관리비 표의 가구 수도 같다.",
+  "links": [
+   [
+    "KB부동산 · 권선동 보성,유원",
+    "https://kbland.kr/se/c/36322"
+   ],
+   [
+    "리치고 · 권선동 보성,유원",
+    "https://m.richgo.ai/realty/danji/a5pQYDC"
+   ]
+  ]
+ },
+ "A42586606": {
+  "base": 34,
+  "units": 876,
+  "note": "KB부동산의 초지동 723, 사용승인일 2003-10-08 기록에서 14개 동 876가구를 확인했다. 리치고와 K-apt 관리비 표의 가구 수도 같다.",
+  "links": [
+   [
+    "KB부동산 · 초지동 그린빌(11단지)",
+    "https://kbland.kr/se/c/12311"
+   ],
+   [
+    "리치고 · 초지동 주공그린빌11단지",
+    "https://m.richgo.ai/realty/danji/a7ZZiBD"
+   ]
+  ]
+ },
+ "A48091508": {
+  "base": 17,
+  "units": 606,
+  "note": "KB부동산의 신곡동 755-2, 사용승인일 2005-02-24 기록에서 7개 동 606가구를 확인했다. 리치고와 K-apt 관리비 표의 가구 수도 같다.",
+  "links": [
+   [
+    "KB부동산 · 신곡동 풍림아이원",
+    "https://kbland.kr/se/c/15641"
+   ],
+   [
+    "리치고 · 신곡동 풍림아이원",
+    "https://m.richgo.ai/realty/danji/a7jouEM?priceType=meme&pyeongType=31"
+   ]
+  ]
+ },
+ "A46382909": {
+  "base": 17,
+  "units": 572,
+  "note": "KB부동산의 이매동 99, 사용승인일 1994-09-29 기록에서 10개 동 572가구를 확인했다. 리치고와 K-apt 관리비 표의 가구 수도 같다.",
+  "links": [
+   [
+    "KB부동산 · 이매동 이매촌(삼환)",
+    "https://kbland.kr/se/c/4613"
+   ],
+   [
+    "리치고 · 이매동 이매삼환",
+    "https://m.richgo.ai/realty/danji/a9dHwHQ?priceType=meme&pyeongType=31"
+   ]
+  ]
+ },
+ "A44072110": {
+  "base": 14,
+  "units": 530,
+  "note": "KB부동산의 정자동 882-5, 사용승인일 2000-12-15 기록에서 5개 동 530가구를 확인했다. 리치고와 K-apt 관리비 표의 가구 수도 같다. 시공사 표기는 KB부동산·리치고의 한국종합건설과 K-apt의 청방건설이 달라 기본정보 원문을 유지했다.",
+  "links": [
+   [
+    "KB부동산 · 정자동 화서역파크뷰",
+    "https://kbland.kr/se/c/3527"
+   ],
+   [
+    "리치고 · 정자동 화서역파크뷰",
+    "https://m.richgo.ai/realty/danji/a6fvkpo"
+   ]
+  ]
+ },
+ "A10026126": {
+  "base": 14,
+  "units": 393,
+  "note": "KB부동산의 동탄대로4다길 78, 사용승인일 2018-07-05 기록에서 7개 동 393가구를 확인했다. 리치고와 K-apt 관리비 표의 가구 수도 같다. KB에서는 동탄2신도시호반베르디움33단지로 표시하며 도로명주소와 두 시공사가 일치한다.",
+  "links": [
+   [
+    "KB부동산 · 장지동 동탄2신도시호반베르디움33단지",
+    "https://kbland.kr/se/c/34262"
+   ],
+   [
+    "리치고 · 장지동 동탄2신도시호반베르디움33차",
+    "https://m.richgo.ai/realty/danji/a6hnrir?priceType=meme&pyeongType=31"
+   ]
+  ]
+ },
+ "A42003007": {
+  "base": 13,
+  "units": 382,
+  "note": "KB부동산의 상동 551-2, 사용승인일 2002-06-27 기록에서 5개 동 382가구를 확인했다. 리치고와 K-apt 관리비 표의 가구 수도 같다.",
+  "links": [
+   [
+    "KB부동산 · 상동 푸른마을(한라비발디)",
+    "https://kbland.kr/se/c/3197"
+   ],
+   [
+    "리치고 · 상동 푸른한라비발디",
+    "https://m.richgo.ai/realty/danji/a8WmDvk"
+   ]
+  ]
+ },
+ "A13484003": {
+  "base": 4,
+  "units": 277,
+  "note": "강동구 천호옛12길 27의 사용승인일(1987.12.12)과 가구 수가 KB부동산·네이버페이 부동산에서 일치한다. 두 자료 모두 K-apt 관리비 공개표와 같은 277가구로 확인돼 기본정보의 4가구를 보정했다.",
+  "links": [
+   [
+    "KB부동산 · 단지 정보",
+    "https://kbland.kr/se/c/266"
+   ],
+   [
+    "네이버페이 부동산 · 단지 정보",
+    "https://fin.land.naver.com/complexes/1326?tab=complex-info"
+   ],
+   [
+    "K-apt · 2026년 10월 관리비 공개표",
+    "https://www.k-apt.go.kr/cmmn/introMmentPop.do?bjdCode=11&searchOccuDate=202610&upYn=Y"
+   ]
+  ]
+ },
+ "A14088302": {
+  "base": 385,
+  "units": 123,
+  "note": "용산구 한강대로 26의 사용승인일(2004.04.28)과 가구 수가 KB부동산·네이버페이 부동산에서 일치한다. 두 자료 모두 K-apt 관리비 공개표와 같은 123가구(아파트 기준)로 확인돼 기본정보의 385가구를 보정했다. KB가 별도로 기재한 같은 주소 오피스텔 261실은 제외했다. 원래 385가구와 차이가 생긴 원인은 확정할 수 없다.",
+  "links": [
+   [
+    "KB부동산 · 단지 정보",
+    "https://kbland.kr/se/c/12535"
+   ],
+   [
+    "네이버페이 부동산 · 단지 정보",
+    "https://fin.land.naver.com/complexes/9891?tab=complex-info"
+   ],
+   [
+    "K-apt · 2026년 10월 관리비 공개표",
+    "https://www.k-apt.go.kr/cmmn/introMmentPop.do?bjdCode=11&searchOccuDate=202610&upYn=Y"
+   ],
+   [
+    "KB부동산 · 같은 주소 오피스텔",
+    "https://kbland.kr/se/c/16780"
+   ]
+  ]
+ },
+ "A10020787": {
+  "base": 0,
+  "units": 146,
+  "note": "연천군 청산면 청창로 677의 사용승인일(2006.02.06)과 가구 수가 KB부동산·네이버페이 부동산에서 일치한다. 두 자료 모두 K-apt 관리비 공개표와 같은 146가구로 확인돼 기본정보의 0가구를 보정했다.",
+  "links": [
+   [
+    "KB부동산 · 단지 정보",
+    "https://kbland.kr/se/c/26586"
+   ],
+   [
+    "네이버페이 부동산 · 단지 정보",
+    "https://fin.land.naver.com/complexes/105079?tab=complex-info"
+   ],
+   [
+    "K-apt · 2026년 10월 관리비 공개표",
+    "https://www.k-apt.go.kr/cmmn/introMmentPop.do?bjdCode=41&searchOccuDate=202610&upYn=Y"
+   ]
+  ]
+ },
+ "A10020665": {
+  "base": 0,
+  "units": 137,
+  "note": "관악구 인헌16다길 14의 사용승인일(2006.05.19)과 가구 수가 KB부동산·네이버페이 부동산에서 일치한다. 두 자료 모두 K-apt 관리비 공개표와 같은 137가구로 확인돼 기본정보의 0가구를 보정했다.",
+  "links": [
+   [
+    "KB부동산 · 단지 정보",
+    "https://kbland.kr/se/c/13737"
+   ],
+   [
+    "네이버페이 부동산 · 단지 정보",
+    "https://fin.land.naver.com/complexes/19633?tab=complex-info"
+   ],
+   [
+    "K-apt · 2026년 10월 관리비 공개표",
+    "https://www.k-apt.go.kr/cmmn/introMmentPop.do?bjdCode=11&searchOccuDate=202610&upYn=Y"
+   ]
+  ]
+ },
+ "A10023657": {
+  "base": 4990,
+  "units": 499,
+  "note": "영종 A58블록 운남동 1766-2의 공급공고, KB부동산과 관리비 공개표가 모두 8개 동 499가구로 일치합니다. 화성개발이 시행·시공했습니다.",
+  "links": [
+   [
+    "정부 특별공급 안내",
+    "https://mss.go.kr/common/board/Download.do?bcIdx=1018356&cbIdx=246&streFileNm=7635d166-04e7-4f7e-b29a-4c2a097c4a1d.pdf#page=1"
+   ],
+   [
+    "분양 안내서",
+    "https://cityplan.rsun.kr/photo/complex/apt_supply_mst/uploadfile_2020050836473.pdf#page=1"
+   ],
+   [
+    "KB부동산 · 영종국제도시화성파크드림2차",
+    "https://kbland.kr/se/c/49322"
+   ]
+  ]
+ },
+ "A40271701": {
+  "base": 10,
+  "units": 300,
+  "alias": [
+   "풍림",
+   "풍림산업"
+  ],
+  "note": "관교동 13-8, 1991년 2월 1일 사용승인, 4개 동 300가구입니다. KB부동산 건설사란에 풍림산업이 기재돼 이 단지의 ‘풍림’ 표기를 보완했습니다.",
+  "links": [
+   [
+    "KB부동산 · 관교동 풍림",
+    "https://kbland.kr/se/c/7122"
+   ],
+   [
+    "단지집사 · 관교동 풍림",
+    "https://www.danjizipsa.kr/complex/%ED%92%8D%EB%A6%BC%EC%95%84%ED%8C%8C%ED%8A%B8-%EB%AF%B8%EC%B6%94%ED%99%80%EA%B5%AC"
+   ]
+  ]
+ },
+ "A10024613": {
+  "base": 8,
+  "units": 280,
+  "note": "작전동 949, 2020년 9월 15일 사용승인, 3개 동 280가구입니다. 분양 당시 보도에서도 총 280가구 중 일반분양분은 103가구로 구분합니다.",
+  "links": [
+   [
+    "KB부동산 · 작전역서해그랑블",
+    "https://kbland.kr/se/c/43542"
+   ],
+   [
+    "한국경제TV 분양 보도",
+    "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A201810230213"
+   ]
+  ]
+ },
+ "A40673918": {
+  "base": 409,
+  "units": 180,
+  "note": "송도동 15-10, 2012년 7월 27일 사용승인 기록과 관리비 공개표를 대조했습니다. 주상복합 건물의 공동주택 180가구를 반영했습니다.",
+  "links": [
+   [
+    "Wardenstone · 송도코오롱더프라우3단지",
+    "https://land.wardenstone.com/%EB%8B%A8%EC%A7%80/%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C/%EC%97%B0%EC%88%98%EA%B5%AC/cee441e36756c404ee71"
+   ],
+   [
+    "송도동 15-10 아파트 단지정보",
+    "https://zip.statnorth.kr/apt/%EC%9D%B8%EC%B2%9C/%EC%97%B0%EC%88%98%EA%B5%AC/%EC%86%A1%EB%8F%84%EB%8F%99-%EC%86%A1%EB%8F%84%EC%BD%94%EC%98%A4%EB%A1%B1%EB%8D%94%ED%94%84%EB%9D%BC%EC%9A%B03%EB%8B%A8%EC%A7%80-2b7d8f4c96b8"
+   ]
+  ]
+ }
+}

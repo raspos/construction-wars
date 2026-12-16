@@ -285,3 +285,18 @@ dt{color:var(--muted)}
   #regions button,.include{font-size:11px}
   .intro p{font-size:12px}
 }
+
+.estimate-compare{border-top:1px solid var(--thin);margin-top:15px}
+.estimate-compare strong{white-space:nowrap}
+.estimate-compare span{text-align:right;overflow-wrap:anywhere}
+.estimate-compare .area-row:last-of-type,.entry .credit{color:var(--blue)}
+.entry .credit{margin-top:6px;line-height:1.5;overflow-wrap:anywhere}
+.entry>span{min-width:0;overflow-wrap:anywhere}
+
+.unit-checks summary{cursor:pointer;font-size:14px;color:var(--blue);padding:6px 0}
+.unit-checks th:first-child{white-space:normal;overflow-wrap:anywhere}
+.unit-checks td,.unit-checks thead th{white-space:nowrap}
+
+.check-links{display:flex;flex-wrap:wrap;justify-content:space-between;column-gap:8px}
+.check-links .split-note{font-size:12.5px}
+#unit-note{color:var(--muted)}

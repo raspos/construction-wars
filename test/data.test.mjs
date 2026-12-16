@@ -30,7 +30,7 @@ test('K-apt 2026-12-11 원자료의 11개 항목과 고유 단지코드를 보�
       assert.equal(r.builder, UNKNOWN)
       assert.ok(r.unknownNote.trim(), r.code)
     } else if (!r.parts || r.audit || r.mixedReview) {
-      assert.equal(r.audit?.before ?? r.mixedReview?.before ?? r.builder, normalize(r.raw), r.code)
+      assert.equal(r.audit?.before ?? r.mixedReview?.before ?? r.jointBefore ?? r.unitReview?.alias?.[0] ?? r.builder, normalize(r.raw), r.code)
     }
     if (r.equal) {
       assert.equal(r.builder, JOINT, r.code)
@@ -65,7 +65,7 @@ test('83개 시군구가 빠짐없이 일치하며 경기도 일반구와 인천
 })
 
 test('원문 시공사에 근거해 표기를 통일하고 단지명이나 브랜드만으로 추정하지 않는다', () => {
-  for (const raw of ['GS건설', '지에스건설(주)', 'G.S 건설', '㈜GS건설', 'LG건설']) {
+  for (const raw of ['GS건설', '지에스건설(주)', 'G.S 건설', '㈜GS건설', 'LG건설', '럭키개발']) {
     assert.equal(normalize(raw), 'GS건설')
   }
   assert.equal(normalize('DL E&C'), 'DL이앤씨')
@@ -147,7 +147,7 @@ test('최근 10년의 사용승인일 양 끝을 포함하며 빈 날짜와 미�
   for (const date of ['', '2016-12-11', '2026-12-12']) assert.equal(inPeriod({date}, true), false)
   for (const date of [SINCE, '2020-02-29', AS_OF]) assert.equal(inPeriod({date}, true), true)
   // 기존 아파트 집계는 기관 보정과 균등 배분을 적용하기 전 기준이다.
-  const before = apartments.map(r => ({...r, builder: r.audit?.before ?? r.builder,
+  const before = apartments.map(r => ({...r, builder: r.audit?.before ?? r.jointBefore ?? r.builder,
     parts: r.audit ? undefined : r.parts, equal: undefined}))
   const all = summarize(before.filter(r => inPeriod(r, false)))
   const recent = summarize(before.filter(r => inPeriod(r, true)))

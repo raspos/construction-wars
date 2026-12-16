@@ -1,4 +1,4 @@
-import {formatUnits,allocationLabel,AS_OF,SINCE,compact,inPeriod,provinces,shortName,summarize} from './stats.mjs'
+import {formatUnits,reviewedRows,allocationLabel,AS_OF,SINCE,compact,inPeriod,provinces,shortName,summarize} from './stats.mjs'
 
 const num = formatUnits
 const date = s => s.replaceAll('-', '.')
@@ -71,7 +71,7 @@ function leader(groups,when,count){
 
 function evidence(row,recent){
   const a=row.audit
-  const links=[...a.links,...(row.jointLinks||[])].filter(([,url])=>/^https?:\/\//i.test(url)).map(([title,url])=>
+  const links=[...a.links,...(row.jointLinks||[]),...(row.unitReview?.links||[])].filter(([,url])=>/^https?:\/\//i.test(url)).map(([title,url])=>
     `<a href="${html(url)}" target="_blank" rel="noopener noreferrer">${html(title)} ↗</a>`).join('')
   const after=row.builder!==a.before?`${html(a.before)} → <strong>${html(row.builder)}</strong>`:`${html(row.builder)} 유지`
   return `<article class="record" id="apt-${html(row.code)}">
@@ -84,6 +84,7 @@ function evidence(row,recent){
       <p class="decision">${after} · ${html(a.basis)}</p>
       ${added(row)?'<span class="review-flag">재조사로 확인</span>':''}
       <p class="reason">${html(a.reason)}</p>
+      ${row.unitReview?`<p class="reason">가구 수 보정 · 기본정보 ${num(row.originalUnits)}가구 → ${num(row.units)}가구. ${html(row.unitReview.note)}</p>`:''}
       ${row.equal?`<p><strong>${html(allocationLabel(row))}</strong><br>${html(row.equal.join(' · '))}</p>`:''}
       ${row.jointNote?`<p class="reason">${html(row.jointNote)}</p>`:''}
       <dl class="references">
@@ -134,7 +135,7 @@ async function init(){
   const response=await fetch('./data/apartments.json')
   if(!response.ok)throw new Error(String(response.status))
   aptOnly=new URLSearchParams(location.search).get('housing')==='apt'
-  const rows=(await response.json()).filter(r=>!aptOnly||r.category==='아파트')
+  const rows=reviewedRows(await response.json()).filter(r=>!aptOnly||r.category==='아파트')
   const targets=rows.filter(r=>r.audit)
   if(!targets.length){
     $('status').textContent='아직 공개된 대조 결과가 없습니다.'
