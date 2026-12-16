@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#faf9f6">
   <title>건설삼국지 建設三國志 · 수도권 아파트 시공사 지도 | databrew</title>
-  <meta name="description" content="서울·경기·인천 아파트 8,905단지를 분석했습니다. 우리 동네에서 가장 많은 가구를 지은 건설사를 찾아보세요.">
+  <meta name="description" content="서울·경기·인천 아파트와 주상복합 9,634단지를 분석했습니다. 우리 동네에서 가장 많은 가구를 지은 건설사를 찾아보세요.">
   <meta property="og:title" content="건설삼국지 · 우리 동네 아파트, 누가 지었을까?">
-  <meta property="og:description" content="수도권 아파트 581만 가구를 시공사별로 살펴보는 데이터브루 지도">
+  <meta property="og:description" content="수도권 아파트·주상복합 606만 가구를 시공사별로 살펴보는 데이터브루 지도">
   <link rel="icon" href="mark.svg">
   <link rel="preload" href="./data/apartments.json" as="fetch" crossorigin>
   <link rel="preload" href="./data/districts.geojson" as="fetch" crossorigin>
@@ -43,24 +43,26 @@
 <main class="wrap">
   <section class="intro">
     <div><h1><a href="./">건설삼국지</a> <span class="hanja">建設三國志</span></h1>
-      <p>수도권 아파트 <b id="total">581만</b>가구, 누가 가장 많이 지었을까?</p>
+      <p>수도권 <span id="housing">아파트·주상복합</span> <b id="total">606만</b>가구, 누가 지었을까?</p>
     </div>
     <div class="search">
-      <div class="field"><svg><use href="#i-search"/></svg><input id="query" type="search" role="combobox" autocomplete="off" aria-autocomplete="list" aria-expanded="false" aria-controls="hits" aria-label="지역, 동네 또는 아파트 이름 검색" placeholder="동네나 아파트 이름 검색" disabled><kbd>/</kbd></div>
+      <div class="field"><svg><use href="#i-search"/></svg><input id="query" type="search" role="combobox" autocomplete="off" aria-autocomplete="list" aria-expanded="false" aria-controls="hits" aria-label="지역, 동네 또는 아파트 이름 검색" placeholder="권역·신도시·동네·단지 검색" disabled><kbd>/</kbd></div>
       <div id="hits" role="listbox" aria-label="검색 결과" hidden></div>
     </div>
   </section>
   <section class="filters" aria-label="지역과 집계 기간">
     <div id="regions" role="group" aria-label="시도 선택"></div>
+    <label class="include"><input id="mixed" type="checkbox" checked>주상복합 포함</label>
     <div class="time"><span id="range"></span><div id="period" role="group" aria-label="사용승인일 기준">
       <button aria-pressed="true">전체</button><button aria-pressed="false">최근 10년 준공</button>
     </div></div>
   </section>
+  <section id="sets" aria-label="권역과 신도시 선택" hidden></section>
   <div id="status" role="status">K-apt 단지 정보를 불러오고 있습니다.</div>
   <div class="mobile-tabs" role="group" aria-label="보기 전환"><button aria-pressed="true"><svg><use href="#i-map"/></svg>지도</button><button aria-pressed="false"><svg><use href="#i-list"/></svg>순위</button></div>
   <div id="canvas" hidden>
     <section id="atlas" class="panel" aria-label="수도권 지도">
-      <div class="mapHead"><h2>시·군·구별 1위 건설사</h2>
+      <div class="mapHead"><h2 id="mapTitle">시·군·구별 1위 건설사</h2>
         <label class="picker"><svg><use href="#i-pin"/></svg><span>지역 선택</span><svg><use href="#i-arrow"/></svg><select id="district" aria-label="시군구 선택"></select></label>
       </div>
       <button id="leaders" aria-label="현재 지역의 건설사 순위 열기"></button>
@@ -79,7 +81,7 @@
     </section>
   </div>
   <div id="foot"><span>자료 <a href="https://www.data.go.kr/data/15073271/fileData.do" target="_blank" rel="noopener">국토교통부 K-apt</a> · 2026.12.11 기준</span>
-    <span>지도 <a href="https://sgis.kostat.go.kr" target="_blank" rel="noopener">통계청 SGIS</a> · <a href="https://github.com/vuski/admdongkor" target="_blank" rel="noopener">vuski</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> 가공</span>
+    <span>지도 <a href="https://sgis.kostat.go.kr" target="_blank" rel="noopener">통계청 SGIS</a> · <a href="https://github.com/vuski/admdongkor" target="_blank" rel="noopener">vuski</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> 가공 · <a href="https://www.data.go.kr/data/15072165/fileData.do" target="_blank" rel="noopener">국토부 택지지구</a></span>
   </div>
 </main>
 <dialog id="dialog" aria-labelledby="modalTitle">

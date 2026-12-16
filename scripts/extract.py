@@ -58,9 +58,10 @@ def prepare(source, output):
         if province not in REGIONS:
             continue
         by_type[province, category] += 1
-        if category != "아파트":
+        if category not in ("아파트", "주상복합"):
             continue
         item = {key: row.get(header[field], "") for key, field in FIELDS.items()}
+        item["category"] = category
         if not item["code"] or item["code"] in codes:
             raise ValueError("단지코드 누락 또는 중복 " + item["code"])
         codes.add(item["code"])
@@ -70,13 +71,14 @@ def prepare(source, output):
         item["units"] = int(units)
         item["date"] = datetime.datetime.strptime(item["date"], "%Y%m%d").date().isoformat()
         selected.append(item)
-    print("전국", total, "수도권 아파트", len(selected))
+    print("전국", total, "수도권 아파트·주상복합", len(selected))
     for region in REGIONS:
-        local = [r for r in selected if r["province"] == region]
-        print(region, len(local), "단지", sum(r["units"] for r in local), "가구",
-              "0가구 단지", sum(r["units"] == 0 for r in local))
+        for category in ("아파트", "주상복합"):
+            local = [r for r in selected if r["province"] == region and r["category"] == category]
+            print(region, category, len(local), "단지", sum(r["units"] for r in local), "가구",
+                  "0가구 단지", sum(r["units"] == 0 for r in local))
         print({k or "미분류": n for (p, k), n in by_type.items() if p == region})
-    if total != 21828 or len(selected) != 8905:
+    if total != 21828 or collections.Counter(r["category"] for r in selected) != {"아파트": 8905, "주상복합": 729}:
         raise ValueError("예상한 원본 건수와 일치하지 않습니다.")
     output.write_text(json.dumps(selected, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 

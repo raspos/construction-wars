@@ -5,19 +5,43 @@ export const shortName=p=>p==='인천광역시'?'인천':p.slice(0,2)
 export const inPeriod=(a,recent)=>!recent || (a.date>=SINCE && a.date<=AS_OF)
 export const compact=s=>s.normalize('NFKC').toLowerCase().replace(/[\s·.,()\-]/gu,'')
 export const bySize=(a,b)=>b.units-a.units || a.name.localeCompare(b.name,'ko')
+// Use an integer common denominator so that thirds, fifths etc. cannot break ties.
+// 360360 = lcm(1,...,15). Keep the K-apt total as a whole number throughout.
+const scale=360360
+export const formatUnits=value=>value.toLocaleString('ko-KR',{maximumFractionDigits:2})
+export const allocationLabel=r=>r.equal
+  ? `${r.equal.length}사 균등 추정 · 각 1/${r.equal.length} (${formatUnits(100/r.equal.length)}%) · 각 ${formatUnits(r.units/r.equal.length)}가구`
+  : ''
 export function summarize(rows){
   const groups=new Map()
-  let units=0
+  const equal={name:'공동시공 균등 배분',rows:[],units:0}
+  let units=0,assigned=0
   for(const r of rows){
     units+=r.units
-    for(const [name,credit] of r.parts || [[r.builder,r.units]]){
-      if(!groups.has(name)) groups.set(name,{name,units:0,rows:[]})
+    const companies=r.builder===JOINT && !r.parts && r.equal
+    if(companies){
+      if(companies.length<2 || scale%companies.length || new Set(companies).size!==companies.length)
+        throw new Error('잘못된 공동시공 명단 '+r.code)
+      equal.rows.push(r)
+      equal.units+=r.units
+    }
+    const divisor=companies?companies.length:1
+    const parts=companies?companies.map(name=>[name,r.units]):r.parts
+    for(const [name,credit] of parts || [[r.builder,r.units]]){
+      if(!groups.has(name)) groups.set(name,{name,units:0,estimated:0,rows:[]})
       const g=groups.get(name)
-      g.units+=credit
-      g.rows.push(r.parts ? {...r,units:credit,total:r.units} : r)
+      const ticks=credit*(scale/divisor)
+      assigned+=ticks
+      g.units+=ticks
+      if(companies)g.estimated+=ticks
+      g.rows.push(parts ? {...r,units:credit/divisor,total:r.units} : r)
     }
   }
+  if(!Number.isSafeInteger(assigned)||assigned!==units*scale)throw new Error('배분 가구 수 합계 오류')
+  equal.rows.sort(bySize)
   for(const g of groups.values()){
+    g.units/=scale
+    g.estimated/=scale
     g.rows.sort(bySize)
     g.share=units ? g.units/units*100 : 0
   }
@@ -28,17 +52,18 @@ export function summarize(rows){
   const ranked=[...groups.values()].filter(g=>g.units>0).sort(bySize)
   ranked.forEach((g,i)=>{g.rank=i && ranked[i-1].units===g.units ? ranked[i-1].rank : i+1})
   const leaders=ranked.filter(r=>r.rank===1)
-  return {count:rows.length,units,unknown,joint,ranked,leaders,
+  return {count:rows.length,units,unknown,joint,equal,ranked,leaders,
     identified:rows.length-unknown.rows.length,
     rate:rows.length ? 100*(1-unknown.rows.length/rows.length) : null}
 }
 export function coverage(rows) {
   return [...provinces,'수도권'].map(area=>{
     const subset=rows.filter(r=>area==='수도권'||r.province===area)
-    const {count,units,identified,rate,joint,unknown}=summarize(subset)
+    const {count,units,identified,rate,joint,equal,unknown}=summarize(subset)
     return {area,count,units,identified,rate:+rate.toFixed(2),
       missing:unknown.rows.length,missingUnits:unknown.units,
       joint:joint.rows.length,jointUnits:joint.units,
+      equal:equal.rows.length,equalUnits:equal.units,
       zeroUnits:subset.filter(a=>!a.units).length,missingDate:subset.filter(a=>!a.date).length}
   })
 }

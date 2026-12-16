@@ -10,11 +10,34 @@ const targets=rows.filter(x=>x.audit), core=targets.filter(r=>r.audit.scope==='�
 const sum=items=>items.reduce((n,r)=>n+r.units,0)
 const byCode=id=>rows.find(r=>r.code===id)
 
+// 집계 모듈과 독립적으로 단지별 가구 수를 더해 공동 1위까지 검산한다.
+function leaders(records,restore){
+  const groups=new Map()
+  function credit(name,amount){
+    if(name!==JOINT&&name!==UNKNOWN&&amount)groups.set(name,(groups.get(name)||0)+amount)
+  }
+  for(const r of records){
+    if(r.audit&&restore(r))credit(r.audit.before,r.units)
+    else if(r.parts)for(const [name,amount] of r.parts)credit(name,amount)
+    else if(r.builder===JOINT&&r.equal)for(const name of r.equal)credit(name,r.units/r.equal.length)
+    else credit(r.builder,r.units)
+  }
+  const best=Math.max(...groups.values())
+  return new Map([...groups].filter(([,n])=>Math.abs(n-best)<1e-7))
+}
+
+function checkLeaders(actual,expected){
+  assert.deepEqual(new Set(actual.map(g=>g.name)),new Set(expected.keys()))
+  for(const g of actual)assert.ok(Math.abs(g.units-expected.get(g.name))<1e-7,g.name)
+}
+
 test('시공사 원문·시행사·근거·검토 결과가 코드별 검토 목록과 일치한다',()=>{
   assert.deepEqual([targets.length,sum(targets),core.length,sum(core)],[385,387060,333,335163])
   assert.deepEqual(['자료 확인','포털 일치','보류'].map(b=>core.filter(r=>r.audit.basis===b).length),[40,145,148])
   assert.equal(core.filter(r=>r.audit.naver!=='동일 단지 미확인'&&r.audit.kb!=='동일 단지 미확인').length,260)
-  assert.deepEqual([summarize(core).joint.units,summarize(core).unknown.units],[66509,170704])
+  const {joint,equal,unknown}=summarize(core)
+  assert.deepEqual([joint.units+equal.units,unknown.units],[66509,170704])
+  assert.equal(equal.units,sum(core.filter(r=>r.builder===JOINT&&r.equal&&!r.parts)))
   assert.equal(targets.length,Object.keys(reviews).length)
   for(const r of targets){
     const a=r.audit
@@ -70,9 +93,14 @@ test('재조사·기관 필터는 단지 목록만 좁히고 원래의 지역 �
   assert.equal(byCode('A44376001').builder,'계룡건설산업')
   for(const r of added) assert.equal(r.audit.basis,'자료 확인')
   for (const recent of [false,true]){
-    const initial=rows.map(x=>x.audit?.followUp?{...x,builder:UNKNOWN,parts:undefined}:x)
-    const leaders=d=>new Map(compareDistricts(d,recent).map(x=>[x.id,x.after.map(g=>g.name)]))
-    assert.deepEqual(leaders(initial),leaders(rows))
+    const areas=compareDistricts(rows,recent)
+    for(const [query,filter] of [['','new'],['SH','held'],['LH','docs']]){
+      for(const place of findPlaces(areas,query,false,filter)){
+        const subset=rows.filter(r=>r.area===place.id&&inPeriod(r,recent))
+        assert.equal(place.count,subset.length)
+        checkLeaders(place.after,leaders(subset,()=>false))
+      }
+    }
   }
 })
 
@@ -93,31 +121,36 @@ test('SH 원문 40개와 기관·민간 복수 기록을 구분하고 발주자�
   assert.equal(summarize([byCode('A40585008'),byCode('A40573603')]).units,1252)
 })
 
+test('보정 전후 모두 공동시공이면 조사로 새로 얻은 명단만 보정 전에서 제외한다',()=>{
+  const helio=byCode('A10025850')
+  const reviewed={...helio,code:'test',units:8000,equal:['가건설','나건설'],
+    audit:{before:JOINT,basis:'자료 확인',scope:'연관'}}
+  const [district]=compareDistricts([helio,reviewed],false)
+  checkLeaders(district.before,new Map(helio.equal.map(name=>[name,3170])))
+  checkLeaders(district.after,new Map([['가건설',4000],['나건설',4000]]))
+  assert.equal(district.changed,true)
+})
+
 test('같은 모집단에서 시공사 대조 효과와 보류 물량 제외 효과를 구별한다',()=>{
   for(const recent of [false,true]){
     const period=rows.filter(x=>inPeriod(x,recent))
-    const [first]=summarize(period).leaders
-    assert.deepEqual([first.name,first.units],recent?['GS건설',126734]:['현대건설',221411])
+    checkLeaders(summarize(period).leaders,leaders(period,()=>false))
     for(const retain of [false,true]){
       const list=compareDistricts(rows,recent,retain)
       assert.equal(list.length,83)
       assert.equal(list.reduce((s,x)=>s+x.count,0),period.length)
-      assert.equal(list.filter(x=>x.changed).length,recent?0:retain?12:16)
+      let changes=0
       for(const district of list){
         const records=period.filter(x=>x.area===district.id)
-        for(const mode of ['before','after']){
-          const groups=new Map()
-          for(const r of records){
-            const before=mode==='before'||(retain&&r.audit?.basis==='보류')
-            const credits=before&&r.audit?[[r.audit.before,r.units]]:r.parts||[[r.builder,r.units]]
-            for(const [builder,amount] of credits){
-              if(builder!==JOINT&&builder!==UNKNOWN&&amount)groups.set(builder,(groups.get(builder)||0)+amount)
-            }
-          }
-          const best=Math.max(...groups.values())
-          assert.deepEqual(new Map(district[mode].map(g=>[g.name,g.units])),new Map([...groups].filter(([,n])=>n===best)))
-        }
+        const before=leaders(records,()=>true)
+        const after=leaders(records,r=>retain&&r.audit.basis==='보류')
+        checkLeaders(district.before,before)
+        checkLeaders(district.after,after)
+        const changed=before.size!==after.size||[...before.keys()].some(name=>!after.has(name))
+        assert.equal(district.changed,changed,district.id)
+        if(changed)changes++
       }
+      assert.equal(list.filter(x=>x.changed).length,changes)
     }
   }
 })

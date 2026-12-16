@@ -21,11 +21,33 @@ const make=(tag,params,parent)=>{
   return el
 }
 const el=id=>document.getElementById(id)
-const fmt=n=>n.toLocaleString('ko-KR')
-export function atlas(features,onSelect){
+const fmt=n=>n.toLocaleString('ko-KR',{maximumFractionDigits:2})
+export function atlas(features,onSelect,towns=[]){
   const svg=el('map'), tip=el('tip'),host=el('viewport')
   let scale=1,zoom=1,cx=0,cy=0,w=0,h=0,selected='',province='',current
-  const layer=make('g',{},svg),labels=make('g',{'pointer-events':'none'},svg)
+  const layer=make('g',{},svg),overlay=make('g',{class:'town-layer'},svg),labels=make('g',{'pointer-events':'none'},svg)
+  const stripes=make('defs',{},svg)
+  function districtFill(p,leaders){
+    if(leaders.length<2)return p.fill
+    const id='tie-'+p.code
+    const pattern=make('pattern',{id,width:leaders.length*6,height:6,patternUnits:'userSpaceOnUse'},stripes)
+    leaders.forEach((g,i)=>make('rect',{x:i*6,y:0,width:6.1,height:6.1,fill:color(g.name)},pattern))
+    return 'url(#'+id+')'
+  }
+  let group=null,outline=null
+  const townLabel=make('text',{'text-anchor':'middle','dominant-baseline':'central',class:'active','font-size':15},labels)
+  const activePin=p=>group?group.includes(p.code):selected===p.code
+  const outlines=towns.map(({properties,geometry})=>{
+    const points=[]
+    const polys=geometry.type==='Polygon'?[geometry.coordinates]:geometry.coordinates
+    const path=polys.flat().map(ring=>'M'+ring.map(coord=>{
+      const point=project(coord)
+      points.push(point)
+      return point.join(',')
+    }).join('L')+'Z').join('')
+    const xs=points.map(p=>p[0]),ys=points.map(p=>p[1])
+    return {key:properties.key,path,x0:Math.min(...xs),x1:Math.max(...xs),y0:Math.min(...ys),y1:Math.max(...ys)}
+  })
   const featuresByCode=new Map()
   const pins=features.map(({properties:p,geometry})=>{
     const polys=geometry.type==='Polygon'?[geometry.coordinates]:geometry.coordinates
@@ -66,7 +88,7 @@ export function atlas(features,onSelect){
   function fit(list,limit=15){
     const a=Math.min(...list.map(p=>p.x0)),b=Math.max(...list.map(p=>p.x1))
     const c=Math.min(...list.map(p=>p.y0)),d=Math.max(...list.map(p=>p.y1))
-    zoom=Math.max(1,Math.min(limit,Math.min((w-26)/(b-a),(h-28)/(d-c))/base()*(list.length===1?.61:1)))
+    zoom=Math.max(1,Math.min(limit,Math.min((w-26)/(b-a),(h-28)/(d-c))/base()*(list===outline ? .82 : list.length===1 ? .61 : 1)))
     cx=(a+b)/2;cy=(c+d)/2
     draw()
   }
@@ -74,11 +96,21 @@ export function atlas(features,onSelect){
     if(!w || !h)return
     hide()
     scale=base()*zoom
+    for(const pattern of stripes.children)pattern.setAttribute('patternTransform',`rotate(35) scale(${1/scale})`)
     cx=Math.min(88,Math.max(-223,cx));cy=Math.min(88,Math.max(-84,cy))
     layer.setAttribute('transform',`translate(${w/2-cx*scale} ${h/2-cy*scale}) scale(${scale})`)
+    overlay.setAttribute('transform',layer.getAttribute('transform'))
     const shown=[]
-    for(const p of [...pins].sort((a,b)=>Number(b.code===selected)-Number(a.code===selected))){
-      const [x,y]=screen(p.center),active=selected===p.code
+    townLabel.style.display=outline?'':'none'
+    if(outline){
+      const first=outline[0]
+      const [tx,ty]=screen([(first.x0+first.x1)/2,(first.y0+first.y1)/2])
+      townLabel.setAttribute('x',tx)
+      townLabel.setAttribute('y',ty)
+      shown.push([tx,ty,52])
+    }
+    for(const p of [...pins].sort((a,b)=>Number(activePin(b))-Number(activePin(a)))){
+      const [x,y]=screen(p.center),active=activePin(p)&&!outline
       let name=p.name.split(' ').at(-1)
       if(zoom<2.4&&name.endsWith('시'))name=name.slice(0,-1)
       const font=active?14:w<460?11:12
@@ -90,28 +122,40 @@ export function atlas(features,onSelect){
       shown.push([x,y,half]);p.label.textContent=name
       p.label.setAttribute('x',x);p.label.setAttribute('y',y)
       p.label.setAttribute('font-size',font)
-      p.label.setAttribute('class',active?'active':(province && province!==p.sido?'dim':''))
+      p.label.setAttribute('class',active?'active':(group||province && province!==p.sido?'dim':''))
     }
     let km=[50,20,10,5,2,1,.5].find(n=>n*scale<68)||.5
     el('scale').textContent=km<1?'500 m':km+' km';el('scale').style.width=km*scale+'px'
     el('plus').disabled=zoom>=20;el('minus').disabled=zoom<=1
   }
-  function update(data,scope,focus){
+  function update(data,scope,focus,leader){
     current=data;selected=scope.area;province=scope.province
+    group=scope.areas
+    outline=scope.group?.codes?outlines.filter(t=>t.key===scope.key):null
+    if(!outline?.length)outline=null
+    townLabel.textContent=outline?scope.label:''
+    overlay.replaceChildren()
+    stripes.replaceChildren()
+    svg.classList.toggle('town-view',!!outline)
+    if(outline)for(const item of outline){
+      const shape=make('path',{d:item.path,'fill-rule':'evenodd',fill:color(leader),'aria-label':scope.label},overlay)
+      shape.addEventListener('click',()=>{if(!moved)el('leaders').click()})
+      shape.addEventListener('pointermove',hide)
+    }
     for(const p of pins){
       const stats=current.get(p.code),first=stats.leaders[0],area=p.area
       p.fill=color(first?.name)
-      p.summary=first?stats.leaders.map(g=>g.name).join(' · ')+'  '+fmt(first.units)+'가구  '+first.share.toFixed(1)+'%':'순위 없음'
-      area.setAttribute('fill',p.fill)
+      p.summary=first?(stats.leaders.length>1?'공동 1위 · ':'')+stats.leaders.map(g=>g.name).join(' · ')+'  '+fmt(first.units)+'가구  '+first.share.toFixed(1)+'%'+(first.estimated?' · 추정 포함':''):'순위 없음'
+      area.setAttribute('fill',districtFill(p,stats.leaders))
       area.setAttribute('aria-label',p.sido+' '+p.name+' '+p.summary)
-      area.setAttribute('aria-pressed',String(selected===p.code))
-      area.setAttribute('class',selected===p.code?'selected':(selected||province&&p.sido!==province)?'muted':'')
-      if(selected===p.code)layer.append(area)
+      area.setAttribute('aria-pressed',String(activePin(p)&&!outline))
+      area.setAttribute('class',outline?'muted':activePin(p)?'selected':(group||selected||province&&p.sido!==province)?'muted':'')
+      if(activePin(p))layer.append(area)
     }
     if(focus) center()
     else draw()
   }
-  function center(){fit(selected?[featuresByCode.get(selected)]:province?pins.filter(p=>p.sido===province):pins)}
+  function center(){fit(outline||(group?pins.filter(activePin):selected?[featuresByCode.get(selected)]:province?pins.filter(p=>p.sido===province):pins),outline?20:15)}
   function resize(){
     if(!host.clientWidth)return
     const before=w;w=host.clientWidth;h=host.clientHeight

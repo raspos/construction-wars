@@ -1,4 +1,4 @@
-import {summarize,inPeriod,provinces,AS_OF,SINCE,JOINT,UNKNOWN} from './stats.mjs'
+import {formatUnits,allocationLabel,summarize,inPeriod,provinces,AS_OF,SINCE,JOINT,UNKNOWN} from './stats.mjs'
 import {atlas,color} from './map.mjs'
 import {indexAreas,setupSearch} from './search.mjs'
 import {about,sourceLink} from './sources.mjs'
@@ -6,7 +6,7 @@ import {about,sourceLink} from './sources.mjs'
 const $=id=>document.getElementById(id)
 const html=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const icon=id=>`<svg aria-hidden="true"><use href="#i-${id}"/></svg>`
-const num=n=>n.toLocaleString('ko-KR'), date=d=>d.replaceAll('-','.')
+const num=formatUnits, date=d=>d.replaceAll('-','.')
 const percent=p=>p>0&&p<.05?'&lt;0.1%':p.toFixed(1)+'%'
 const swatch=name=>`<i class="swatch" style="background:${color(name)}"></i>`
 const chosen=(root,i)=>Array.from(root.children).forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)))
@@ -30,9 +30,13 @@ $('theme').onclick=()=>{
   localStorage.setItem('cw-theme',document.documentElement.dataset.theme)
 }
 function syncURL(){
-  $('audit').href=recent?'./audit.html?years=10':'./audit.html'
+  const audit=new URL('./audit.html',location.href)
+  if(recent)audit.searchParams.set('years','10')
+  if(!$('mixed').checked)audit.searchParams.set('housing','apt')
+  $('audit').href=audit
   const u=new URL(location.href)
   u.search=''
+  if(!$('mixed').checked)u.searchParams.set('housing','apt')
   if(scope.key)u.searchParams.set('region',scope.key)
   if(recent)u.searchParams.set('years','10')
   if(openApt)u.searchParams.set('apt',openApt)
@@ -79,7 +83,11 @@ function render(refocus){
   chosen($('regions'),provinces.indexOf(scope.province)+1)
   chosen($('period'),n)
   $('district').value=scope.area
-  geoMap.update(districtStats[n],scope,refocus)
+  const group=scope.group,town=!!group?.codes
+  for(const b of $('sets').querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.dataset.region===scope.key))
+  $('map').setAttribute('aria-label',town?scope.label+' 사업지구 경계':'시군구별 1위 시공사 지도')
+  $('mapTitle').textContent=town?scope.label+' 경계':group?scope.label+' · 구별 1위':'시·군·구별 1위 건설사'
+  geoMap.update(districtStats[n],scope,refocus,stats.leaders[0]?.name)
   $('leaders').innerHTML=stats.ranked.length?stats.ranked.slice(0,3).map(g=>
     `<span><b style="border-color:${color(g.name)}">${g.rank}위 ${html(g.name)}</b>${num(g.units)}가구</span>`).join(''):'이 기간에는 순위가 없습니다.'
   $('leaders').onclick=()=>tab(1)
@@ -87,26 +95,29 @@ function render(refocus){
   const parent=scope.parent
   const crumb=parent?`<button class="back" data-region="${html(parent.key)}">${icon('arrow')}${html(parent.label)}</button>`:''
   $('rankHead').innerHTML=`<div class="heading"><h2>${html(scope.label)}</h2>${crumb}</div>
+    ${group?`<div class="membership">${html(group.districts?.join(' · ')||group.label+' 사업지구')}<button id="members">범위 보기 ${icon('arrow')}</button></div>`:''}
     <div class="summary">${num(stats.count)}개 단지 <em>·</em> <b>${num(stats.units)}가구</b>
     <button class="see" id="see" ${stats.count?'':'disabled'}>단지 목록 ${icon('arrow')}</button></div>
     <div class="compare">${pair.map((v,i)=>`<span class="${i===n?'now':''}">${i?'최근 10년':'전체'} 1위 <strong>${html(v.leaders.map(g=>g.name).join(' · ')||'없음')}</strong></span>`).join(icon('arrow'))}</div>`
+  $('see').onclick=()=>list()
+  if(group)$('members').onclick=()=>membership(group)
   table()
   syncURL()
 }
 function table(){
   const max=stats.ranked[0]?.units,regional=scope.level>=2
-  const head=`<div class="cols"><span>순위</span><span>건설사</span><span>시공 가구 수</span><span>점유율</span></div>`
+  const head=(stats.equal.rows.length?`<button class="split-note" data-group="-3">공동시공 ${num(stats.equal.rows.length)}단지 균등 추정 포함 ${icon('arrow')}</button>`:'')+`<div class="cols"><span>순위</span><span>건설사</span><span>시공 가구 수</span><span>점유율</span></div>`
   const groups=stats.ranked.slice(0,visible).map((g,i)=>`<button class="line" data-group="${i}" style="--ink:${color(g.name)};--size:${100*g.units/max}%">
     <span class="pos">${g.rank}</span>
     <span class="company">${html(g.name)}</span><b>${num(g.units)}</b><span class="pct">${percent(g.share)}</span>${icon('arrow')}
     <span class="bar"><i></i></span>${regional?`<small>대표 단지 · ${html(g.rows[0].name)}</small>`:''}
   </button>`).join('')
-  const other=[stats.joint,stats.unknown].map((g,i)=>`<button class="other" data-group="${i?-2:-1}" ${g.rows.length?'':'disabled'}><span>${g.name}</span><b>${num(g.units)}가구</b>${icon('arrow')}</button>`).join('')
+  const other=[stats.joint,stats.unknown].map((g,i)=>`<button class="other" data-group="${i?-2:-1}" ${g.rows.length?'':'disabled'}><span>${i?g.name:'공동시공 미배분'}</span><b>${num(g.units)}가구</b>${icon('arrow')}</button>`).join('')
   const empty=stats.count?'개별 시공사에 배분할 수 있는 가구가 없습니다.':'이 지역에는 해당 기간에 사용승인을 받은 단지가 없습니다.'
   $('board').innerHTML=`${groups?head+groups:`<div class="empty">${empty}${recent?'<button id="showAll">전체 기간 보기</button>':''}</div>`}
     ${stats.ranked.length>8?`<button class="more" id="more">${visible<stats.ranked.length?'순위 더 보기':'접기'} ${icon('arrow')}</button>`:''}
     <div class="others">${other}</div>
-    <p class="note">점유율은 선택한 지역·기간의 모든 가구를 기준으로 계산했습니다. 공동시공 중 배분할 수 없는 가구와 시공사 미확인 가구는 순위에서 제외했습니다.</p>`
+    <p class="note">점유율은 미배분·미확인 가구까지 포함한 전체 가구 기준입니다. 공동시공은 확인된 담당 가구 수를 우선하고, 참여사만 확인된 곳은 똑같이 나눠 추정했습니다.</p>`
   if($('more'))$('more').onclick=()=>{
     const less=visible>=stats.ranked.length
     visible=less?8:visible+20;table()
@@ -117,32 +128,52 @@ function table(){
 const keyItems=()=>{
   const counts=new Map()
   for(const s of districtStats[+recent].values()){
-    const name=s.leaders[0]?.name||''
-    counts.set(name,(counts.get(name)||0)+1)
+    const names=s.leaders.length?s.leaders.map(g=>g.name):['']
+    for(const name of names)counts.set(name,(counts.get(name)||0)+1)
   }
   const first=summarize(rows.filter(r=>inPeriod(r,recent))).ranked
   return [...first.map(g=>g.name).filter(n=>counts.has(n)),...(counts.has('')?['']:[])].map(name=>({name,count:counts.get(name)}))
 }
+function membership(g){
+  const towns=g.codes
+  const checked=towns?scope.rows.filter(r=>g.checked.includes(r.code)).length:0
+  const items=scope.areas.map(id=>[id,scope.rows.filter(r=>r.area===id&&inPeriod(r,recent))])
+  popup(g.label+' 집계 범위',`<p>${towns?html(g.rule):html(g.districts.join(' · '))+'의 전체 단지를 합산했습니다. 다른 권역에 속한 단지도 이 권역 안에서는 한 번만 셉니다.'}</p>
+    <p>${recent?'최근 10년':'전체 기간'} · ${$('mixed').checked?'주상복합 포함':'아파트만'}</p>
+    ${items.map(([id,items])=>`<div class="area-row"><strong>${html(districts.get(id).name)}</strong><span>${items.length}단지 · ${num(summarize(items).units)}가구</span></div>`).join('')}
+    ${towns?`<p>현재 주택 유형의 전체 기간 ${scope.rows.length}단지 중 ${checked}곳은 주소·가구 수로 대조한 단지 좌표가 국토부 사업지구 안에 있습니다. 나머지 ${scope.rows.length-checked}곳은 주소·사업 자료 기준입니다. 일부 단지가 누락되거나 경계와 다를 수 있습니다.</p>
+    <p class="source"><a target="_blank" rel="noopener" href="https://www.data.go.kr/data/15072165/fileData.do">국토교통부 지구경계 ↗</a><br>${sourceLinks(g.links)}</p>`:''}`)
+}
+function sourceLinks(links=[]){
+  return links.filter(([,u])=>/^https?:\/\//.test(u)).map(([t,u])=>`<a target="_blank" rel="noopener noreferrer" href="${html(u)}">${html(t)} ↗</a>`).join(' · ')
+}
 function legend(){
+  if(scope.group?.codes){
+    const first=stats.leaders[0]
+    $('key').innerHTML=`<span>${swatch(first?.name)}${html(stats.leaders.map(g=>g.name).join(' · ')||'순위 없음')} ${first?'1위':''}</span><button id="legend">사업지구 범위 ${icon('arrow')}</button>`
+    $('legend').onclick=()=>membership(scope.group)
+    return
+  }
   $('key').innerHTML=keyItems().slice(0,6).map(({name})=>`<span>${swatch(name)}${html(name)}</span>`).join('')+
     `<button id="legend">전체 범례 ${icon('arrow')}</button>`
   $('legend').onclick=()=>{
     const data=districtStats[+recent]
-    popup('시·군·구 1위 건설사',`<p>${recent?'최근 10년':'전체 기간'} · 건설사별로 1위를 차지한 지역입니다.</p>`+
+    popup('시·군·구 1위 건설사',`<p>${recent?'최근 10년':'전체 기간'} · 공동 1위 지역은 빗금으로 표시하며 각 회사에 포함합니다.</p>`+
       keyItems().sort((a,b)=>b.count-a.count).map(({name,count})=>
         `<div class="legendGroup"><strong>${swatch(name)}${html(name||'순위 없음')}</strong> ${count}곳<div>${
-          [...data].filter(([,s])=>(s.leaders[0]?.name||'')===name).map(([id])=>`<button data-region="${id}">${html(districts.get(id).name)}</button>`).join('')}</div></div>`).join(''))
+          [...data].filter(([,s])=>name?s.leaders.some(g=>g.name===name):!s.leaders.length).map(([id])=>`<button data-region="${id}">${html(districts.get(id).name)}</button>`).join('')}</div></div>`).join(''))
   }
 }
 function list(group){
   const items=group?.rows||scope.rows.filter(a=>inPeriod(a,recent)).sort((a,b)=>b.units-a.units)
-  const title=group?.name||scope.label+' 단지 목록'
+  const title=group===stats.joint?'공동시공 미배분':group?.name||scope.label+' 단지 목록'
   popup(title,`<p>${html(scope.label)} · ${recent?'최근 10년':'전체'} · ${num(items.length)}개 단지 · ${num(group?.units??stats.units)}가구</p>
+    ${group===stats.equal?'<p>담당 가구 수가 공개되지 않은 곳은 전체 가구를 참여사 수로 나눴습니다. 아래는 각 단지의 총가구 수입니다.</p>':group?.estimated?`<p>이 중 공동시공 균등 배분 추정치는 ${num(group.estimated)}가구입니다.</p>`:''}
     <div class="list-title">가구 수가 많은 단지부터 표시합니다.</div><div id="entries"></div>
     <button class="more" id="moreApts">단지 더 보기</button>`)
   let offset=0
   function next(){
-    $('entries').insertAdjacentHTML('beforeend',items.slice(offset,offset+40).map(a=>`<button class="entry" data-apt="${a.code}"><span>${html(a.name)}<small>${html(index.apartments.get(a.code).label)} · ${a.date.slice(0,4)}년</small></span><b>${a.total?'분담 ':''}${num(a.units)}가구</b>${icon('arrow')}</button>`).join(''))
+    $('entries').insertAdjacentHTML('beforeend',items.slice(offset,offset+40).map(a=>`<button class="entry" data-apt="${a.code}"><span>${html(a.name)}<small>${html(index.apartments.get(a.code).label)} · ${a.category} · ${a.date.slice(0,4)}년</small></span><b>${a.equal&&a.total?'추정 ':a.total?'분담 ':''}${num(a.units)}가구</b>${icon('arrow')}</button>`).join(''))
     offset+=40;$('moreApts').hidden=offset>=items.length
   }
   $('moreApts').onclick=next;next()
@@ -150,16 +181,21 @@ function list(group){
 function detail(code){
   const {r,node,base}=index.apartments.get(code)
   openApt=code;syncURL()
-  const val=r.parts?r.parts.map(([name,u])=>name+' '+u+'가구').join(' · '):r.builder
-  const lines=[['단지코드',r.code],['총 가구 수',num(r.units)+'가구'],['사용승인일',date(r.date)],['법정동·리',[r.eup,r.dong||'(동·리 미기재)'].filter(Boolean).join(' ')],['법정동 주소',r.address],['도로명 주소',r.road||'미기재'],['시공사 원문',r.raw.trim()?r.raw:'(공란)'],['집계 표기',val]]
+  const val=r.parts?r.parts.map(([name,u])=>name+' '+num(u)+'가구').join(' · '):r.equal?r.equal.join(' · '):r.builder
+  const lines=[['단지코드',r.code],['단지분류',r.category],['총 가구 수',num(r.units)+'가구'],['사용승인일',date(r.date)],['법정동·리',[r.eup,r.dong||'(동·리 미기재)'].filter(Boolean).join(' ')],['법정동 주소',r.address],['도로명 주소',r.road||'미기재'],['시공사 원문',r.raw.trim()?r.raw:'(공란)'],['집계 표기',val]]
+  const town=[...index.regions.values()].find(n=>n.group?.codes?.includes(code))
+  if(town)lines.push(['신도시',town.label+' · '+(town.group.checked.includes(code)?'좌표 대조':'주소·사업 자료 대조')])
   popup(r.name,`<p>${html(node.label)}</p>${!inPeriod(r,recent)?'<div class="alert">최근 10년 준공 집계에 포함되지 않은 단지입니다.</div>':''}
     <dl>${lines.map(([k,v])=>`<dt>${k}</dt><dd>${html(v)}</dd>`).join('')}</dl>
-    ${r.builder===JOINT?'<p>회사별 담당 가구 수를 확인할 수 없어 공동시공으로 한 번만 합산했습니다.</p>':''}
-    ${r.audit?auditDetail(r):r.builder===UNKNOWN?'<p>원자료만으로 시공사를 특정하기 어려워 미확인으로 분류했습니다.</p>':''}
+    ${r.equal?`<div class="allocation"><strong>공동시공 · ${allocationLabel(r)}</strong><p>담당 가구 수가 확인되지 않아 ${num(r.units)}가구를 똑같이 나눴습니다. 순위는 반올림 전 값으로 계산합니다.</p></div>`:r.builder===JOINT?'<p>참여 명단이나 시공 범위가 불명확해 공동시공 미배분으로 남겼습니다.</p>':''}
+    ${r.jointNote||r.mixedReview?`<section class="audit-note"><h3>${r.mixedReview?'주상복합 시공사 대조':r.parts?'공구·동별 배분 근거':'공동시공 판단 근거'}</h3><p>${html(r.jointNote||r.mixedReview.note)}</p><p>${sourceLinks(r.jointLinks||r.mixedReview?.links)}</p></section>`:''}
+    ${['A10026126','A41576917'].includes(r.code)?`<p class="alert">K-apt 2026년 10월 관리비 공개표에는 ${r.code==='A10026126'?393:559}가구입니다. 이 지도는 기준 자료인 단지 기본정보의 ${r.units}가구를 유지했습니다. <a href="https://www.k-apt.go.kr/cmmn/introMmentPop.do?bjdCode=41&amp;searchOccuDate=202610&amp;upYn=Y" target="_blank" rel="noopener">관리비 공개표 ↗</a></p>`:''}
+    ${r.audit?auditDetail(r):r.builder===UNKNOWN?`<p>${html(r.unknownNote||'원자료만으로 시공사를 특정하기 어려워 미확인으로 분류했습니다.')}</p>`:''}
     ${!r.units?'<p>원자료에 0가구로 기재된 단지입니다.</p>':''}
     <p class="source">출처 · ${sourceLink}<br>해당 파일에서 단지코드로 원문을 대조할 수 있습니다.</p>
     <div class="actions"><button data-region="${node.key}">${html(node.label.split(' ').at(-1))} 순위</button>
     <button data-region="${base.key}">${html(districts.get(r.area).name)} 순위</button>
+    ${town?`<button data-region="${town.key}">${html(town.label)} 순위</button>`:''}
     <button id="aptShare">${icon('share')} 링크</button></div>`)
   $('aptShare').onclick=share
 }
@@ -171,7 +207,7 @@ function auditDetail(r){
     <p>${html(a.reason)}</p>
     <p>네이버페이 · ${html(a.naver)}<br>KB부동산 · ${html(a.kb)}</p>
     <p>${a.links.map(([name,url])=>`<a href="${html(url)}" target="_blank" rel="noopener noreferrer">${html(name)} ↗</a>`).join(' · ')}</p>
-    <a href="./audit.html?q=${encodeURIComponent(r.district)}${recent?'&years=10':''}">이 지역의 보정 전후 1위 보기 →</a></section>`
+    <a href="./audit.html?q=${encodeURIComponent(r.district)}${recent?'&years=10':''}${$('mixed').checked?'':'&housing=apt'}">이 지역의 보정 전후 1위 보기 →</a></section>`
 }
 document.addEventListener('click',e=>{
   const b=e.target.closest('button')
@@ -179,29 +215,45 @@ document.addEventListener('click',e=>{
   const {group,apt,region}=b.dataset
   if(region!==undefined)select(index.regions.get(region))
   if(apt)detail(apt)
-  if(group!==undefined)list(+group===-1?stats.joint:+group===-2?stats.unknown:stats.ranked[+group])
+  if(group!==undefined)list(+group===-3?stats.equal:+group===-1?stats.joint:+group===-2?stats.unknown:stats.ranked[+group])
 })
 function setPeriod(value){recent=value;visible=8;render(false)}
 async function init(){
-  const [apts,geo]=await Promise.all([read('apartments.json'),read('districts.geojson')])
-  rows=apts;districts=new Map(geo.features.map(f=>[f.properties.code,f.properties]))
-  index=indexAreas(rows,districts)
-  for(const n of [0,1])districtStats.push(new Map([...districts.keys()].map(id=>[id,summarize(index.regions.get(id).rows.filter(r=>inPeriod(r,n)))])))
+  const [apts,geo,sets,towns]=await Promise.all([read('apartments.json'),read('districts.geojson'),read('groups.json'),read('towns.geojson')])
+  districts=new Map(geo.features.map(f=>[f.properties.code,f.properties]))
   const params=new URLSearchParams(location.search)
+  $('mixed').checked=params.get('housing')!=='apt'
+  recent=params.get('years')==='10'
+  function reload(){
+    rows=$('mixed').checked?apts:apts.filter(r=>r.category==='아파트')
+    index=indexAreas(rows,districts,sets)
+    districtStats.length=0
+    for(const n of [0,1])districtStats.push(new Map([...districts.keys()].map(id=>[id,summarize(index.regions.get(id).rows.filter(r=>inPeriod(r,n)))])))
+    $('total').textContent=num(summarize(rows).units)
+    $('housing').textContent=$('mixed').checked?'아파트·주상복합':'아파트'
+    const places=['','11','41','28'].map(k=>index.regions.get(k))
+    $('regions').innerHTML=places.map(p=>`<button>${p.label}</button>`).join('')
+    Array.from($('regions').children).forEach((b,i)=>b.onclick=()=>select(places[i],false))
+  }
+  reload()
   const apt=index.apartments.get(params.get('apt'))
   scope=index.regions.get(params.get('region'))||apt?.node||index.regions.get('')
-  recent=params.get('years')==='10'
-  $('total').textContent=num(summarize(rows).units)
-  const places=[index.regions.get(''),...provinces.map(p=>[...index.regions.values()].find(a=>a.level===1&&a.province===p))]
-  $('regions').innerHTML=places.map(p=>`<button>${p.label}</button>`).join('')
-  Array.from($('regions').children).forEach((b,i)=>b.onclick=()=>select(places[i],false))
+  $('sets').innerHTML=['서울 권역','신도시'].map((title,i)=>`<div role="group" aria-label="${title}"><strong>${title}</strong>${Object.entries(sets).filter(([,g])=>i?g.codes:g.districts).map(([key,g])=>`<button data-region="${key}" aria-pressed="false">${html(g.label.replace('신도시',''))}</button>`).join('')}</div>`).join('')
+  $('sets').hidden=false
   Array.from($('period').children).forEach((b,i)=>b.onclick=()=>setPeriod(!!i))
   $('district').innerHTML='<option value="">수도권 전체</option>'+provinces.map(p=>`<optgroup label="${p}">${[...districts.values()].filter(d=>d.sido===p).sort((a,b)=>a.name.localeCompare(b.name,'ko')).map(d=>`<option value="${d.code}">${d.name}</option>`).join('')}</optgroup>`).join('')
   $('district').onchange=e=>select(index.regions.get(e.target.value))
-  $('about').onclick=()=>popup('집계 기준과 출처',about(rows))
+  $('about').onclick=()=>popup('집계 기준과 출처',about(apts))
   $('status').hidden=true;$('canvas').hidden=false
-  geoMap=atlas(geo.features,id=>select(index.regions.get(id)))
-  $('query').disabled=false;setupSearch(index,select,detail);tab(scope.level>1&&mobile()?1:0)
+  geoMap=atlas(geo.features,id=>select(index.regions.get(id)),towns.features)
+  const resetSearch=setupSearch(index,select,detail)
+  $('mixed').onchange=()=>{
+    const key=scope.key,parent=scope.parent?.key
+    reload()
+    resetSearch(index)
+    select(index.regions.get(key)||index.regions.get(parent)||index.regions.get(''),false)
+  }
+  tab(scope.level>1&&mobile()?1:0)
   render(true)
   if(apt)detail(apt.r.code)
 }

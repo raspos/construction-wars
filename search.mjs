@@ -1,7 +1,7 @@
 import { compact, shortName } from './stats.mjs'
 
 // Keep identically named neighborhoods in different districts separate.
-export function indexAreas(rows, districts) {
+export function indexAreas(rows, districts, sets={}) {
   const regions = new Map()
   const apartments = new Map()
   function add(key, label, level, parent, province = parent.province, area = parent.area) {
@@ -24,6 +24,15 @@ export function indexAreas(rows, districts) {
     for (let n = node; n; n = n.parent) n.rows.push(r)
     apartments.set(r.code, {r, base, node, label: node.label})
   }
+  // Keep overlapping editorial groups outside the administrative tree.
+  for (const [key,group] of Object.entries(sets)) {
+    const labels=group.districts
+    const node=add(key,group.label,2,root,labels?'서울특별시':'경기도','')
+    node.group=group
+    node.rows=labels?rows.filter(x=>x.province==='서울특별시' && labels.includes(x.district))
+                    :group.codes.map(code=>apartments.get(code)?.r).filter(Boolean)
+    node.areas=[...new Set(node.rows.map(x=>x.area))]
+  }
   return {regions, apartments}
 }
 
@@ -37,8 +46,8 @@ export function createSearch({regions, apartments}) {
     const name = compact(node.label.split(' ').at(-1))
     const where = compact(node.label)
     const size = node.rows.length
-    entries.push({node, name, where, size, text: where,
-      title: node.label, subtitle: '지역 · ' + size.toLocaleString('ko-KR') + '개 단지'})
+    entries.push({node, name, where, size, text: where+' '+compact(node.group?.alias||''),
+      title: node.label, subtitle: (node.group?(node.group.districts?'서울 권역':'신도시'):'지역')+' · ' + size.toLocaleString('ko-KR') + '개 단지'})
   }
   for (const {r, label, node} of apartments.values()) {
     const name = compact(r.name)
@@ -58,7 +67,8 @@ export function createSearch({regions, apartments}) {
       const {name, where, text, code} = item
       if (aptOnly && !code) continue
       let score
-      if (code?.toLowerCase() === q || name === query || (!code && where === q)) score = 0
+      if (item.node.group?.codes && item.title.replace(/신도시$/, '')===q) score = 0
+      else if (code?.toLowerCase() === q || name === query || (!code && where === q)) score = 0
       else if (name === q || (!code && where.endsWith(q)) || (code && name === q + '아파트')) score = 1
       else if (!code && name.startsWith(q)) score = 2
       else if (name.startsWith(q)) score = 3
@@ -76,7 +86,7 @@ export function createSearch({regions, apartments}) {
 export function setupSearch(index, select, detail) {
   const query = document.querySelector('#query')
   const hits = document.querySelector('#hits')
-  const search = createSearch(index)
+  let search = createSearch(index)
   let active = -1
   function close() {
     hits.hidden = true
@@ -159,4 +169,5 @@ export function setupSearch(index, select, detail) {
   }
   document.addEventListener('pointerdown', dismiss)
   document.addEventListener('focusin', dismiss)
+  return next=>{close();search=createSearch(next);query.value=''}
 }

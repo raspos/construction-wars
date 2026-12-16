@@ -1,10 +1,14 @@
 import {readFileSync,writeFileSync} from 'node:fs'
-import {AS_OF,coverage,summarize,inPeriod,provinces} from '../stats.mjs'
+import {AS_OF,coverage,summarize,inPeriod,provinces,JOINT,UNKNOWN} from '../stats.mjs'
 import {normalize} from './normalize.mjs'
 import assert from 'node:assert/strict'
 
 const input=JSON.parse(readFileSync(process.argv[2]||'capital.json','utf8'))
 const reviews=JSON.parse(readFileSync(new URL('./contractors.json',import.meta.url),'utf8'))
+const rawList=JSON.parse(readFileSync(new URL('./joint-raw.json',import.meta.url),'utf8'))
+const byCode=JSON.parse(readFileSync(new URL('./joint-sources.json',import.meta.url),'utf8'))
+const mixedReviews=JSON.parse(readFileSync(new URL('./mixed-reviews.json',import.meta.url),'utf8'))
+const used=new Set()
 const districts=JSON.parse(readFileSync('data/districts.geojson','utf8')).features.map(f=>f.properties)
 const key=s=>s.replace(/시 (?=.+구$)/,'').replace(/\s/g,'')
 const seen=new Set()
@@ -22,6 +26,16 @@ for (const r of input) {
     assert.equal(r.parts.reduce((n,[,amount])=>n+amount,0),r.units)
     r.builder='동원건설 · 두산건설'
   } else r.builder=normalize(r.raw)
+  if(mixedReviews[r.code]){
+    const item=mixedReviews[r.code]
+    assert(r.category==='주상복합' && item.raw===r.raw && item.units===r.units && item.names.length===1 && item.links.length,r.code)
+    r.mixedReview={before:r.builder,note:item.note,links:item.links}
+    r.builder=normalize(item.names[0])
+  }
+  if(r.category==='주상복합' && ['군인공제회','국민자산신탁','서울주택도시개발공사','인천도시공사','대한주택공사','한국토지주택공사'].includes(r.builder)){
+    r.builder=UNKNOWN
+    r.unknownNote='기관 또는 신탁사 명의로 기재돼 발주·시행과 시공을 구별할 수 없습니다. 기존 아파트 대조 조사에 포함되지 않은 주상복합입니다.'
+  }
   assert(r.builder,r.raw)
   // Reviews are tied to a single K-apt snapshot and unit of management.
   const review=reviews[r.code]
@@ -40,7 +54,33 @@ for (const r of input) {
     r.audit=audit
     r.builder=after
   }
+  if(r.builder===JOINT){
+    const doc=byCode[r.code]
+    assert(doc || !r.audit && Object.hasOwn(rawList,r.raw), '공동시공 검토 누락 '+r.code)
+    if(doc){
+      used.add(r.code)
+      assert.equal(doc.raw,r.raw,r.code)
+      assert(doc.note && Array.isArray(doc.names),r.code)
+      r.jointNote=doc.note
+      if(doc.links?.length)r.jointLinks=doc.links
+    }
+    const names=doc?.names??rawList[r.raw]
+    if(typeof names==='string')r.jointNote=names
+    else if(names.length){
+      assert.notEqual(r.audit?.basis,'보류',r.code)
+      const list=names.map(name=>name.startsWith('㈜')?name:normalize(name))
+      assert(list.every(name=>name && ![JOINT,UNKNOWN].includes(name)),r.code+' '+names)
+      assert(new Set(list).size===list.length && list.length>=2,r.code)
+      if(doc?.units){
+        assert(doc.units.length===list.length&&doc.units.every(n=>Number.isSafeInteger(n)&&n>0),r.code)
+        assert.equal(doc.units.reduce((a,b)=>a+b,0),r.units,r.code)
+        r.parts=list.map((name,i)=>[name,doc.units[i]])
+        r.builder=list.join(' · ')
+      }else r.equal=list
+    }
+  }
 }
+assert.equal(used.size,Object.keys(byCode).length,'공동시공 추가 근거의 단지코드 확인 필요')
 assert(Object.keys(reviews).every(id=>seen.has(id)),'대조 목록에서 원자료에 없는 단지 발견')
 const totals=coverage(input)
 console.table(totals)
@@ -48,7 +88,7 @@ for (const recent of [false,true]) {
   for(const area of ['수도권',...provinces]){
     const stats=summarize(input.filter(r=>inPeriod(r,recent) && (area==='수도권'||area===r.province)))
     const {units,ranked,joint,unknown}=stats
-    assert.equal(units,ranked.reduce((v,r)=>v+r.units,0)+unknown.units+joint.units)
+    assert(Math.abs(units-ranked.reduce((v,r)=>v+r.units,0)-unknown.units-joint.units)<1e-7)
     console.log(recent?'최근':'전체',area,units,ranked.slice(0,5).map(g=>g.name+' '+g.units).join(' / '))
   }
 }

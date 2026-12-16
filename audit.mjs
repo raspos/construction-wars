@@ -1,6 +1,6 @@
-import {AS_OF,SINCE,compact,inPeriod,provinces,shortName,summarize} from './stats.mjs'
+import {formatUnits,allocationLabel,AS_OF,SINCE,compact,inPeriod,provinces,shortName,summarize} from './stats.mjs'
 
-const num = n => n.toLocaleString('ko-KR')
+const num = formatUnits
 const date = s => s.replaceAll('-', '.')
 const html = s => String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;')
   .replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;')
@@ -11,7 +11,8 @@ const key = s => compact(s).replace(/^서울(?:특별시|시)/,'서울').replace
 const districtName = d => d.replace(/^(수원|성남|안양|부천|안산|고양|용인|화성)(.+구)$/,'$1시 $2')
 const ordered = (a,b) => Number(corrected(b))-Number(corrected(a)) || b.units-a.units || a.name.localeCompare(b.name,'ko')
 const periodLabel = recent => recent ? `사용승인일 ${date(SINCE)} ~ ${date(AS_OF)}` : `${date(AS_OF)} 기준 전체`
-const periodParam = recent => recent ? '&years=10' : ''
+let aptOnly=false
+const periodParam = recent => (recent ? '&years=10' : '')+(aptOnly?'&housing=apt':'')
 const counts = rows => {
   const fixed=rows.filter(corrected).length
   const core=rows.filter(a=>a.audit.scope==='공공').length
@@ -25,13 +26,13 @@ export function compareDistricts(rows,recent,retain=false){
     if(!areas.has(r.area))areas.set(r.area,{
       id:r.area,province:r.province,name:districtName(r.district),original:r.district,rows:[]
     })
-    if(inPeriod(r,recent))areas.get(r.area).rows.push(retain&&r.audit&&!corrected(r)?{...r,builder:r.audit.before}:r)
+    if(inPeriod(r,recent))areas.get(r.area).rows.push(retain&&r.audit&&!corrected(r)?{...r,builder:r.audit.before,parts:undefined,equal:undefined}:r)
   }
   return [...areas.values()].map(({rows,...place})=>{
     const audited=rows.filter(a=>a.audit).sort(ordered)
     const after=summarize(rows).leaders
     const before=audited.length
-      ? summarize(rows.map(r=>r.audit?{...r,builder:r.audit.before,parts:undefined}:r)).leaders
+      ? summarize(rows.map(r=>r.audit?{...r,builder:r.audit.before,parts:undefined,equal:undefined}:r)).leaders
       : after
     const changed=before.length!==after.length || before.some((g,i)=>g.name!==after[i].name)
     return {...place,after,before,changed,audited,count:rows.length,...counts(audited)}
@@ -70,7 +71,7 @@ function leader(groups,when,count){
 
 function evidence(row,recent){
   const a=row.audit
-  const links=(a.links||[]).filter(([,url])=>/^https?:\/\//i.test(url)).map(([title,url])=>
+  const links=[...a.links,...(row.jointLinks||[])].filter(([,url])=>/^https?:\/\//i.test(url)).map(([title,url])=>
     `<a href="${html(url)}" target="_blank" rel="noopener noreferrer">${html(title)} ↗</a>`).join('')
   const after=row.builder!==a.before?`${html(a.before)} → <strong>${html(row.builder)}</strong>`:`${html(row.builder)} 유지`
   return `<article class="record" id="apt-${html(row.code)}">
@@ -83,6 +84,8 @@ function evidence(row,recent){
       <p class="decision">${after} · ${html(a.basis)}</p>
       ${added(row)?'<span class="review-flag">재조사로 확인</span>':''}
       <p class="reason">${html(a.reason)}</p>
+      ${row.equal?`<p><strong>${html(allocationLabel(row))}</strong><br>${html(row.equal.join(' · '))}</p>`:''}
+      ${row.jointNote?`<p class="reason">${html(row.jointNote)}</p>`:''}
       <dl class="references">
         <dt>K-apt 시공사</dt><dd>${html(row.raw||'기재 없음')}</dd>
         <dt>K-apt 시행사</dt><dd>${html(a.developer||'기재 없음')}</dd>
@@ -130,7 +133,8 @@ async function init(){
   }catch{}
   const response=await fetch('./data/apartments.json')
   if(!response.ok)throw new Error(String(response.status))
-  const rows=await response.json()
+  aptOnly=new URLSearchParams(location.search).get('housing')==='apt'
+  const rows=(await response.json()).filter(r=>!aptOnly||r.category==='아파트')
   const targets=rows.filter(r=>r.audit)
   if(!targets.length){
     $('status').textContent='아직 공개된 대조 결과가 없습니다.'
@@ -140,7 +144,7 @@ async function init(){
   const second=targets.filter(r=>r.audit.followUp)
   const resolved=second.filter(added)
   $('followup').textContent=`‘이번에 확인’은 1차 조사에서 보류한 뒤 다시 검토한 ${second.length}단지 중 시공 근거를 찾은 ${resolved.length}단지 ${num(summarize(resolved).units)}가구입니다. 기관·확인 상태·검색 조건은 표시할 단지만 좁히며 1위는 해당 지역 전체 단지로 계산합니다.`
-  $('universe').textContent=`기존 순위에서 공공기관 명의로 집계한 ${all.core}단지와 기관명 약칭·지자체·복수 표기 등 연관 ${all.related}단지를 조사했습니다. 두 집단의 보정을 모두 반영했습니다.`
+  $('universe').textContent=`아파트 중 공공기관 명의로 집계한 ${all.core}단지와 기관명 약칭·지자체·복수 표기 등 연관 ${all.related}단지를 조사했습니다. 두 집단의 보정을 모두 반영했습니다.`
   $('as-of').textContent=date(AS_OF)
   const params=new URLSearchParams(location.search)
   let recent=params.get('years')==='10', changedOnly=params.get('view')==='changed'
@@ -172,11 +176,11 @@ async function init(){
     if(agency){
       const subset=findPlaces(modes[0][Number(recent)],q,false).flatMap(p=>p.matches)
       const stats=summarize(subset)
-      const {joint,unknown}=stats
+      const {joint,unknown,equal}=stats
       const split=subset.filter(r=>r.parts?.length).length
-      const total=stats.count-joint.rows.length-unknown.rows.length-split
+      const total=stats.count-joint.rows.length-unknown.rows.length-split-equal.rows.length
       const sh=key(q)==='sh'&&!recent?' 이 중 19곳은 시행사도 SH로 기재됐습니다.':''
-      $('agency-summary').textContent=`지도 기준 · ${agency.dataset.query} 명의 ${stats.count}단지 ${num(stats.units)}가구 중 한 업체로 집계한 곳은 ${total}단지, ${split?`업체별로 나눈 곳은 ${split}단지, `:''}공동시공은 ${joint.rows.length}단지, 미확인은 ${unknown.rows.length}단지입니다.${sh}`
+      $('agency-summary').textContent=`지도 기준 · ${agency.dataset.query} 명의 ${stats.count}단지 ${num(stats.units)}가구 중 한 업체로 집계한 곳은 ${total}단지, ${split?`업체별로 나눈 곳은 ${split}단지, `:''}균등 추정은 ${equal.rows.length}단지, 미배분은 ${joint.rows.length}단지, 미확인은 ${unknown.rows.length}단지입니다.${sh}`
     }
     visible=findPlaces(places,q,changedOnly,decision.value)
     view.forEach((btn,i)=>btn.setAttribute('aria-pressed',String(!!i===changedOnly)))
@@ -202,8 +206,8 @@ async function init(){
     const [full,confirmed]=modes.map(m=>m[+recent].filter(x=>x.changed).length)
     const docs=subset.filter(x=>x.audit.basis==='자료 확인').length
     $('explain').textContent=`시공 근거를 찾은 단지만 보정하면 ${confirmed}곳, 보류한 기관 명의 물량을 순위에서 빼면 ${full}곳의 1위가 바뀝니다. ${retain.checked?'현재 표는 보류 단지의 종전 표기를 유지합니다. 지도에는 미확인 처리가 적용됩니다.':'현재 표는 지도와 같은 기준입니다.'}`
-    $('range').textContent=periodLabel(recent)
-    document.querySelector('.return').href=recent?'./?years=10':'./'
+    $('range').textContent=periodLabel(recent)+(aptOnly?' · 아파트만':' · 주상복합 포함')
+    document.querySelector('.return').href='./?'+periodParam(recent).slice(1)
     $('finding').innerHTML=moved?
       `${areas.length}개 시군구 중 <strong>${moved}곳</strong>에서 1위가 바뀌었습니다.`:
       `${areas.length}개 시군구에서 <strong>1위 변동이 없었습니다.</strong>`
