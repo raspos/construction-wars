@@ -1,0 +1,54 @@
+[
+  {
+    "area": "서울특별시",
+    "count": 2741,
+    "units": 1628785,
+    "identified": 2583,
+    "rate": 94.24,
+    "missing": 158,
+    "missingUnits": 89409,
+    "joint": 125,
+    "jointUnits": 232009,
+    "zeroUnits": 4,
+    "missingDate": 0
+  },
+  {
+    "area": "경기도",
+    "count": 5111,
+    "units": 3442228,
+    "identified": 4977,
+    "rate": 97.38,
+    "missing": 134,
+    "missingUnits": 94580,
+    "joint": 373,
+    "jointUnits": 387536,
+    "zeroUnits": 2,
+    "missingDate": 0
+  },
+  {
+    "area": "인천광역시",
+    "count": 1053,
+    "units": 744587,
+    "identified": 1013,
+    "rate": 96.2,
+    "missing": 40,
+    "missingUnits": 34442,
+    "joint": 49,
+    "jointUnits": 66226,
+    "zeroUnits": 0,
+    "missingDate": 0
+  },
+  {
+    "area": "수도권",
+    "count": 8905,
+    "units": 5815600,
+    "identified": 8573,
+    "rate": 96.27,
+    "missing": 332,
+    "missingUnits": 218431,
+    "joint": 547,
+    "jointUnits": 685771,
+    "zeroUnits": 6,
+    "missingDate": 0
+  }
+]
