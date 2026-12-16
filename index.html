@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9f6">
+  <title>건설삼국지 建設三國志 · 수도권 아파트 시공사 지도 | databrew</title>
+  <meta name="description" content="서울·경기·인천 아파트 8,905단지를 분석했습니다. 우리 동네에서 가장 많은 가구를 지은 건설사를 찾아보세요.">
+  <meta property="og:title" content="건설삼국지 · 우리 동네 아파트, 누가 지었을까?">
+  <meta property="og:description" content="수도권 아파트 581만 가구를 시공사별로 살펴보는 데이터브루 지도">
+  <link rel="icon" href="mark.svg">
+  <link rel="preload" href="./data/apartments.json" as="fetch" crossorigin>
+  <link rel="preload" href="./data/districts.geojson" as="fetch" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Noto+Serif+KR:wght@900&family=Outfit:wght@800&display=swap" media="print" onload="this.media='all'">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+<svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 15V2m-5 5 5-5 5 5M5 10H3v11h18V10h-2"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v6m0-10v.5"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.8 14A9.2 9.2 0 0 1 10 3.2 9.1 9.1 0 1 0 20.8 14Z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10q0 5-8 12-8-7-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 21V4h11v17m0-12h7v12H2m5-12h3m-3 4h3m-3 4h3"/></symbol>
+  <symbol id="i-map" viewBox="0 0 24 24"><path d="m2 6 7-3 6 3 7-3v15l-7 3-6-3-7 3ZM9 3v15m6-12v15"/></symbol>
+  <symbol id="i-reset" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><path d="M4 6h16M4 12h12m-12 6h8" stroke-width="2.5"/></symbol>
+</svg>
+<header><div class="wrap mast">
+  <a class="wordmark" href="https://databrew.co.kr/" aria-label="데이터브루 홈">databrew<span>.</span></a>
+  <nav><button id="about"><svg><use href="#i-info"/></svg>집계 기준<span>과 출처</span></button>
+    <button id="theme" class="icon" aria-label="다크 모드"><svg><use href="#i-moon"/></svg></button>
+    <button id="share"><svg><use href="#i-share"/></svg>공유</button>
+  </nav>
+</div></header>
+<main class="wrap">
+  <section class="intro">
+    <div><h1><a href="./">건설삼국지</a> <span class="hanja">建設三國志</span></h1>
+      <p>수도권 아파트 <b id="total">581만</b>가구, 누가 가장 많이 지었을까?</p>
+    </div>
+    <div class="search">
+      <div class="field"><svg><use href="#i-search"/></svg><input id="query" type="search" role="combobox" autocomplete="off" aria-autocomplete="list" aria-expanded="false" aria-controls="hits" aria-label="지역, 동네 또는 아파트 이름 검색" placeholder="동네나 아파트 이름 검색" disabled><kbd>/</kbd></div>
+      <div id="hits" role="listbox" aria-label="검색 결과" hidden></div>
+    </div>
+  </section>
+  <section class="filters" aria-label="지역과 집계 기간">
+    <div id="regions" role="group" aria-label="시도 선택"></div>
+    <div class="time"><span id="range"></span><div id="period" role="group" aria-label="사용승인일 기준">
+      <button aria-pressed="true">전체</button><button aria-pressed="false">최근 10년 준공</button>
+    </div></div>
+  </section>
+  <div id="status" role="status">K-apt 단지 정보를 불러오고 있습니다.</div>
+  <div class="mobile-tabs" role="group" aria-label="보기 전환"><button aria-pressed="true"><svg><use href="#i-map"/></svg>지도</button><button aria-pressed="false"><svg><use href="#i-list"/></svg>순위</button></div>
+  <div id="canvas" hidden>
+    <section id="atlas" class="panel" aria-label="수도권 지도">
+      <div class="mapHead"><h2>시·군·구별 1위 건설사</h2>
+        <label class="picker"><svg><use href="#i-pin"/></svg><span>지역 선택</span><svg><use href="#i-arrow"/></svg><select id="district" aria-label="시군구 선택"></select></label>
+      </div>
+      <button id="leaders" aria-label="현재 지역의 건설사 순위 열기"></button>
+      <div id="viewport">
+        <svg id="map" xmlns="http://www.w3.org/2000/svg" aria-label="시군구별 1위 시공사 지도" role="group"></svg>
+        <div class="compass" aria-hidden="true">N<svg viewBox="0 0 18 25"><path d="M9 1 1 24 9 19Z" fill="currentColor"/><path d="M9 1 17 24 9 19Z" fill="none" stroke="currentColor"/></svg></div>
+        <div class="tools"><button title="확대" aria-label="지도 확대" id="plus">+</button><button title="축소" aria-label="지도 축소" id="minus">−</button><button title="수도권 전체 보기" aria-label="지도 배율 초기화" id="reset"><svg><use href="#i-reset"/></svg></button></div>
+        <div id="scale" aria-hidden="true"></div>
+        <div id="tip" hidden></div>
+      </div>
+      <div id="key"></div>
+    </section>
+    <section class="panel" id="ranking" aria-label="건설사별 순위">
+      <div id="rankHead" aria-live="polite"></div>
+      <div id="board"></div>
+    </section>
+  </div>
+  <div id="foot"><span>자료 <a href="https://www.data.go.kr/data/15073271/fileData.do" target="_blank" rel="noopener">국토교통부 K-apt</a> · 2026.12.11 기준</span>
+    <span>지도 <a href="https://sgis.kostat.go.kr" target="_blank" rel="noopener">통계청 SGIS</a> · <a href="https://github.com/vuski/admdongkor" target="_blank" rel="noopener">vuski</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> 가공</span>
+  </div>
+</main>
+<dialog id="dialog" aria-labelledby="modalTitle">
+  <div class="dialog-head"><h2 id="modalTitle"></h2><button class="icon" id="close" aria-label="닫기"><svg><use href="#i-close"/></svg></button></div>
+  <div id="modalBody"></div>
+</dialog>
+<div id="toast" role="status" hidden></div>
+<noscript>이 지도는 자바스크립트를 켜야 이용할 수 있습니다.</noscript>
+</body></html>
