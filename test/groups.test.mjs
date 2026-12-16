@@ -200,3 +200,20 @@ test('1기 5곳과 2기 10곳의 사업지구별 명단·도형·검색·합계�
   assert.equal(seoul.length,3110)
   assert.equal(new Set(seoul.map(r=>r.code)).size,3110)
 })
+
+test('네이버 미확인 10곳에 KB 미확인 3곳이 포함되며 별도 검증 근거와 가구 수가 맞는다',()=>{
+  const checked=reviewedRows(rows).filter(r=>r.unitReview?.recheck)
+  const missing=reviewedRows(rows).filter(r=>r.unitReview?.naver?.units===null)
+  const keys=items=>items.map(r=>r.code).sort()
+  assert.deepEqual(keys(checked),keys(missing))
+  assert.deepEqual(keys(checked.filter(r=>r.unitReview.kb.units===null)),['A10024619','A10027088','A44592107'])
+  assert.deepEqual([checked.length,sum(checked),checked.reduce((s,r)=>s+r.originalUnits,0)],[10,4543,4526])
+  for(const r of checked){
+    const c=r.unitReview.recheck
+    assert.equal(c.units,r.units)
+    const counts=c.publicRecords.groups.flatMap(g=>Object.values(g.buildings))
+    assert.equal(counts.reduce((s,n)=>s+n,0),r.units,r.code)
+    assert.ok(c.evidence && c.date && r.unitReview.links.length>=3,r.code)
+    if(c.parts)assert.equal(c.parts.reduce((s,n)=>s+n,0),r.units)
+  }
+})

@@ -10,6 +10,7 @@ export function about(rows) {
   const areas = coverage(rows.map(r=>r.unitReview?{...r,units:r.originalUnits}:r))
   const total = coverage(rows).at(-1)
   const reviewed = rows.filter(r => r.unitReview && r.units !== r.originalUnits)
+  const rechecked = rows.filter(r=>r.unitReview?.recheck).sort((a,b)=>Number(!!a.unitReview.kb.units)-Number(!!b.unitReview.kb.units))
   const difference = r => Math.abs(r.monthlyUnits - (r.originalUnits??r.units))
   const conflicts = rows.filter(r => r.monthlyUnits != null).sort((a,b) => difference(b)-difference(a))
   return `
@@ -30,6 +31,13 @@ export function about(rows) {
       <table aria-label="자료별 가구 수 차이"><thead><tr><th>단지명</th><th>기본정보</th><th>관리비</th><th>집계</th></tr></thead>
       <tbody>${conflicts.map(r=>`<tr><th scope="row"><a href="./?apt=${encodeURIComponent(r.code)}">${r.name.replaceAll('&','&amp;').replaceAll('<','&lt;')}</a></th><td>${number(r.originalUnits??r.units)}</td><td>${number(r.monthlyUnits)}</td><td><b>${number(r.units)}</b></td></tr>`).join('')}</tbody></table>
       <a download href="./data/unit-comparison.csv">추가 대조 55개 단지와 출처 내려받기 (CSV)</a>
+    </details>
+    <details class="unit-checks" id="portal-checks">
+      <summary>포털에서 가구 수를 확인하지 못한 10곳의 추가 검증</summary>
+      <p>네이버페이 부동산에서 가구 수를 확인하지 못한 10곳 중 3곳은 KB부동산에서도 단지를 특정하지 못했습니다. ‘미확인’은 해당 포털의 조회 결과입니다. 아래 10곳은 다른 자료로 주택 수를 확인해 기존 집계 ${number(rechecked.reduce((n,r)=>n+r.units,0))}가구를 유지했습니다.</p>
+      <table aria-label="포털 미확인 단지 추가 검증"><thead><tr><th>단지명</th><th>네이버</th><th>KB</th><th>집계</th></tr></thead>
+      <tbody>${rechecked.map(r=>`<tr><th scope="row"><a href="./?apt=${encodeURIComponent(r.code)}">${r.name.replaceAll('&','&amp;').replaceAll('<','&lt;')}</a></th><td>미확인</td><td>${r.unitReview.kb.units==null?'미확인':number(r.unitReview.kb.units)}</td><td><b>${number(r.units)}</b></td></tr>`).join('')}</tbody></table>
+      <a download href="./data/unit-recheck.csv">10곳의 주소·검증 근거와 출처 내려받기 (CSV)</a>
     </details>
     <h3>순위와 점유율은 어떻게 계산하나요?</h3>
     <p>‘전체’는 기준일에 등록된 모든 대상 단지, ‘최근 10년 준공’은 사용승인일이 ${date(SINCE)}부터 ${date(AS_OF)}까지인 단지입니다.</p>

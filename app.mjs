@@ -251,7 +251,7 @@ function list(group){
   $('moreApts').onclick=next;next()
 }
 function unitDetail(r){
-  const {naver,kb,note,links}=r.unitReview
+  const {naver,kb,note,links,recheck}=r.unitReview
   const title=r.originalUnits===r.units?'가구 수 유지 · '+num(r.units)+'가구':
     '가구 수 보정 · '+num(r.originalUnits)+' → '+num(r.units)+'가구'
   const count=n=>n==null?'미확인':num(n)+'가구'
@@ -260,6 +260,10 @@ function unitDetail(r){
     <p>단지 기본정보 ${count(r.originalUnits)} · 2026년 10월 관리비 표 ${count(r.monthlyUnits)}</p>
     ${kb?`<dl><dt>네이버 연계</dt><dd>${count(naver.units)} · ${html(naver.method)}</dd>
       <dt>KB부동산</dt><dd>${count(kb.units)} ${html(kb.name)}</dd></dl>`:''}
+    ${recheck?`<div class="unit-proof"><strong>${date(recheck.date)} 추가 검증</strong>
+      <p>${html(recheck.evidence)}</p>
+      <p>공시 단지코드 ${[...new Set(recheck.publicRecords.groups.map(g=>html(g.complex)))].join(' · ')}</p>
+      ${recheck.parts?`<p>${html(recheck.label)} · ${recheck.parts.map(num).join(' + ')} = ${num(r.units)}가구</p>`:''}</div>`:''}
     <p>${html(note)}</p><p>${sourceLinks([['관리비 공개표',url],...links])}</p></section>`
 }
 function detail(code){

@@ -34,6 +34,13 @@ for (const r of input) {
       assert(doc.monthly===monthly && doc.naver?.method,r.code)
       for(const source of [doc.naver,doc.kb])
         assert(source.units===null || (Number.isSafeInteger(source.units) && source.units>0),r.code)
+      if(doc.naver.units==null || doc.kb.units==null){
+        const check=doc.recheck
+        assert(check?.evidence && check.date && check.units===doc.units,r.code)
+        const buildings=check.publicRecords.groups.flatMap(g=>Object.values(g.buildings))
+        assert(buildings.every(n=>Number.isSafeInteger(n)&&n>0) && buildings.reduce((n,v)=>n+v,0)===doc.units,r.code)
+        if(check.parts)assert(check.label && check.parts.reduce((n,v)=>n+v,0)===doc.units,r.code)
+      }
       assert(doc.kb.units===doc.units || doc.officialUnits===doc.units ||
         (doc.kb.units===doc.naver.units && doc.units===monthly && doc.kb.units>doc.units),r.code)
     }else assert(doc.units===monthly,r.code)
@@ -140,5 +147,20 @@ const crosscheck=effective.filter(r=>r.unitReview?.kb).map(r=>{
     r.units,r.units-r.originalUnits,r.units===r.originalUnits?'유지':'보정',note,links.map(([,url])=>url).join(' | '),
     'https://raspos.github.io/construction-wars/?apt='+r.code]
 })
+const extra=effective.filter(r=>r.unitReview?.recheck)
+  .sort((a,b)=>Number(!!a.unitReview.kb.units)-Number(!!b.unitReview.kb.units))
+  .map(r=>{
+    const {naver,kb,note,links,recheck:c}=r.unitReview
+    const parts=c.parts?c.label+' '+c.parts.join(' + ')+' = '+c.units:''
+    return [r.code,r.name,r.road,r.date,r.originalUnits,r.monthlyUnits,naver.units??'미확인',kb.units??'미확인',
+      r.units,c.date,c.evidence,parts,[...new Set(c.publicRecords.groups.map(g=>g.complex))].join(' / '),note,links.map(([,u])=>u).join(' | '),
+      'https://raspos.github.io/construction-wars/?apt='+r.code]
+  })
 const quote=v=>'"'+String(v).replaceAll('"','""')+'"'
-writeFileSync('data/unit-comparison.csv','\uFEFF'+[columns,...crosscheck].map(row=>row.map(quote).join(',')).join('\r\n')+'\r\n')
+function saveCSV(file,header,rows){
+  assert(rows.every(r=>r.length===header.length))
+  writeFileSync(file,'\uFEFF'+[header,...rows].map(row=>row.map(quote).join(',')).join('\r\n')+'\r\n')
+}
+saveCSV('data/unit-comparison.csv',columns,crosscheck)
+saveCSV('data/unit-recheck.csv',['단지코드','단지명','도로명주소','단지 사용승인일','기본정보','관리비 표','네이버 가구 수','KB 가구 수',
+  '최종 주택 수','추가 확인일','대조 자료','주택 수 검산','공시 단지코드','판정 근거와 한계','출처','단지 상세'],extra)
